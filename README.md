@@ -4,6 +4,8 @@ Which microRNAs are expressed differently in breast tumors than in normal breast
 
 This is the analysis from my B.Sc. thesis in Computer Science and Engineering at the German University in Cairo (2025), supervised by Dr. Mohamed Hamed. It uses miRNA-seq counts for 1,207 TCGA breast cancer samples. It finds the differentially expressed miRNAs (DEMs) with DESeq2, then trains three classifiers on them.
 
+The write-up is in [paper.pdf](paper.pdf) (IEEE format, 7 pages), updated to the corrected results below.
+
 ![Volcano plot](results/figures/volcano.png)
 
 ## Data
@@ -72,7 +74,7 @@ Full table: [results/tam2_enrichment.csv](results/tam2_enrichment.csv). TAM's ow
 
 The thesis ran an earlier version of this script. It had bugs that change the results:
 
-- **Scrambled labels in the DESeq2 step.** The expression columns were renamed to sample IDs, but the sample sheet was never reordered to match. DESeq2 pairs labels with columns by position, so 96 of the 104 normal samples were analysed as tumors. That run found only **18 weak DEMs**, all with small fold changes, and several with the wrong direction (miR-9 higher in normal tissue). With the labels matched it finds **154**. The enrichment, volcano plot and heatmap in the thesis came from those 18 and are replaced here.
+- **Scrambled labels in the DESeq2 step.** The expression columns were renamed to sample IDs, but the sample sheet was never reordered to match. DESeq2 pairs labels with columns by position, so 96 of the 104 normal samples were analysed as tumors. That run found only **18 weak DEMs**, all with small fold changes, and several with the wrong direction (miR-9 higher in normal tissue). With the labels matched it finds **154**. The enrichment, volcano plot and heatmap in the thesis came from those 18. They are replaced here and in [paper.pdf](paper.pdf).
 - **LASSO predictions were flipped.** The model gives P(normal), and the code labelled every sample with P > 0.5 as a tumor. This produced the thesis's LASSO accuracy of 0.025 and recall of 0.009. The random forest and SVM also scored the normal-class probability. The ROC package's automatic direction setting hid all of this in the AUCs.
 - **ML set-up.** Features were chosen using every sample (test set included). The split was not stratified. Accuracy, precision and recall were the only metrics, on data that is 91% tumors.
 - **Smaller fixes:**
