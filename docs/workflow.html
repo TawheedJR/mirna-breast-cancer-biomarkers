@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Workflow</title>
+<style>
+  body{margin:0;background:#fff;font-family:Arial,Helvetica,sans-serif;color:#1a1a1a}
+  .wrap{width:520px;padding:18px 20px;display:flex;flex-direction:column;align-items:center}
+  .box{border:2px solid #34495E;border-radius:8px;padding:9px 14px;text-align:center;width:360px;box-sizing:border-box;background:#F4F6F7}
+  .box b{display:block;font-size:16px;margin-bottom:3px}
+  .box span{font-size:13.5px;line-height:1.35}
+  .key{background:#FDEDEC;border-color:#C0392B}
+  .arrow{width:2px;height:16px;background:#34495E;position:relative;margin-bottom:6px}
+  .arrow:after{content:"";position:absolute;left:-5px;bottom:-6px;border:6px solid transparent;border-top:7px solid #34495E;border-bottom:0}
+  .row{display:flex;gap:10px;width:100%;justify-content:center}
+  .row .box{width:152px;padding:8px 8px}
+  .row .box b{font-size:14.5px}
+  .row .box span{font-size:12.5px}
+  .fork{width:340px;height:16px;border:2px solid #34495E;border-bottom:0;border-radius:6px 6px 0 0;box-sizing:border-box;margin-top:0}
+</style></head>
+<body><div class="wrap">
+  <div class="box"><b>TCGA-BRCA miRNA-seq</b><span>1,207 count files from the GDC<br>1,881 miRNAs (miRBase 21)</span></div>
+  <div class="arrow"></div>
+  <div class="box"><b>Sample selection</b><span>Drop 5 duplicate files, 7 metastatic samples<br>1,091 primary tumors, 104 normals</span></div>
+  <div class="arrow"></div>
+  <div class="box"><b>Low-count filter</b><span>&ge;10 reads in &ge;104 samples: 381 miRNAs</span></div>
+  <div class="arrow"></div>
+  <div class="box key"><b>DESeq2: tumor vs. normal</b><span>FDR &lt; 0.05, |log<sub>2</sub>FC| &ge; 1<br>154 DEMs: 93 up, 61 down in tumors</span></div>
+  <div class="arrow" style="margin-bottom:0"></div>
+  <div class="fork"></div>
+  <div class="row">
+    <div class="box"><b>Visualization</b><span>VST, PCA, volcano plot, heatmap</span></div>
+    <div class="box"><b>Enrichment</b><span>TAM 2.0 with corrected p-values</span></div>
+    <div class="box"><b>Machine learning</b><span>Stratified 70/30 split; RF, SVM, LASSO</span></div>
+  </div>
+</div></body></html>
