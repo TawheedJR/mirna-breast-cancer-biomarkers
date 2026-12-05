@@ -200,61 +200,123 @@ dev.off()
 
 # -----------------------------------------------------------------------------
 # 8. Machine learning: tumor vs normal from miRNA expression
-#    - stratified 70/30 split, made BEFORE choosing features
-#    - features = DEMs found by DESeq2 on the TRAINING samples only (no leakage)
+#    - samples are split by PATIENT: 103 normals come from patients whose tumor
+#      is also in the data, and 13 patients have two tumor samples, so a split by
+#      sample would put one patient on both sides
+#    - everything is learned from the training patients only: the DEM features,
+#      the normalisation (size factors and VST) and the feature scaling
 #    - class weights, because 91% of samples are tumors
 #    - every probability is P(Tumor); ROC direction is fixed, not guessed
+#    - one held-out test set for the figures, plus repeated 5-fold
+#      cross-validation (also by patient) to show how much the scores vary
 # -----------------------------------------------------------------------------
-set.seed(SEED)
-y_all <- coldata$condition
-train_idx <- unlist(lapply(split(seq_along(y_all), y_all),
-                           function(i) sample(i, round(0.7 * length(i)))))
-test_idx <- setdiff(seq_along(y_all), train_idx)
+y_all   <- coldata$condition
+case_id <- sheet$Case_ID
+stopifnot(length(case_id) == length(y_all), !anyNA(case_id))
 
-dds_tr <- DESeq(dds[, train_idx], quiet = TRUE)
-res_tr <- results(dds_tr, contrast = c("condition", "Tumor", "Normal"))
-feat <- rownames(res_tr)[which(res_tr$padj < PADJ_CUT & abs(res_tr$log2FoldChange) >= LFC_CUT)]
+# Assign patients (not samples) to groups. Patients with a normal sample are
+# shuffled separately from the rest, so every group gets its share of normals.
+patient_groups <- function(k) {
+  pts <- unique(case_id)
+  has_normal <- pts %in% case_id[y_all == "Normal"]
+  g <- integer(length(pts))
+  for (s in c(TRUE, FALSE)) {
+    i <- which(has_normal == s)
+    g[i] <- sample(rep_len(seq_len(k), length(i)))
+  }
+  g[match(case_id, pts)]                       # group of every sample
+}
+
+# Fit the whole pipeline on the training samples and score the test samples.
+fit_pipeline <- function(tr, te, ntree = 1000) {
+  cnt_tr <- counts[, tr]
+  cd_tr  <- coldata[tr, , drop = FALSE]
+
+  # Features: DEMs found by DESeq2 on the training samples only
+  dds_tr <- DESeq(DESeqDataSetFromMatrix(cnt_tr, cd_tr, ~ condition), quiet = TRUE)
+  r_tr <- results(dds_tr, contrast = c("condition", "Tumor", "Normal"))
+  feat <- rownames(r_tr)[which(r_tr$padj < PADJ_CUT & abs(r_tr$log2FoldChange) >= LFC_CUT)]
+
+  # VST learned on the training samples (blind to labels), then applied to the
+  # test samples with the training reference and dispersion trend
+  geo <- exp(rowMeans(log(cnt_tr)))
+  dds_b <- DESeqDataSetFromMatrix(cnt_tr, cd_tr, ~ 1)
+  dds_b <- estimateDispersions(estimateSizeFactors(dds_b, geoMeans = geo), quiet = TRUE)
+  v_tr <- assay(varianceStabilizingTransformation(dds_b, blind = FALSE))
+  dds_t <- DESeqDataSetFromMatrix(counts[, te], coldata[te, , drop = FALSE], ~ 1)
+  dds_t <- estimateSizeFactors(dds_t, geoMeans = geo)
+  dispersionFunction(dds_t) <- dispersionFunction(dds_b)
+  v_te <- assay(varianceStabilizingTransformation(dds_t, blind = FALSE))
+
+  X_tr <- t(v_tr[feat, ]); X_te <- t(v_te[feat, ])
+  mu <- colMeans(X_tr); sdv <- apply(X_tr, 2, sd)
+  X_tr <- scale(X_tr, center = mu, scale = sdv)          # training statistics only
+  X_te <- scale(X_te, center = mu, scale = sdv)
+  y_tr <- y_all[tr]
+  w <- as.numeric(length(y_tr) / (2 * table(y_tr)))      # balanced class weights
+  names(w) <- levels(y_tr)
+
+  # Random forest, balanced by drawing equal numbers of each class per tree
+  n_min <- min(table(y_tr))
+  rf <- randomForest(X_tr, y_tr, ntree = ntree, strata = y_tr, sampsize = c(n_min, n_min),
+                     importance = TRUE)
+  # Linear SVM with class weights
+  svm_m <- svm(X_tr, y_tr, kernel = "linear", probability = TRUE, class.weights = w, scale = FALSE)
+  # LASSO logistic regression; glmnet models P(second level) = P(Tumor).
+  # Its inner cross-validation folds are also split by patient.
+  foldid <- as.integer(factor(case_id[tr], levels = unique(case_id[tr])))
+  foldid <- (sample(max(foldid))[foldid] %% 10) + 1
+  lasso <- cv.glmnet(X_tr, y_tr, family = "binomial", alpha = 1, type.measure = "auc",
+                     weights = w[as.character(y_tr)], foldid = foldid)
+
+  list(feat = feat, rf = rf, svm = svm_m, lasso = lasso, X_tr = X_tr,
+       p = list(
+         "Random Forest"             = predict(rf, X_te, type = "prob")[, "Tumor"],
+         "SVM (linear)"              = attr(predict(svm_m, X_te, probability = TRUE),
+                                            "probabilities")[, "Tumor"],
+         "LASSO logistic regression" = as.numeric(predict(lasso, X_te, s = "lambda.min",
+                                                          type = "response"))))
+}
+
+# Wilson 95% interval for a proportion x/n
+wilson <- function(x, n, z = 1.96) {
+  p <- x / n; d <- 1 + z^2 / n
+  ctr <- (p + z^2 / (2 * n)) / d
+  h <- z * sqrt(p * (1 - p) / n + z^2 / (4 * n^2)) / d
+  c(ctr - h, ctr + h)
+}
+
+evaluate <- function(p, y, name) {
+  pred <- factor(ifelse(p >= 0.5, "Tumor", "Normal"), levels = levels(y))
+  tp <- sum(pred == "Tumor" & y == "Tumor");   tn <- sum(pred == "Normal" & y == "Normal")
+  fp <- sum(pred == "Tumor" & y == "Normal");  fn <- sum(pred == "Normal" & y == "Tumor")
+  roc_o <- roc(y, p, levels = c("Normal", "Tumor"), direction = "<", quiet = TRUE)
+  sens <- tp / (tp + fn); spec <- tn / (tn + fp); prec <- tp / (tp + fp)
+  sens_ci <- wilson(tp, tp + fn); spec_ci <- wilson(tn, tn + fp)
+  list(roc = roc_o, row = data.frame(
+    Model = name, Accuracy = (tp + tn) / length(y),
+    Balanced_accuracy = (sens + spec) / 2,
+    Sensitivity_tumor = sens, Sens_95CI_low = sens_ci[1], Sens_95CI_high = sens_ci[2],
+    Specificity_normal = spec, Spec_95CI_low = spec_ci[1], Spec_95CI_high = spec_ci[2],
+    Precision_tumor = prec, F1_tumor = 2 * prec * sens / (prec + sens),
+    ROC_AUC = as.numeric(auc(roc_o))))
+}
+
+# ---- 8a. Held-out test set: 30% of the patients ------------------------------
+set.seed(SEED)
+test_idx  <- which(patient_groups(10) <= 3)
+train_idx <- setdiff(seq_along(y_all), test_idx)
+stopifnot(length(intersect(case_id[train_idx], case_id[test_idx])) == 0)
+y_te <- y_all[test_idx]
+
+fit <- fit_pipeline(train_idx, test_idx)
+feat <- fit$feat; rf <- fit$rf; svm_m <- fit$svm; lasso <- fit$lasso; X_tr <- fit$X_tr
+log_line("Train: %d samples (%d patients); test: %d samples (%d patients), no patient in both",
+         length(train_idx), length(unique(case_id[train_idx])),
+         length(test_idx), length(unique(case_id[test_idx])))
 log_line("ML features (DEMs from the training samples only): %d", length(feat))
 
-X <- t(vst_mat[feat, ])
-mu <- colMeans(X[train_idx, ]); sdv <- apply(X[train_idx, ], 2, sd)
-X <- scale(X, center = mu, scale = sdv)              # scaled with training statistics only
-X_tr <- X[train_idx, ]; X_te <- X[test_idx, ]
-y_tr <- y_all[train_idx]; y_te <- y_all[test_idx]
-w <- as.numeric(length(y_tr) / (2 * table(y_tr)))   # balanced class weights
-names(w) <- levels(y_tr)
-
-# Random forest, balanced by drawing equal numbers of each class per tree
-n_min <- min(table(y_tr))
-rf <- randomForest(X_tr, y_tr, ntree = 1000, strata = y_tr, sampsize = c(n_min, n_min),
-                   importance = TRUE)
-p_rf <- predict(rf, X_te, type = "prob")[, "Tumor"]
-
-# Linear SVM with class weights
-svm_m <- svm(X_tr, y_tr, kernel = "linear", probability = TRUE, class.weights = w, scale = FALSE)
-p_svm <- attr(predict(svm_m, X_te, probability = TRUE), "probabilities")[, "Tumor"]
-
-# LASSO logistic regression; glmnet models P(second level) = P(Tumor)
-lasso <- cv.glmnet(X_tr, y_tr, family = "binomial", alpha = 1, type.measure = "auc",
-                   weights = w[as.character(y_tr)], nfolds = 10)
-p_lasso <- as.numeric(predict(lasso, X_te, s = "lambda.min", type = "response"))
-
-evaluate <- function(p, name) {
-  pred <- factor(ifelse(p >= 0.5, "Tumor", "Normal"), levels = levels(y_te))
-  tp <- sum(pred == "Tumor" & y_te == "Tumor");   tn <- sum(pred == "Normal" & y_te == "Normal")
-  fp <- sum(pred == "Tumor" & y_te == "Normal");  fn <- sum(pred == "Normal" & y_te == "Tumor")
-  roc_o <- roc(y_te, p, levels = c("Normal", "Tumor"), direction = "<", quiet = TRUE)
-  ci <- ci.auc(roc_o)
-  sens <- tp / (tp + fn); spec <- tn / (tn + fp); prec <- tp / (tp + fp)
-  list(roc = roc_o, row = data.frame(
-    Model = name, Accuracy = (tp + tn) / length(y_te),
-    Balanced_accuracy = (sens + spec) / 2,
-    Sensitivity_tumor = sens, Specificity_normal = spec, Precision_tumor = prec,
-    F1_tumor = 2 * prec * sens / (prec + sens),
-    ROC_AUC = as.numeric(auc(roc_o)), AUC_95CI_low = ci[1], AUC_95CI_high = ci[3]))
-}
-ev <- list(evaluate(p_rf, "Random Forest"), evaluate(p_svm, "SVM (linear)"),
-           evaluate(p_lasso, "LASSO logistic regression"))
+ev <- Map(evaluate, fit$p, list(y_te), names(fit$p))
 metrics <- do.call(rbind, lapply(ev, `[[`, "row"))
 metrics[, -1] <- round(metrics[, -1], 3)
 write.csv(metrics, file.path(out_dir, "ml_test_metrics.csv"), row.names = FALSE)
@@ -263,14 +325,53 @@ print(metrics, row.names = FALSE)
 
 png(file.path(fig_dir, "roc_curves.png"), width = 1500, height = 1400, res = 220)
 cols <- c("#C0392B", "#2E6DB4", "#1E8449")
-plot(ev[[1]]$roc, col = cols[1], lwd = 2, main = "ROC on the held-out test set", legacy.axes = TRUE)
+plot(ev[[1]]$roc, col = cols[1], lwd = 2, main = "ROC on the held-out test patients", legacy.axes = TRUE)
 plot(ev[[2]]$roc, col = cols[2], lwd = 2, add = TRUE)
 plot(ev[[3]]$roc, col = cols[3], lwd = 2, add = TRUE)
 legend("bottomright", lwd = 2, col = cols, bty = "n",
        legend = sprintf("%s (AUC %.3f)", metrics$Model, metrics$ROC_AUC))
 dev.off()
 
-# Feature importance: all three are on standardised features, so comparable within a model
+# ---- 8b. Repeated cross-validation: 5 folds x 5 repeats, split by patient -----
+CV_FOLDS <- 5; CV_REPEATS <- 5
+cv_rows <- list(); lasso_sel <- list()
+set.seed(SEED + 1)
+for (rep_i in seq_len(CV_REPEATS)) {
+  grp <- patient_groups(CV_FOLDS)
+  for (k in seq_len(CV_FOLDS)) {
+    te <- which(grp == k); tr <- which(grp != k)
+    f <- fit_pipeline(tr, te, ntree = 500)
+    rows <- do.call(rbind, lapply(names(f$p), function(m) evaluate(f$p[[m]], y_all[te], m)$row))
+    cv_rows[[length(cv_rows) + 1]] <- cbind(Repeat = rep_i, Fold = k, N_features = length(f$feat), rows)
+    cf_k <- as.matrix(coef(f$lasso, s = "lambda.min"))[-1, 1]
+    lasso_sel[[length(lasso_sel) + 1]] <- names(cf_k)[cf_k != 0]
+    log_line("CV repeat %d fold %d done", rep_i, k)
+  }
+}
+cv <- do.call(rbind, cv_rows)
+write.csv(cv, file.path(out_dir, "ml_cv_folds.csv"), row.names = FALSE)
+
+summ <- function(v) c(mean = mean(v), sd = sd(v), min = min(v), max = max(v))
+cv_summary <- do.call(rbind, lapply(split(cv, cv$Model), function(d) {
+  s <- sapply(d[, c("ROC_AUC", "Balanced_accuracy", "Sensitivity_tumor", "Specificity_normal")], summ)
+  data.frame(Model = d$Model[1], Fits = nrow(d),
+             t(setNames(as.vector(s), paste(rep(colnames(s), each = 4), rownames(s), sep = "_"))))
+}))
+cv_summary[, -(1:2)] <- round(cv_summary[, -(1:2)], 3)
+cv_summary <- cv_summary[match(names(fit$p), cv_summary$Model), ]
+write.csv(cv_summary, file.path(out_dir, "ml_cv_summary.csv"), row.names = FALSE)
+print(cv_summary, row.names = FALSE)
+
+# How often LASSO keeps each miRNA across the 25 cross-validation fits
+sel <- table(unlist(lasso_sel))
+stab <- data.frame(miRNA = names(sel), LASSO_selected_in = as.integer(sel),
+                   of_fits = length(lasso_sel))
+stab <- stab[order(-stab$LASSO_selected_in, stab$miRNA), ]
+write.csv(stab, file.path(out_dir, "ml_lasso_stability.csv"), row.names = FALSE)
+log_line("miRNAs kept by LASSO in every CV fit: %d", sum(stab$LASSO_selected_in == length(lasso_sel)))
+
+
+# Feature importance of the held-out models: all three are on standardised features
 imp_rf    <- importance(rf, type = 2)[, 1]                          # mean decrease in Gini
 imp_svm   <- abs(drop(t(svm_m$coefs) %*% svm_m$SV))                 # |weight| of the linear SVM
 names(imp_svm) <- colnames(X_tr)

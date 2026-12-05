@@ -23,13 +23,18 @@ Each file holds read counts for the 1,881 miRNA precursors in miRBase 21. [data/
 1. **Load the counts.** Every file is matched to its sample through the GDC sample sheet, and the script stops if any file is unmatched. Duplicate files of the same sample are removed.
 2. **Filter low counts.** Keep miRNAs with at least 10 reads in at least 104 samples (the size of the normal group), which leaves **381 of 1,881**.
 3. **Differential expression** with DESeq2, tumor vs normal, with normal as the reference. A DEM has a Benjamini-Hochberg adjusted p-value below 0.05 and a fold change of at least 2 (|log2FC| ≥ 1).
-4. **Variance-stabilising transform**, used for the PCA, the heatmap and the ML features. It is computed blind to the labels.
+4. **Variance-stabilising transform** for the PCA and the heatmap. It is computed blind to the labels.
 5. **Machine learning,** set up so the test set stays unseen:
-   - A stratified 70/30 split is made **before** choosing features, so the test set keeps the same tumor/normal ratio.
-   - The features are the DEMs that DESeq2 finds on the **training samples only**.
-   - Features are standardised with the training set's means and SDs.
-   - The models are a random forest (each tree draws equal numbers of tumors and normals), a linear SVM and a LASSO logistic regression (λ chosen by 10-fold CV). The SVM and LASSO use balanced class weights.
-   - Every model reports P(tumor). Because 91% of samples are tumors, accuracy alone is misleading, so the test set is scored on balanced accuracy, sensitivity, specificity and ROC AUC as well.
+   - **The split is by patient, not by sample.** 103 of the 104 normal samples come from patients whose tumor is also in the data, and 13 patients have two tumor samples. Every sample of a patient goes to the same side, so no patient is in both training and test. The split is stratified, so the test set keeps the same tumor/normal ratio.
+   - Everything is learned from the training patients only:
+     - the features, which are the DEMs that DESeq2 finds on the training samples
+     - the normalisation (DESeq2 size factors and the variance-stabilising transform), which is then applied to the test samples
+     - the scaling of the features
+   - The models are a random forest (each tree draws equal numbers of tumors and normals), a linear SVM and a LASSO logistic regression. LASSO's λ is chosen by 10-fold CV, with the folds also split by patient. The SVM and LASSO use balanced class weights.
+   - Every model reports P(tumor). Because 91% of samples are tumors, accuracy alone is misleading, so the models are also scored on balanced accuracy, sensitivity, specificity and ROC AUC.
+   - Two evaluations:
+     - one held-out test set (30% of the patients), used for the ROC curves and feature importance
+     - 5-fold cross-validation repeated 5 times, also split by patient. The whole pipeline, feature selection included, is refitted in each of the 25 folds. This shows how much the scores change from one split to the next.
 
 ## Results
 
@@ -43,17 +48,27 @@ The strongest ones agree with the breast cancer literature:
 |---|---|
 | ![PCA](results/figures/pca_2d.png) | ![Heatmap](results/figures/heatmap_top50_dems.png) |
 
-**Classification on the held-out test set** (327 tumors, 31 normals; 155 DEM features):
+**Repeated cross-validation** (5 folds × 5 repeats, split by patient; mean ± SD over the 25 test folds, worst fold in brackets):
 
-| Model | Accuracy | Balanced accuracy | Sensitivity (tumor) | Specificity (normal) | ROC AUC |
-|---|---|---|---|---|---|
-| Random forest | 0.989 | 0.994 | 0.988 | 1.000 | 1.000 |
-| Linear SVM | 0.989 | 0.965 | 0.994 | 0.935 | 0.999 |
-| LASSO logistic regression | 0.989 | 0.994 | 0.988 | 1.000 | 0.999 |
+| Model | ROC AUC | Balanced accuracy | Sensitivity (tumor) | Specificity (normal) |
+|---|---|---|---|---|
+| Random forest | 0.990 ± 0.018 (0.953) | 0.982 ± 0.016 | 0.987 ± 0.006 | 0.977 ± 0.031 |
+| Linear SVM | 0.990 ± 0.017 (0.954) | 0.973 ± 0.021 | 0.996 ± 0.004 | 0.950 ± 0.042 |
+| LASSO logistic regression | 0.991 ± 0.015 (0.957) | 0.989 ± 0.010 | 0.987 ± 0.008 | 0.990 ± 0.020 |
 
-LASSO keeps 16 of the 155 miRNAs, which means a small panel is enough. The random forest and LASSO both put miR-139, miR-21, miR-96 and miR-10b in their top 10. The linear SVM spreads its weight across many correlated miRNAs and ranks a different set first ([results/ml_feature_importance.csv](results/ml_feature_importance.csv), [figure](results/figures/feature_importance_top10.png)).
+**Held-out test set** (327 patients: 333 tumor samples and 33 normal samples; 152 DEM features from the training patients). The 95% intervals (Wilson) show how little 33 normal samples can pin down:
 
-Separating tumor from normal tissue is an easy task for miRNA profiles, so these scores show the signal is real. They are not a diagnostic test. The 31 normal samples in the test set are also too few for tight specificity estimates.
+| Model | Balanced accuracy | Sensitivity (tumor) | Specificity (normal) | ROC AUC |
+|---|---|---|---|---|
+| Random forest | 0.976 | 0.982 (0.961–0.992) | 0.970 (0.847–0.995) | 0.972 |
+| Linear SVM | 0.970 | 1.000 (0.989–1.000) | 0.939 (0.804–0.983) | 0.971 |
+| LASSO logistic regression | 0.977 | 0.985 (0.965–0.994) | 0.970 (0.847–0.995) | 0.987 |
+
+Full tables: [results/ml_cv_summary.csv](results/ml_cv_summary.csv), [results/ml_cv_folds.csv](results/ml_cv_folds.csv) and [results/ml_test_metrics.csv](results/ml_test_metrics.csv). The held-out AUCs sit a little below the cross-validation mean but inside its range. The ROC curves show why: all three models score one of the 33 normal samples as more tumor-like than most tumors. With so few normals, one sample like that costs about 0.03 of AUC. Tissue sampled next to a tumor can contain some tumor cells, which may explain it.
+
+**Which miRNAs matter.** On the held-out split LASSO keeps 11 of the 152 miRNAs, so a small panel is enough. Across the 25 cross-validation fits LASSO picks miR-21 every time, miR-10b in 24, miR-96 in 22 and miR-139 in 21 ([results/ml_lasso_stability.csv](results/ml_lasso_stability.csv)). The random forest also ranks miR-139, miR-96, miR-21 and miR-10b in its top 10, so these four are the most dependable markers here. The linear SVM spreads its weight across many correlated miRNAs and ranks a different set first ([results/ml_feature_importance.csv](results/ml_feature_importance.csv), [figure](results/figures/feature_importance_top10.png)).
+
+Separating tumor from normal tissue is an easy task for miRNA profiles, so these scores show the signal is real. They are not a diagnostic test. The normal samples are tissue next to the tumor, from the same patients. Tumor and normal samples may also have been sequenced in different batches, which this analysis does not check, so part of the difference could be technical.
 
 ![ROC curves](results/figures/roc_curves.png)
 
@@ -76,7 +91,11 @@ The thesis ran an earlier version of this script. It had bugs that change the re
 
 - **Scrambled labels in the DESeq2 step.** The expression columns were renamed to sample IDs, but the sample sheet was never reordered to match. DESeq2 pairs labels with columns by position, so 96 of the 104 normal samples were analysed as tumors. That run found only **18 weak DEMs**, all with small fold changes, and several with the wrong direction (miR-9 higher in normal tissue). With the labels matched it finds **154**. The enrichment, volcano plot and heatmap in the thesis came from those 18. They are replaced here and in [paper.pdf](paper.pdf).
 - **LASSO predictions were flipped.** The model gives P(normal), and the code labelled every sample with P > 0.5 as a tumor. This produced the thesis's LASSO accuracy of 0.025 and recall of 0.009. The random forest and SVM also scored the normal-class probability. The ROC package's automatic direction setting hid all of this in the AUCs.
-- **ML set-up.** Features were chosen using every sample (test set included). The split was not stratified. Accuracy, precision and recall were the only metrics, on data that is 91% tumors.
+- **ML set-up.**
+  - Features were chosen using every sample, test set included.
+  - The split was by sample and not stratified, so one patient's samples could be on both sides.
+  - There was a single split, with no measure of how much the scores vary.
+  - Accuracy, precision and recall were the only metrics, on data that is 91% tumors.
 - **Smaller fixes:**
   - duplicate sample files are removed
   - normalization is VST, as the thesis describes (the old code used a log transform)
@@ -90,7 +109,7 @@ R 4.6 with the packages loaded at the top of [R/analysis.R](R/analysis.R) (DESeq
 Rscript R/analysis.R
 ```
 
-The full run takes a few minutes. DESeq2 reports many outliers by Cook's distance, which is common in large TCGA cohorts. With this many samples DESeq2 replaces those counts and refits automatically.
+The full run takes a while, because the cross-validation refits the whole pipeline, DESeq2 included, 25 times. DESeq2 reports many outliers by Cook's distance, which is common in large TCGA cohorts. With this many samples DESeq2 replaces those counts and refits automatically.
 
 Then, for the enrichment step (it reads TAM's saved output, so it needs no web access):
 

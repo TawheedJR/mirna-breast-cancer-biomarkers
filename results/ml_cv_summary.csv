@@ -1,0 +1,4 @@
+"Model","Fits","ROC_AUC_mean","ROC_AUC_sd","ROC_AUC_min","ROC_AUC_max","Balanced_accuracy_mean","Balanced_accuracy_sd","Balanced_accuracy_min","Balanced_accuracy_max","Sensitivity_tumor_mean","Sensitivity_tumor_sd","Sensitivity_tumor_min","Sensitivity_tumor_max","Specificity_normal_mean","Specificity_normal_sd","Specificity_normal_min","Specificity_normal_max"
+"Random Forest",25,0.99,0.018,0.953,1,0.982,0.016,0.945,0.998,0.987,0.006,0.972,0.995,0.977,0.031,0.905,1
+"SVM (linear)",25,0.99,0.017,0.954,1,0.973,0.021,0.926,1,0.996,0.004,0.986,1,0.95,0.042,0.857,1
+"LASSO logistic regression",25,0.991,0.015,0.957,1,0.989,0.01,0.968,1,0.987,0.008,0.968,1,0.99,0.02,0.95,1
