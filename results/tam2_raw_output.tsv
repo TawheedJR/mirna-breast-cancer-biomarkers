@@ -1,0 +1,967 @@
+Category	Term	Count	Percent	Fold	P-value	Bonferroni	FDR	miRNA
+Function	T-Cell Differentiation	4	0.25	3.3344155844156	0.004922826	4.755449916	0.016908837130435	hsa-mir-139,hsa-let-7c,hsa-mir-155,hsa-mir-21
+Function	Aging	21	0.33333333333333	4.4458874458874	1.53114e-10	1.47908124e-07	1.990482e-09	hsa-mir-590,hsa-mir-7-1,hsa-mir-9-1,hsa-mir-96,hsa-let-7c,hsa-mir-200c,hsa-mir-451a,hsa-mir-145,hsa-mir-100,hsa-mir-18a,hsa-mir-21,hsa-mir-141,hsa-mir-181b-2,hsa-mir-9-3,hsa-mir-9-2,hsa-mir-195,hsa-mir-204,hsa-mir-181b-1,hsa-mir-511,hsa-mir-144,hsa-mir-155
+Function	Angiogenesis	21	0.32307692307692	4.3090909090909	3.096551e-10	2.991268266e-07	3.9261208358025e-09	hsa-mir-486-2,hsa-mir-133a-1,hsa-mir-891a,hsa-mir-190b,hsa-mir-149,hsa-mir-486-1,hsa-mir-129-1,hsa-mir-184,hsa-mir-145,hsa-mir-378a,hsa-mir-10b,hsa-mir-18a,hsa-mir-21,hsa-mir-133a-2,hsa-mir-210,hsa-mir-205,hsa-mir-93,hsa-mir-19a,hsa-mir-497,hsa-mir-378c,hsa-mir-143
+Function	Apoptosis	31	0.29245283018868	3.9006370987503	5.606491e-13	5.415870306e-10	8.1671861801418e-12	hsa-mir-203a,hsa-mir-9-1,hsa-mir-96,hsa-mir-203b,hsa-mir-449a,hsa-mir-9-2,hsa-mir-210,hsa-mir-1-2,hsa-mir-497,hsa-mir-144,hsa-mir-155,hsa-mir-7-1,hsa-mir-449b,hsa-mir-326,hsa-mir-18a,hsa-mir-182,hsa-mir-133a-2,hsa-mir-195,hsa-mir-204,hsa-mir-940,hsa-mir-218-2,hsa-mir-145,hsa-mir-494,hsa-mir-143,hsa-mir-133a-1,hsa-let-7c,hsa-mir-551b,hsa-mir-193a,hsa-mir-21,hsa-mir-9-3,hsa-mir-19a
+Function	Autophagy	2	0.25	3.3344155844156	0.0174841	16.8896406	0.0476291	hsa-mir-144,hsa-mir-21
+Function	Carbohydrate Metabolism	5	0.55555555555556	7.4098124098124	1.124431e-05	0.01086200346	7.5723976196721e-05	hsa-mir-429,hsa-mir-451a,hsa-mir-200a,hsa-mir-200b,hsa-mir-21
+Function	Cardiac Remodeling	2	0.22222222222222	2.963924963925	0.02480428	23.96093448	0.066080403527886	hsa-mir-184,hsa-mir-21
+Function	Cardiomyocyte Apoptosis	3	0.42857142857143	5.7161410018553	0.0008903426	0.8600709516	0.0036870235895161	hsa-mir-133a-2,hsa-mir-133a-1,hsa-mir-21
+Function	Cell Cycle	32	0.3855421686747	5.1422312627132	1.73159e-17	1.67271594e-14	2.9394098016529e-16	hsa-mir-9-1,hsa-mir-33b,hsa-mir-96,hsa-mir-200c,hsa-mir-143,hsa-mir-503,hsa-mir-125b-1,hsa-mir-200b,hsa-mir-191,hsa-mir-1-1,hsa-mir-140,hsa-mir-449b,hsa-mir-145,hsa-mir-125b-2,hsa-mir-18a,hsa-mir-182,hsa-mir-141,hsa-mir-196a-2,hsa-mir-21,hsa-mir-449a,hsa-mir-9-3,hsa-mir-196a-1,hsa-mir-210,hsa-mir-195,hsa-mir-9-2,hsa-mir-205,hsa-mir-92b,hsa-mir-1-2,hsa-mir-19a,hsa-mir-494,hsa-mir-155,hsa-mir-497
+Function	Cell Death	29	0.37179487179487	4.9588744588745	1.888374e-15	1.824169284e-12	3.030250153125e-14	hsa-mir-203a,hsa-mir-7-1,hsa-let-7c,hsa-mir-143,hsa-mir-130b,hsa-mir-203b,hsa-mir-129-1,hsa-mir-125b-1,hsa-mir-129-2,hsa-mir-1-1,hsa-mir-184,hsa-mir-145,hsa-mir-885,hsa-mir-10b,hsa-mir-125b-2,hsa-mir-18a,hsa-mir-182,hsa-mir-21,hsa-mir-181b-2,hsa-mir-183,hsa-mir-210,hsa-mir-376c,hsa-mir-205,hsa-mir-181b-1,hsa-mir-1-2,hsa-mir-19a,hsa-mir-494,hsa-mir-497,hsa-mir-155
+Function	Cell Motility	12	0.57142857142857	7.6215213358071	1.74756e-10	1.68814296e-07	2.2575397735849e-09	hsa-mir-584,hsa-mir-9-2,hsa-mir-205,hsa-mir-130b,hsa-mir-200a,hsa-mir-9-1,hsa-mir-145,hsa-mir-100,hsa-mir-10b,hsa-mir-21,hsa-mir-9-3,hsa-mir-143
+Function	Cell Proliferation	32	0.4	5.3350649350649	4.43743e-18	4.28655738e-15	7.6592279159664e-17	hsa-mir-203a,hsa-mir-200a,hsa-let-7c,hsa-mir-9-1,hsa-mir-200c,hsa-mir-224,hsa-mir-379,hsa-mir-429,hsa-mir-503,hsa-mir-203b,hsa-mir-129-1,hsa-mir-125b-1,hsa-mir-200b,hsa-mir-433,hsa-mir-1-1,hsa-mir-140,hsa-mir-449b,hsa-mir-451a,hsa-mir-145,hsa-mir-378a,hsa-mir-125b-2,hsa-mir-21,hsa-mir-9-3,hsa-mir-449a,hsa-mir-210,hsa-mir-9-2,hsa-mir-92b,hsa-mir-1-2,hsa-mir-93,hsa-mir-494,hsa-mir-378c,hsa-mir-143
+Function	Chemosensitivity Of Tumor Cells	4	0.5	6.6688311688312	0.0001035381	0.1000178046	0.00054952779689922	hsa-mir-140,hsa-mir-3127,hsa-mir-145,hsa-mir-21
+Function	Chromatin Remodeling	1	0.14285714285714	1.9053803339518	0.09138421	88.27714686	0.21750077327926	hsa-mir-21
+Function	Cleavage Stage Development	3	0.75	10.003246753247	3.047195e-05	0.0294359037	0.00018462945516224	hsa-mir-375,hsa-mir-21,hsa-mir-140
+Function	Embryonic Development 	8	0.47058823529412	6.2765469824293	8.617091e-07	0.0008324109906	7.0236130611111e-06	hsa-mir-183,hsa-mir-140,hsa-mir-20b,hsa-mir-135b,hsa-mir-130b,hsa-mir-93,hsa-mir-21,hsa-mir-145
+Function	Embryonic Stem Cell Differentiation	9	0.29032258064516	3.8722245496439	4.71463e-05	0.0455433258	0.00026314809836957	hsa-mir-9-1,hsa-mir-200c,hsa-mir-105-2,hsa-mir-130b,hsa-mir-105-1,hsa-mir-21,hsa-mir-9-3,hsa-mir-9-2,hsa-mir-204
+Function	Epithelial-to-Mesenchymal Transition	29	0.34939759036145	4.6601470818338	1.398395e-14	1.35084957e-11	2.1596265639098e-13	hsa-mir-590,hsa-mir-675,hsa-mir-203a,hsa-mir-215,hsa-mir-486-2,hsa-mir-200a,hsa-let-7c,hsa-mir-200c,hsa-mir-429,hsa-mir-203b,hsa-mir-486-1,hsa-mir-129-1,hsa-mir-200b,hsa-mir-191,hsa-mir-129-2,hsa-mir-451a,hsa-mir-184,hsa-mir-145,hsa-mir-100,hsa-mir-18a,hsa-mir-21,hsa-mir-141,hsa-mir-210,hsa-mir-205,hsa-mir-375,hsa-mir-144,hsa-mir-155,hsa-mir-192,hsa-mir-143
+Function	Folliculogenesis	5	0.45454545454545	6.0625737898465	5.444417e-05	0.05259306822	0.00030142405708895	hsa-mir-125b-1,hsa-let-7c,hsa-mir-125b-2,hsa-mir-21,hsa-mir-143
+Function	Granulopoiesis	2	0.2	2.6675324675325	0.033521	32.381286	0.085318629491945	hsa-mir-155,hsa-mir-21
+Function	Heart Development	5	0.45454545454545	6.0625737898465	5.444417e-05	0.05259306822	0.00030142405708895	hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-133a-1,hsa-mir-1-2,hsa-mir-21
+Function	Hepatotoxicity	2	0.33333333333333	4.4458874458874	0.006985286	6.747786276	0.02103779683871	hsa-mir-192,hsa-mir-21
+Function	Hormone-mediated Signaling Pathway 	14	0.24137931034483	3.2194357366771	1.191656e-05	0.01151139696	7.8200045495208e-05	hsa-mir-135b,hsa-mir-133a-1,hsa-mir-9-1,hsa-mir-379,hsa-mir-1-1,hsa-mir-18a,hsa-mir-21,hsa-mir-9-3,hsa-mir-133a-2,hsa-mir-9-2,hsa-mir-1-2,hsa-mir-375,hsa-mir-19a,hsa-mir-7-1
+Function	Immune Response	31	0.33695652173913	4.4942123094297	5.764542e-15	5.568547572e-12	8.9699767181818e-14	hsa-mir-203a,hsa-mir-9-1,hsa-mir-200c,hsa-mir-486-1,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-100,hsa-mir-9-2,hsa-mir-210,hsa-mir-181b-1,hsa-mir-155,hsa-mir-147b,hsa-mir-326,hsa-mir-105-1,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-192,hsa-mir-105-2,hsa-mir-125b-2,hsa-mir-196a-1,hsa-mir-93,hsa-mir-143,hsa-mir-590,hsa-mir-486-2,hsa-mir-342,hsa-mir-200b,hsa-mir-140,hsa-mir-21,hsa-mir-9-3,hsa-mir-181b-2,hsa-mir-19a
+Function	Inflammation	47	0.41964285714286	5.5970547309833	1.838111e-27	1.775615226e-24	3.7014509745098e-26	hsa-mir-584,hsa-mir-203a,hsa-mir-9-1,hsa-mir-33b,hsa-mir-1224,hsa-mir-20b,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-100,hsa-mir-9-2,hsa-mir-210,hsa-mir-181b-1,hsa-mir-1-2,hsa-mir-144,hsa-mir-155,hsa-mir-7-1,hsa-mir-147b,hsa-mir-135b,hsa-mir-335,hsa-mir-1-1,hsa-mir-449b,hsa-mir-105-1,hsa-mir-182,hsa-mir-133a-2,hsa-mir-192,hsa-mir-33a,hsa-mir-105-2,hsa-mir-188,hsa-mir-218-2,hsa-mir-184,hsa-mir-145,hsa-mir-125b-2,hsa-mir-183,hsa-mir-455,hsa-mir-205,hsa-mir-93,hsa-mir-143,hsa-mir-342,hsa-mir-133a-1,hsa-mir-130b,hsa-mir-140,hsa-mir-21,hsa-mir-141,hsa-mir-181b-2,hsa-mir-9-3,hsa-mir-142,hsa-mir-19a
+Function	Innate Immunity	11	0.26190476190476	3.4931972789116	3.17219e-05	0.0306433554	0.00018251199607843	hsa-let-7c,hsa-mir-202,hsa-mir-149,hsa-mir-125b-1,hsa-mir-145,hsa-mir-125b-2,hsa-mir-21,hsa-mir-181b-2,hsa-mir-181b-1,hsa-mir-142,hsa-mir-155
+Function	Latent Virus Replication	5	0.29411764705882	3.9228418640183	0.0009967502	0.9628606932	0.0040702284508946	hsa-mir-93,hsa-mir-125b-1,hsa-mir-155,hsa-mir-125b-2,hsa-mir-21
+Function	Nephrotoxicity	6	0.35294117647059	4.707410236822	0.0001193238	0.1152667908	0.00061119971371571	hsa-mir-130b,hsa-mir-200a,hsa-mir-200c,hsa-mir-200b,hsa-mir-192,hsa-mir-21
+Function	Osteoblast Apoptosis	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-21
+Function	Osteogenesis	19	0.32203389830508	4.2951793968743	2.093981e-09	2.022785646e-06	2.4718603298851e-08	hsa-mir-590,hsa-mir-33a,hsa-mir-96,hsa-mir-200c,hsa-mir-106a,hsa-mir-224,hsa-mir-218-2,hsa-mir-148b,hsa-mir-125b-1,hsa-mir-1-1,hsa-mir-140,hsa-mir-145,hsa-mir-378a,hsa-mir-125b-2,hsa-mir-21,hsa-mir-495,hsa-mir-195,hsa-mir-1-2,hsa-mir-378c
+Function	Oxidative Stress	4	0.4	5.3350649350649	0.000411436	0.397447176	0.0018863605892857	hsa-mir-33a,hsa-mir-503,hsa-mir-21,hsa-mir-141
+Function	Radiation-Induced Bystander Effects	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-21
+Function	Regulation of Nf-Κb Pathway	6	0.85714285714286	11.432282003711	1.171693e-08	1.131855438e-05	1.2405450628866e-07	hsa-mir-9-2,hsa-mir-215,hsa-mir-9-1,hsa-mir-497,hsa-mir-21,hsa-mir-9-3
+Function	Regulation of Stem Cell	29	0.36708860759494	4.8961038961039	2.860449e-15	2.763193734e-12	4.5545443767442e-14	hsa-mir-135b,hsa-mir-203a,hsa-mir-133a-1,hsa-mir-200a,hsa-mir-9-1,hsa-mir-200c,hsa-mir-106a,hsa-mir-143,hsa-mir-429,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-200b,hsa-mir-451a,hsa-mir-145,hsa-mir-125b-2,hsa-mir-21,hsa-mir-182,hsa-mir-141,hsa-mir-9-3,hsa-mir-133a-2,hsa-mir-9-2,hsa-mir-210,hsa-mir-195,hsa-mir-205,hsa-mir-142,hsa-mir-93,hsa-mir-144,hsa-mir-155,hsa-mir-192
+Function	Response to Estrogen	3	0.375	5.0016233766234	0.001677147	1.620124002	0.0063793702555556	hsa-mir-383,hsa-mir-21,hsa-mir-182
+Function	Smooth Muscle Cell Differentiation	3	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-21,hsa-mir-145,hsa-mir-143
+Function	Smooth Muscle Cell Proliferation	6	0.33333333333333	4.4458874458874	0.000183074	0.176849484	0.000910493937046	hsa-mir-147b,hsa-mir-140,hsa-mir-100,hsa-mir-21,hsa-mir-145,hsa-mir-143
+Function	T-Cell Activation	4	0.5	6.6688311688312	0.0001035381	0.1000178046	0.00054952779689922	hsa-mir-451a,hsa-mir-18a,hsa-mir-155,hsa-mir-21
+Function	T-helper 17 Cell Differentiation	10	0.52631578947368	7.0198222829802	1.333748e-08	1.288400568e-05	1.3835951474747e-07	hsa-mir-1-1,hsa-mir-141,hsa-mir-210,hsa-mir-20b,hsa-mir-1-2,hsa-mir-106a,hsa-mir-93,hsa-mir-301a,hsa-mir-155,hsa-mir-21
+Function	Toxicity	7	0.19444444444444	2.5934343434343	0.004118181	3.978162846	0.014385618663265	hsa-mir-224,hsa-mir-1-1,hsa-mir-145,hsa-mir-21,hsa-mir-1-2,hsa-mir-144,hsa-mir-192
+Function	Tumor Cell Radiation Sensitivity	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-21
+Function	Wound Healing	14	0.60869565217391	8.1185770750988	2.000094e-12	1.932090804e-09	2.8332366041379e-11	hsa-mir-147b,hsa-mir-203a,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-184,hsa-mir-145,hsa-mir-378a,hsa-mir-125b-2,hsa-mir-18a,hsa-mir-21,hsa-mir-210,hsa-mir-205,hsa-mir-142,hsa-mir-155
+Function	Cell Differentiation	22	0.39285714285714	5.2397959183673	1.015705e-12	9.8117103e-10	1.4589217272727e-11	hsa-mir-203a,hsa-mir-9-1,hsa-mir-96,hsa-let-7c,hsa-mir-200c,hsa-mir-143,hsa-mir-503,hsa-mir-203b,hsa-mir-218-2,hsa-mir-125b-1,hsa-mir-1-1,hsa-mir-145,hsa-mir-125b-2,hsa-mir-18a,hsa-mir-182,hsa-mir-9-3,hsa-mir-183,hsa-mir-495,hsa-mir-9-2,hsa-mir-210,hsa-mir-1-2,hsa-mir-155
+Function	Circadian Rhythm	5	0.22727272727273	3.0312868949233	0.004385068	4.235975688	0.015291900971138	hsa-mir-96,hsa-mir-191,hsa-mir-182,hsa-mir-183,hsa-mir-192
+Function	Neuron Differentiation	8	0.57142857142857	7.6215213358071	8.645905e-08	8.35194423e-05	8.3374126150235e-07	hsa-mir-183,hsa-mir-9-2,hsa-mir-376c,hsa-mir-9-3,hsa-mir-218-2,hsa-mir-9-1,hsa-mir-96,hsa-mir-182
+Function	Neurotoxicity	7	0.35	4.6681818181818	4.837616e-05	0.04673137056	0.00026928084726287	hsa-mir-210,hsa-mir-92b,hsa-mir-96,hsa-mir-19a,hsa-mir-184,hsa-mir-10b,hsa-mir-7-1
+Function	Vascular Smooth Muscle Cell Differentiation	5	0.55555555555556	7.4098124098124	1.124431e-05	0.01086200346	7.5723976196721e-05	hsa-mir-181b-1,hsa-mir-96,hsa-mir-144,hsa-mir-145,hsa-mir-181b-2
+Function	Cardiotoxicity	4	0.23529411764706	3.1382734912147	0.006558691	6.335695506	0.019928330346154	hsa-mir-486-2,hsa-mir-486-1,hsa-mir-182,hsa-mir-187
+Function	Cholesterol Efflux	6	0.4	5.3350649350649	4.49188e-05	0.0433915608	0.00025347037142857	hsa-mir-33a,hsa-mir-486-2,hsa-mir-486-1,hsa-mir-33b,hsa-mir-378c,hsa-mir-378a
+Function	Cholesterol Metabolism	4	0.5	6.6688311688312	0.0001035381	0.1000178046	0.00054952779689922	hsa-mir-33a,hsa-mir-486-2,hsa-mir-486-1,hsa-mir-33b
+Function	Hematopoiesis	23	0.40350877192982	5.3818637502848	1.573845e-13	1.52033427e-10	2.3596187080292e-12	hsa-mir-486-2,hsa-mir-133a-1,hsa-let-7c,hsa-mir-20b,hsa-mir-218-2,hsa-mir-486-1,hsa-mir-125b-1,hsa-mir-145,hsa-mir-100,hsa-mir-378a,hsa-mir-125b-2,hsa-mir-18a,hsa-mir-196a-2,hsa-mir-133a-2,hsa-mir-196a-1,hsa-mir-99a,hsa-mir-1-2,hsa-mir-142,hsa-mir-19a,hsa-mir-144,hsa-mir-155,hsa-mir-378c,hsa-mir-143
+Function	DNA Damage Repair	5	0.26315789473684	3.5099111414901	0.001925954	1.860471564	0.0071277648936937	hsa-mir-183,hsa-mir-210,hsa-mir-155,hsa-mir-182,hsa-mir-143
+Function	Plasma Cell Differentiation	3	0.375	5.0016233766234	0.001677147	1.620124002	0.0063793702555556	hsa-mir-183,hsa-mir-125b-1,hsa-mir-125b-2
+Function	Adipocyte Lipolysis	4	0.5	6.6688311688312	0.0001035381	0.1000178046	0.00054952779689922	hsa-mir-615,hsa-mir-145,hsa-mir-378a,hsa-mir-378c
+Function	Chondrocyte Development	5	0.33333333333333	4.4458874458874	0.0004574935	0.441938721	0.0019741421197479	hsa-mir-210,hsa-mir-181b-1,hsa-mir-381,hsa-mir-145,hsa-mir-181b-2
+Function	Insulin Resistance	8	0.44444444444444	5.9278499278499	1.613683e-06	0.001558817778	1.27480957e-05	hsa-mir-195,hsa-mir-181b-1,hsa-mir-33b,hsa-mir-494,hsa-mir-145,hsa-mir-378a,hsa-mir-378c,hsa-mir-181b-2
+Function	Intercell Communication	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-145
+Function	Osteoblast Differentiation	10	0.4	5.3350649350649	5.285011e-07	0.0005105320626	4.46724798107e-06	hsa-mir-590,hsa-mir-188,hsa-mir-429,hsa-mir-125b-1,hsa-mir-433,hsa-mir-145,hsa-mir-100,hsa-mir-125b-2,hsa-mir-449a,hsa-mir-204
+Function	Pluripotent Stem Cells Reprogramming	3	0.15	2.0006493506494	0.05724615	55.2997809	0.13998046678571	hsa-mir-181b-1,hsa-mir-145,hsa-mir-181b-2
+Function	Smooth Muscle Cell Senescence	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-145,hsa-mir-143
+Function	Tumor Suppressor MiRNAs	17	0.26153846153846	3.4883116883117	4.864157e-07	0.0004698775662	4.1285035033058e-06	hsa-mir-7-1,hsa-mir-200a,hsa-let-7c,hsa-mir-200c,hsa-mir-143,hsa-mir-125b-1,hsa-mir-200b,hsa-mir-1-1,hsa-mir-451a,hsa-mir-145,hsa-mir-125b-2,hsa-mir-141,hsa-mir-181b-2,hsa-mir-195,hsa-mir-383,hsa-mir-181b-1,hsa-mir-1-2
+Function	Vascular Homeostasis	5	0.41666666666667	5.5573593073593	0.000102177	0.098702982	0.00054796751436031	hsa-mir-145,hsa-mir-378a,hsa-mir-378c,hsa-mir-433,hsa-mir-143
+Function	Cellular Senescence	4	0.57142857142857	7.6215213358071	4.132372e-05	0.03991871352	0.00023643153448468	hsa-mir-335,hsa-mir-494,hsa-mir-378a,hsa-mir-141
+Function	Mesenchymal Stem Cell Proliferation	3	0.375	5.0016233766234	0.001677147	1.620124002	0.0063793702555556	hsa-mir-188,hsa-let-7c,hsa-mir-141
+Function	Mitochondrial Dysfunction	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-141
+Function	Neuron Development	1	0.1	1.3337662337662	0.1692179	163.4644914	0.38662243225806	hsa-mir-141
+Function	Regulation of Akt Pathway	12	0.46153846153846	6.1558441558442	6.409878e-09	6.191942148e-06	7.1166969794595e-08	hsa-mir-7-1,hsa-mir-184,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-141,hsa-mir-181b-2,hsa-mir-196a-1,hsa-mir-205,hsa-mir-181b-1,hsa-mir-19a,hsa-mir-155,hsa-mir-143
+Function	Response to Cytokine	3	0.6	8.0025974025974	0.0001434411	0.1385641026	0.00072927727574257	hsa-mir-210,hsa-mir-155,hsa-mir-141
+Function	Adipocyte Differentiation	8	0.19512195121951	2.6024707000317	0.002579355	2.49165693	0.009443841657754	hsa-mir-33b,hsa-mir-378a,hsa-mir-204,hsa-mir-375,hsa-mir-19a,hsa-mir-378c,hsa-mir-192,hsa-mir-143
+Function	Adiponectin Signaling	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-218-2,hsa-mir-378a
+Function	Cytoskeleton Remodeling	2	0.33333333333333	4.4458874458874	0.006985286	6.747786276	0.02103779683871	hsa-mir-378a,hsa-mir-378c
+Function	Lipid Metabolism	14	0.31111111111111	4.1494949494949	3.274793e-07	0.0003163450038	2.8745405222222e-06	hsa-mir-33a,hsa-mir-33b,hsa-mir-224,hsa-mir-379,hsa-mir-335,hsa-mir-378a,hsa-mir-10b,hsa-mir-196a-2,hsa-mir-196a-1,hsa-mir-204,hsa-mir-375,hsa-mir-192,hsa-mir-378c,hsa-mir-143
+Function	Mesenchymal-to-Epithelial Transition	3	0.75	10.003246753247	3.047195e-05	0.0294359037	0.00018462945516224	hsa-mir-203b,hsa-mir-203a,hsa-mir-182
+Function	Retinal Pigment Epithelium Development 	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-182
+Function	Glucose Metabolism	8	0.28571428571429	3.8107606679035	0.0001188842	0.1148421372	0.0006120003679198	hsa-let-7c,hsa-mir-129-1,hsa-mir-125b-1,hsa-mir-129-2,hsa-mir-125b-2,hsa-mir-195,hsa-mir-375,hsa-mir-144
+Function	Megakaryocyte Differentiation	3	0.6	8.0025974025974	0.0001434411	0.1385641026	0.00072927727574257	hsa-mir-10b,hsa-mir-125b-2,hsa-mir-125b-1
+Function	Cell Adhesion	3	0.375	5.0016233766234	0.001677147	1.620124002	0.0063793702555556	hsa-mir-200a,hsa-mir-200b,hsa-mir-200c
+Function	Cell Migration	3	0.27272727272727	3.6375442739079	0.006611761	6.386961126	0.02003032019764	hsa-mir-142,hsa-mir-200a,hsa-mir-200b
+Function	Dendritic Cell Differentiation	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-200a
+Function	Erythrocyte Differentiation	5	0.55555555555556	7.4098124098124	1.124431e-05	0.01086200346	7.5723976196721e-05	hsa-mir-210,hsa-mir-451a,hsa-mir-218-2,hsa-mir-142,hsa-mir-200a
+Function	Hepatic Stellate Cell Activation	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-200a
+Function	Peritoneal Cavity Homeostasis(26495316)	9	0.39130434782609	5.2190852625635	2.061783e-06	0.001991682378	1.6102290045627e-05	hsa-mir-200a,hsa-mir-193a,hsa-mir-200b,hsa-mir-335,hsa-mir-100,hsa-mir-205,hsa-mir-93,hsa-mir-497,hsa-mir-192
+Function	Podocyte Differentiation	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-200a
+Function	Type II Pneumocyte Differentiation	3	0.75	10.003246753247	3.047195e-05	0.0294359037	0.00018462945516224	hsa-mir-200b,hsa-mir-200c,hsa-mir-200a
+Function	Chemotaxis	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-210,hsa-mir-451a
+Function	Bone Regeneration	14	0.46666666666667	6.2242424242424	3.981521e-10	3.846149286e-07	5.017204990184e-09	hsa-mir-337,hsa-mir-20b,hsa-mir-130b,hsa-mir-148b,hsa-mir-1-1,hsa-mir-196a-2,hsa-mir-377,hsa-mir-196a-1,hsa-mir-210,hsa-mir-1-2,hsa-mir-93,hsa-mir-19a,hsa-mir-155,hsa-mir-143
+Function	Onco-MiRNAs	13	0.35135135135135	4.6862056862057	1.340668e-07	0.0001295085288	1.2574119050228e-06	hsa-mir-203a,hsa-mir-106a,hsa-mir-224,hsa-mir-20b,hsa-mir-191,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-196a-1,hsa-mir-210,hsa-mir-455,hsa-mir-93,hsa-mir-19a,hsa-mir-155
+Function	Response to Hypoxia	6	0.5	6.6688311688312	6.711291e-06	0.006483107106	4.6103651217391e-05	hsa-mir-210,hsa-mir-433,hsa-mir-200b,hsa-mir-155,hsa-mir-18a,hsa-mir-143
+Function	Cardiac Regeneration	7	0.31818181818182	4.2438016528926	0.0001078033	0.1041379878	0.00056057716	hsa-mir-133a-1,hsa-let-7c,hsa-mir-1-1,hsa-mir-100,hsa-mir-133a-2,hsa-mir-99a,hsa-mir-1-2
+Function	Cardiogenesis	6	0.85714285714286	11.432282003711	1.171693e-08	1.131855438e-05	1.2405450628866e-07	hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-99a,hsa-mir-133a-1,hsa-mir-1-2,hsa-let-7c
+Function	Brain Development	12	0.33333333333333	4.4458874458874	7.332208e-07	0.0007082912928	6.0973098105263e-06	hsa-mir-135b,hsa-mir-9-1,hsa-mir-106a,hsa-mir-218-2,hsa-mir-191,hsa-mir-184,hsa-mir-326,hsa-mir-10b,hsa-mir-9-3,hsa-mir-9-2,hsa-mir-155,hsa-mir-192
+Function	DNA Damage Response	4	0.25	3.3344155844156	0.004922826	4.755449916	0.016908837130435	hsa-mir-18a,hsa-mir-452,hsa-mir-196a-2,hsa-mir-143
+Function	Cholesterol Homeostasis	3	0.33333333333333	4.4458874458874	0.00284374	2.74705284	0.01037485250444	hsa-mir-33a,hsa-mir-33b,hsa-mir-144
+Function	Keratinocyte Apoptosis(24184144)	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-18a,hsa-mir-184
+Function	Anti-Cell Proliferation(Hwang Etal Bjc2007)	1	0.125	1.6672077922078	0.1160176	112.0730016	0.27110369783845	hsa-let-7c
+Function	Cell Division	1	0.058823529411765	0.78456837280367	0.3681928	355.6742448	0.80797864444444	hsa-let-7c
+Function	Transdifferentiation	1	0.125	1.6672077922078	0.1160176	112.0730016	0.27110369783845	hsa-mir-193a
+Function	Regulation of Wnt Signaling Pathway	3	0.5	6.6688311688312	0.0004051889	0.3914124774	0.0019132367829885	hsa-mir-203a,hsa-mir-203b,hsa-mir-142
+Function	Cytokine Secretion	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-301a
+Function	Pancreas Development	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-375
+Function	Immune System(Xiao's Cell2010)	8	0.38095238095238	5.0810142238714	8.009167e-06	0.007736855322	5.4293165075908e-05	hsa-mir-20b,hsa-mir-181b-1,hsa-mir-18a,hsa-mir-19a,hsa-mir-93,hsa-mir-155,hsa-mir-106a,hsa-mir-181b-2
+Function	Osteoclast Differentiation	4	0.28571428571429	3.8107606679035	0.002551933	2.465167278	0.0093936745197133	hsa-mir-503,hsa-mir-7-1,hsa-mir-181b-1,hsa-mir-181b-2
+Function	Vascular Inflammation	2	0.13333333333333	1.778354978355	0.09662328	93.33808848	0.2278578841791	hsa-mir-181b-1,hsa-mir-181b-2
+Function	Endothelial Cell Proliferation	2	0.33333333333333	4.4458874458874	0.006985286	6.747786276	0.02103779683871	hsa-mir-449a,hsa-mir-433
+Function	Adipogenesis	4	0.2	2.6675324675325	0.01367768	13.21263888	0.03968072700565	hsa-mir-188,hsa-mir-140,hsa-mir-204,hsa-mir-455
+Function	Cardiomyocyte Proliferation	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-204
+Function	Chondrogenic Differentiation	2	0.33333333333333	4.4458874458874	0.006985286	6.747786276	0.02103779683871	hsa-mir-495,hsa-mir-140
+Function	Hepatic Stellate Cell Differentiation	1	0.2	2.6675324675325	0.04804596	46.41239736	0.12093921794118	hsa-mir-92b
+Function	Muscle Damage	4	0.5	6.6688311688312	0.0001035381	0.1000178046	0.00054952779689922	hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-133a-1,hsa-mir-1-2
+Function	Muscle Development	4	0.19047619047619	2.5405071119357	0.01689069	16.31640654	0.046134943164894	hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-133a-1,hsa-mir-1-2
+Function	Skeletal Muscle Cell Differentiation	5	0.22727272727273	3.0312868949233	0.004385068	4.235975688	0.015291900971138	hsa-mir-133a-1,hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-1-2,hsa-mir-494
+Function	Toll-Like Receptor Signaling Pathway 	4	0.66666666666667	8.8917748917749	1.256725e-05	0.0121399635	8.2207425159236e-05	hsa-mir-133a-2,hsa-mir-149,hsa-mir-133a-1,hsa-mir-381
+Function	Natural Killer Cell Activation	1	0.2	2.6675324675325	0.04804596	46.41239736	0.12093921794118	hsa-mir-155
+Function	Epidermal Cell Differentiation	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-203a
+Function	Myofibroblast Differentiation	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-218-2
+Function	Cardiomyocyte Differentiation	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-590
+Function	Neural Stem Cell Differentiation	1	0.16666666666667	2.2229437229437	0.06857629	66.24469614	0.16669313569231	hsa-mir-7-1
+Function	Cell Growth	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-143
+Function	Myogensis	2	0.25	3.3344155844156	0.0174841	16.8896406	0.0476291	hsa-mir-135b,hsa-mir-143
+Function	Stress Response	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-143
+Function	Vascular Smooth Muscle Cell Migration	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-379
+Function	Extracellular Matrix Remodeling	2	0.4	5.3350649350649	0.003695237	3.569598942	0.013246102614311	hsa-mir-1-2,hsa-mir-1-1
+Function	Cell Proliferation(Hwang Etal Bjc2007)	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-18a,hsa-mir-19a
+Function	Endothelial Cell Apoptosis	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-19a
+Function	Neutrophil Differentiation	3	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-9-1,hsa-mir-9-3,hsa-mir-9-2
+Function	Osteoclastogenesis	3	0.5	6.6688311688312	0.0004051889	0.3914124774	0.0019132367829885	hsa-mir-9-2,hsa-mir-9-1,hsa-mir-9-3
+Function	Myoblast Differentiation	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-106a
+Function	DNA Synthesis	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-149
+Disease	Alzheimer's Disease	30	0.3	4.0012987012987	6.159317e-13	5.949900222e-10	8.9093219140845e-12	hsa-mir-9-1,hsa-mir-33b,hsa-mir-200c,hsa-mir-125b-1,hsa-mir-937,hsa-mir-100,hsa-mir-885,hsa-mir-9-2,hsa-mir-181b-1,hsa-mir-375,hsa-mir-155,hsa-mir-7-1,hsa-mir-195,hsa-mir-33a,hsa-mir-139,hsa-mir-188,hsa-mir-125b-2,hsa-mir-511,hsa-mir-93,hsa-mir-143,hsa-mir-342,hsa-mir-483,hsa-mir-301a,hsa-mir-148b,hsa-mir-200b,hsa-mir-191,hsa-mir-21,hsa-mir-9-3,hsa-mir-181b-2,hsa-mir-142
+Disease	Behcet's Disease	4	0.57142857142857	7.6215213358071	4.132372e-05	0.03991871352	0.00023643153448468	hsa-mir-139,hsa-mir-155,hsa-mir-196a-2,hsa-mir-182
+Disease	Carcinoma, Adrenocortical	16	0.53333333333333	7.1134199134199	1.628133e-12	1.572776478e-09	2.3223508208333e-11	hsa-mir-139,hsa-mir-203a,hsa-mir-483,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-200b,hsa-mir-335,hsa-mir-145,hsa-mir-100,hsa-mir-125b-2,hsa-mir-210,hsa-mir-195,hsa-mir-205,hsa-mir-375,hsa-mir-192,hsa-mir-7-1
+Disease	Carcinoma, Bladder	47	0.39166666666667	5.2239177489177	8.31657e-26	8.03380662e-23	1.5964705401869e-24	hsa-mir-9-1,hsa-mir-96,hsa-mir-200c,hsa-mir-224,hsa-mir-20b,hsa-mir-125b-1,hsa-mir-100,hsa-mir-9-2,hsa-mir-210,hsa-mir-99a,hsa-mir-1-2,hsa-mir-375,hsa-mir-497,hsa-mir-144,hsa-mir-155,hsa-mir-335,hsa-mir-1-1,hsa-mir-451a,hsa-mir-10b,hsa-mir-196a-2,hsa-mir-182,hsa-mir-133a-2,hsa-mir-195,hsa-mir-192,hsa-mir-139,hsa-mir-218-2,hsa-mir-145,hsa-mir-125b-2,hsa-mir-183,hsa-mir-196a-1,hsa-mir-205,hsa-mir-93,hsa-mir-143,hsa-mir-133a-1,hsa-mir-200a,hsa-let-7c,hsa-mir-193a,hsa-mir-106a,hsa-mir-130b,hsa-mir-200b,hsa-mir-140,hsa-mir-21,hsa-mir-9-3,hsa-mir-141,hsa-mir-495,hsa-mir-92b,hsa-mir-19a
+Disease	Carcinoma, Breast	100	0.28735632183908	3.8326615912823	9.102191e-46	8.792716506e-43	2.05449454e-44	hsa-mir-33b,hsa-mir-125b-1,hsa-mir-345,hsa-mir-449a,hsa-mir-365a,hsa-mir-376c,hsa-mir-375,hsa-mir-135b,hsa-mir-215,hsa-mir-202,hsa-mir-451a,hsa-mir-10b,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-184,hsa-mir-365b,hsa-mir-183,hsa-mir-486-2,hsa-mir-342,hsa-mir-130b,hsa-mir-495,hsa-mir-200c,hsa-mir-224,hsa-mir-20b,hsa-mir-486-1,hsa-mir-493,hsa-mir-210,hsa-mir-99a,hsa-mir-1-2,hsa-mir-497,hsa-mir-155,hsa-mir-7-1,hsa-mir-190b,hsa-mir-429,hsa-mir-335,hsa-mir-1-1,hsa-mir-449b,hsa-mir-133a-2,hsa-mir-195,hsa-mir-33a,hsa-mir-940,hsa-mir-105-2,hsa-mir-381,hsa-mir-494,hsa-mir-590,hsa-let-7c,hsa-mir-301a,hsa-mir-193a,hsa-mir-106a,hsa-mir-1258,hsa-mir-200b,hsa-mir-140,hsa-mir-760,hsa-mir-377,hsa-mir-92b,hsa-mir-142,hsa-mir-378c,hsa-mir-203a,hsa-mir-9-1,hsa-mir-96,hsa-mir-203b,hsa-mir-129-1,hsa-mir-100,hsa-mir-144,hsa-mir-3200,hsa-mir-129-2,hsa-mir-378a,hsa-mir-182,hsa-mir-204,hsa-mir-139,hsa-mir-145,hsa-mir-125b-2,hsa-mir-196a-1,hsa-mir-455,hsa-mir-205,hsa-mir-143,hsa-mir-149,hsa-mir-191,hsa-mir-21,hsa-mir-141,hsa-mir-181b-2,hsa-mir-1307,hsa-mir-9-2,hsa-mir-181b-1,hsa-mir-452,hsa-mir-4728,hsa-mir-105-1,hsa-mir-592,hsa-mir-192,hsa-mir-379,hsa-mir-503,hsa-mir-218-2,hsa-mir-675,hsa-mir-93,hsa-mir-133a-1,hsa-mir-200a,hsa-mir-519a-1,hsa-mir-148b,hsa-mir-9-3,hsa-mir-19a
+Disease	Carcinoma, Cervical	52	0.3768115942029	5.0257858083945	1.21944e-27	1.17797904e-24	2.4799304554455e-26	hsa-mir-203a,hsa-mir-9-1,hsa-mir-96,hsa-mir-224,hsa-mir-20b,hsa-mir-203b,hsa-mir-129-1,hsa-mir-125b-1,hsa-mir-100,hsa-mir-9-2,hsa-mir-99a,hsa-mir-376c,hsa-mir-181b-1,hsa-mir-375,hsa-mir-497,hsa-mir-155,hsa-mir-135b,hsa-mir-215,hsa-mir-432,hsa-mir-429,hsa-mir-129-2,hsa-mir-335,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-182,hsa-mir-133a-2,hsa-mir-195,hsa-mir-33a,hsa-mir-139,hsa-mir-503,hsa-mir-218-2,hsa-mir-145,hsa-mir-125b-2,hsa-mir-187,hsa-mir-183,hsa-mir-196a-1,hsa-mir-205,hsa-mir-93,hsa-mir-494,hsa-mir-143,hsa-mir-590,hsa-mir-342,hsa-mir-133a-1,hsa-mir-200a,hsa-mir-337,hsa-mir-148b,hsa-mir-200b,hsa-mir-21,hsa-mir-9-3,hsa-mir-141,hsa-mir-181b-2,hsa-mir-142
+Disease	Carcinoma, Colon	92	0.29206349206349	3.8954442383014	1.364109e-41	1.317729294e-38	3.0127740709677e-40	hsa-mir-584,hsa-mir-203a,hsa-mir-9-1,hsa-mir-454,hsa-mir-96,hsa-mir-200c,hsa-mir-224,hsa-mir-20b,hsa-mir-486-1,hsa-mir-203b,hsa-mir-129-1,hsa-mir-125b-1,hsa-mir-1307,hsa-mir-100,hsa-mir-885,hsa-mir-493,hsa-mir-345,hsa-mir-9-2,hsa-mir-210,hsa-mir-365a,hsa-mir-376c,hsa-mir-99a,hsa-mir-181b-1,hsa-mir-1-2,hsa-mir-375,hsa-mir-497,hsa-mir-144,hsa-mir-155,hsa-mir-7-1,hsa-mir-135b,hsa-mir-215,hsa-mir-202,hsa-mir-429,hsa-mir-129-2,hsa-mir-1-1,hsa-mir-335,hsa-mir-451a,hsa-mir-326,hsa-mir-378a,hsa-mir-10b,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-182,hsa-mir-133a-2,hsa-mir-195,hsa-mir-204,hsa-mir-592,hsa-mir-192,hsa-mir-877,hsa-mir-139,hsa-mir-301b,hsa-mir-503,hsa-mir-218-2,hsa-mir-675,hsa-mir-145,hsa-mir-365b,hsa-mir-32,hsa-mir-125b-2,hsa-mir-187,hsa-mir-183,hsa-mir-196a-1,hsa-mir-455,hsa-mir-205,hsa-mir-93,hsa-mir-494,hsa-mir-143,hsa-mir-590,hsa-mir-486-2,hsa-mir-342,hsa-mir-133a-1,hsa-mir-483,hsa-mir-200a,hsa-let-7c,hsa-mir-301a,hsa-mir-337,hsa-mir-193a,hsa-mir-106a,hsa-mir-149,hsa-mir-130b,hsa-mir-148b,hsa-mir-200b,hsa-mir-191,hsa-mir-140,hsa-mir-760,hsa-mir-1269a,hsa-mir-21,hsa-mir-141,hsa-mir-181b-2,hsa-mir-9-3,hsa-mir-142,hsa-mir-19a,hsa-mir-378c
+Disease	Carcinoma, Gastric	88	0.32	4.2680519480519	4.713316e-43	4.553063256e-40	1.0522990286957e-41	hsa-mir-203a,hsa-mir-9-1,hsa-mir-33b,hsa-mir-96,hsa-mir-200c,hsa-mir-224,hsa-mir-486-1,hsa-mir-203b,hsa-mir-129-1,hsa-mir-125b-1,hsa-mir-100,hsa-mir-449a,hsa-mir-9-2,hsa-mir-210,hsa-mir-99a,hsa-mir-365a,hsa-mir-383,hsa-mir-181b-1,hsa-mir-1-2,hsa-mir-375,hsa-mir-497,hsa-mir-144,hsa-mir-155,hsa-mir-7-1,hsa-mir-135b,hsa-mir-215,hsa-mir-202,hsa-mir-190b,hsa-mir-429,hsa-mir-433,hsa-mir-129-2,hsa-mir-1-1,hsa-mir-335,hsa-mir-451a,hsa-mir-326,hsa-mir-378a,hsa-mir-10b,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-182,hsa-mir-133a-2,hsa-mir-204,hsa-mir-192,hsa-mir-139,hsa-mir-940,hsa-mir-503,hsa-mir-218-2,hsa-mir-675,hsa-mir-145,hsa-mir-365b,hsa-mir-32,hsa-mir-125b-2,hsa-mir-187,hsa-mir-381,hsa-mir-183,hsa-mir-196a-1,hsa-mir-455,hsa-mir-205,hsa-mir-93,hsa-mir-494,hsa-mir-143,hsa-mir-486-2,hsa-mir-133a-1,hsa-mir-483,hsa-let-7c,hsa-mir-301a,hsa-mir-337,hsa-mir-551b,hsa-mir-193a,hsa-mir-106a,hsa-mir-519a-1,hsa-mir-149,hsa-mir-130b,hsa-mir-148b,hsa-mir-200b,hsa-mir-191,hsa-mir-140,hsa-mir-760,hsa-mir-21,hsa-mir-141,hsa-mir-181b-2,hsa-mir-9-3,hsa-mir-377,hsa-mir-495,hsa-mir-92b,hsa-mir-142,hsa-mir-19a,hsa-mir-378c
+Disease	Carcinoma, Hepatocellular	105	0.30973451327434	4.1311343523733	8.433644e-53	8.146900104e-50	1.9247449751111e-51	hsa-mir-203a,hsa-mir-9-1,hsa-mir-33b,hsa-mir-96,hsa-mir-200c,hsa-mir-224,hsa-mir-20b,hsa-mir-486-1,hsa-mir-203b,hsa-mir-129-1,hsa-mir-125b-1,hsa-mir-1307,hsa-mir-100,hsa-mir-885,hsa-mir-345,hsa-mir-449a,hsa-mir-9-2,hsa-mir-210,hsa-mir-99a,hsa-mir-365a,hsa-mir-1-2,hsa-mir-375,hsa-mir-452,hsa-mir-144,hsa-mir-497,hsa-mir-155,hsa-mir-7-1,hsa-mir-135b,hsa-mir-215,hsa-mir-432,hsa-mir-202,hsa-mir-190b,hsa-mir-429,hsa-mir-615,hsa-mir-129-2,hsa-mir-1-1,hsa-mir-335,hsa-mir-449b,hsa-mir-451a,hsa-mir-3127,hsa-mir-326,hsa-mir-105-1,hsa-mir-378a,hsa-mir-10b,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-182,hsa-mir-133a-2,hsa-mir-195,hsa-mir-204,hsa-mir-592,hsa-mir-192,hsa-mir-877,hsa-mir-33a,hsa-mir-139,hsa-mir-940,hsa-mir-105-2,hsa-mir-188,hsa-mir-379,hsa-mir-503,hsa-mir-218-2,hsa-mir-675,hsa-mir-184,hsa-mir-145,hsa-mir-32,hsa-mir-125b-2,hsa-mir-365b,hsa-mir-187,hsa-mir-183,hsa-mir-196a-1,hsa-mir-1269b,hsa-mir-433,hsa-mir-455,hsa-mir-205,hsa-mir-511,hsa-mir-494,hsa-mir-93,hsa-mir-143,hsa-mir-590,hsa-mir-486-2,hsa-mir-342,hsa-mir-133a-1,hsa-mir-483,hsa-mir-200a,hsa-let-7c,hsa-mir-301a,hsa-mir-193a,hsa-mir-106a,hsa-mir-149,hsa-mir-130b,hsa-mir-148b,hsa-mir-200b,hsa-mir-191,hsa-mir-140,hsa-mir-760,hsa-mir-1269a,hsa-mir-1468,hsa-mir-21,hsa-mir-141,hsa-mir-9-3,hsa-mir-377,hsa-mir-92b,hsa-mir-142,hsa-mir-19a,hsa-mir-378c
+Disease	Carcinoma, Lung	71	0.33333333333333	4.4458874458874	1.399899e-34	1.352302434e-31	2.9044369151515e-33	hsa-mir-203a,hsa-mir-9-1,hsa-mir-33b,hsa-mir-96,hsa-mir-200c,hsa-mir-224,hsa-mir-486-1,hsa-mir-203b,hsa-mir-129-1,hsa-mir-125b-1,hsa-mir-937,hsa-mir-100,hsa-mir-493,hsa-mir-449a,hsa-mir-9-2,hsa-mir-99a,hsa-mir-383,hsa-mir-1-2,hsa-mir-375,hsa-mir-497,hsa-mir-144,hsa-mir-155,hsa-mir-7-1,hsa-mir-215,hsa-mir-129-2,hsa-mir-1-1,hsa-mir-335,hsa-mir-451a,hsa-mir-378a,hsa-mir-10b,hsa-mir-196a-2,hsa-mir-182,hsa-mir-133a-2,hsa-mir-592,hsa-mir-192,hsa-mir-33a,hsa-mir-139,hsa-mir-301b,hsa-mir-503,hsa-mir-218-2,hsa-mir-145,hsa-mir-32,hsa-mir-125b-2,hsa-mir-187,hsa-mir-183,hsa-mir-196a-1,hsa-mir-205,hsa-mir-93,hsa-mir-494,hsa-mir-143,hsa-mir-486-2,hsa-mir-342,hsa-mir-133a-1,hsa-mir-200a,hsa-let-7c,hsa-mir-193a,hsa-mir-106a,hsa-mir-149,hsa-mir-1258,hsa-mir-130b,hsa-mir-148b,hsa-mir-200b,hsa-mir-299,hsa-mir-140,hsa-mir-21,hsa-mir-141,hsa-mir-9-3,hsa-mir-495,hsa-mir-142,hsa-mir-19a,hsa-mir-378c
+Disease	Carcinoma, Lung. Non-Small-Cell	75	0.34246575342466	4.5676925813912	7.685037e-38	7.423745742e-35	1.6615858945263e-36	hsa-mir-203a,hsa-mir-9-1,hsa-mir-454,hsa-mir-200c,hsa-mir-20b,hsa-mir-486-1,hsa-mir-203b,hsa-mir-129-1,hsa-mir-125b-1,hsa-mir-449a,hsa-mir-210,hsa-mir-99a,hsa-mir-365a,hsa-mir-181b-1,hsa-mir-1-2,hsa-mir-375,hsa-mir-452,hsa-mir-144,hsa-mir-497,hsa-mir-155,hsa-mir-7-1,hsa-mir-135b,hsa-mir-429,hsa-mir-129-2,hsa-mir-1-1,hsa-mir-326,hsa-mir-378a,hsa-mir-10b,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-182,hsa-mir-133a-2,hsa-mir-592,hsa-mir-195,hsa-mir-204,hsa-mir-192,hsa-mir-139,hsa-mir-33a,hsa-mir-301b,hsa-mir-379,hsa-mir-503,hsa-mir-218-2,hsa-mir-675,hsa-mir-184,hsa-mir-145,hsa-mir-365b,hsa-mir-32,hsa-mir-125b-2,hsa-mir-187,hsa-mir-196a-1,hsa-mir-205,hsa-mir-494,hsa-mir-143,hsa-mir-590,hsa-mir-486-2,hsa-mir-342,hsa-mir-133a-1,hsa-mir-483,hsa-mir-200a,hsa-let-7c,hsa-mir-301a,hsa-mir-193a,hsa-mir-149,hsa-mir-148b,hsa-mir-200b,hsa-mir-191,hsa-mir-140,hsa-mir-21,hsa-mir-141,hsa-mir-181b-2,hsa-mir-377,hsa-mir-495,hsa-mir-92b,hsa-mir-142,hsa-mir-378c
+Disease	Carcinoma, Oral	13	0.35135135135135	4.6862056862057	1.340668e-07	0.0001295085288	1.2574119050228e-06	hsa-mir-139,hsa-mir-135b,hsa-mir-203a,hsa-mir-203b,hsa-mir-145,hsa-mir-196a-2,hsa-mir-21,hsa-mir-196a-1,hsa-mir-1269b,hsa-mir-205,hsa-mir-142,hsa-mir-494,hsa-mir-155
+Disease	Carcinoma, Pancreatic	55	0.33132530120482	4.4191049913941	6.545654e-26	6.323101764e-23	1.2804546015238e-24	hsa-mir-96,hsa-mir-200c,hsa-mir-100,hsa-mir-885,hsa-mir-345,hsa-mir-210,hsa-mir-99a,hsa-mir-365a,hsa-mir-181b-1,hsa-mir-375,hsa-mir-497,hsa-mir-155,hsa-mir-7-1,hsa-mir-135b,hsa-mir-215,hsa-mir-202,hsa-mir-429,hsa-mir-335,hsa-mir-10b,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-182,hsa-mir-133a-2,hsa-mir-195,hsa-mir-204,hsa-mir-192,hsa-mir-33a,hsa-mir-139,hsa-mir-940,hsa-mir-301b,hsa-mir-218-2,hsa-mir-145,hsa-mir-365b,hsa-mir-183,hsa-mir-196a-1,hsa-mir-205,hsa-mir-93,hsa-mir-494,hsa-mir-143,hsa-mir-133a-1,hsa-mir-483,hsa-mir-200a,hsa-let-7c,hsa-mir-301a,hsa-mir-106a,hsa-mir-130b,hsa-mir-148b,hsa-mir-200b,hsa-mir-191,hsa-mir-21,hsa-mir-141,hsa-mir-181b-2,hsa-mir-377,hsa-mir-1247,hsa-mir-19a
+Disease	Carcinoma, Prostate	81	0.31517509727626	4.2036990247107	2.981875e-38	2.88049125e-35	6.5157140957447e-37	hsa-mir-203a,hsa-mir-9-1,hsa-mir-96,hsa-mir-200c,hsa-mir-224,hsa-mir-129-1,hsa-mir-125b-1,hsa-mir-1307,hsa-mir-100,hsa-mir-345,hsa-mir-449a,hsa-mir-9-2,hsa-mir-210,hsa-mir-99a,hsa-mir-376c,hsa-mir-181b-1,hsa-mir-1-2,hsa-mir-375,hsa-mir-383,hsa-mir-452,hsa-mir-497,hsa-mir-155,hsa-mir-7-1,hsa-mir-135b,hsa-mir-429,hsa-mir-129-2,hsa-mir-1-1,hsa-mir-335,hsa-mir-449b,hsa-mir-378a,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-182,hsa-mir-133a-2,hsa-mir-195,hsa-mir-204,hsa-mir-33a,hsa-mir-139,hsa-mir-940,hsa-mir-188,hsa-mir-301b,hsa-mir-503,hsa-mir-218-2,hsa-mir-3677,hsa-mir-1301,hsa-mir-675,hsa-mir-145,hsa-mir-32,hsa-mir-125b-2,hsa-mir-187,hsa-mir-381,hsa-mir-183,hsa-mir-455,hsa-mir-205,hsa-mir-93,hsa-mir-494,hsa-mir-143,hsa-mir-590,hsa-mir-342,hsa-mir-133a-1,hsa-mir-483,hsa-mir-200a,hsa-let-7c,hsa-mir-301a,hsa-mir-193a,hsa-mir-149,hsa-mir-130b,hsa-mir-654,hsa-mir-200b,hsa-mir-299,hsa-mir-191,hsa-mir-9-3,hsa-mir-21,hsa-mir-141,hsa-mir-181b-2,hsa-mir-377,hsa-mir-495,hsa-mir-1247,hsa-mir-92b,hsa-mir-19a,hsa-mir-378c
+Disease	Carcinoma, Rectal	21	0.4375	5.8352272727273	2.104585e-13	2.03302911e-10	3.1099407122302e-12	hsa-mir-139,hsa-mir-135b,hsa-mir-203a,hsa-mir-486-2,hsa-mir-193a,hsa-mir-486-1,hsa-mir-203b,hsa-mir-145,hsa-mir-18a,hsa-mir-125b-2,hsa-mir-141,hsa-mir-181b-2,hsa-mir-196a-2,hsa-mir-21,hsa-mir-183,hsa-mir-196a-1,hsa-mir-195,hsa-mir-92b,hsa-mir-181b-1,hsa-mir-155,hsa-mir-143
+Disease	Cardiomyopathy, Ischemic	7	0.36842105263158	4.9138755980861	3.098072e-05	0.02992737552	0.00017925182783099	hsa-mir-377,hsa-mir-139,hsa-mir-200a,hsa-mir-483,hsa-mir-155,hsa-mir-21,hsa-mir-141
+Disease	Chronic Brucellosis	2	0.33333333333333	4.4458874458874	0.006985286	6.747786276	0.02103779683871	hsa-mir-139,hsa-mir-494
+Disease	Colitis	6	0.5	6.6688311688312	6.711291e-06	0.006483107106	4.6103651217391e-05	hsa-mir-139,hsa-mir-18a,hsa-mir-19a,hsa-mir-145,hsa-mir-155,hsa-mir-21
+Disease	Early-Stage Breast Carcinoma	12	0.70588235294118	9.414820473644	2.665031e-12	2.574419946e-09	3.723791614966e-11	hsa-mir-133a-2,hsa-mir-139,hsa-mir-181b-2,hsa-mir-365a,hsa-mir-133a-1,hsa-mir-181b-1,hsa-mir-19a,hsa-mir-145,hsa-mir-365b,hsa-mir-155,hsa-mir-18a,hsa-mir-143
+Disease	Epilepsy	5	0.18518518518519	2.4699374699375	0.01272144	12.28891104	0.037275089529244	hsa-mir-139,hsa-mir-342,hsa-mir-301a,hsa-mir-21,hsa-mir-155
+Disease	Gastrointestinal Neoplasms	36	0.4390243902439	5.8555590750713	6.017554e-22	5.812957164e-19	1.113518550991e-20	hsa-mir-139,hsa-mir-7-1,hsa-mir-9-1,hsa-mir-106a,hsa-mir-200c,hsa-mir-20b,hsa-mir-218-2,hsa-mir-130b,hsa-mir-148b,hsa-mir-129-1,hsa-mir-200b,hsa-mir-433,hsa-mir-191,hsa-mir-129-2,hsa-mir-335,hsa-mir-451a,hsa-mir-9-3,hsa-mir-145,hsa-mir-100,hsa-mir-378a,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-21,hsa-mir-141,hsa-mir-181b-2,hsa-mir-196a-1,hsa-mir-9-2,hsa-mir-210,hsa-mir-195,hsa-mir-181b-1,hsa-mir-375,hsa-mir-19a,hsa-mir-497,hsa-mir-93,hsa-mir-155,hsa-mir-378c
+Disease	Glioblastoma	56	0.33136094674556	4.4195804195804	2.043597e-26	1.974114702e-23	4.036104075e-25	hsa-mir-203a,hsa-mir-9-1,hsa-mir-200c,hsa-mir-577,hsa-mir-224,hsa-mir-486-1,hsa-mir-203b,hsa-mir-129-1,hsa-mir-125b-1,hsa-mir-100,hsa-mir-449a,hsa-mir-9-2,hsa-mir-210,hsa-mir-181b-1,hsa-mir-1-2,hsa-mir-452,hsa-mir-144,hsa-mir-155,hsa-mir-147b,hsa-mir-7-1,hsa-mir-135b,hsa-mir-429,hsa-mir-129-2,hsa-mir-1-1,hsa-mir-451a,hsa-mir-326,hsa-mir-10b,hsa-mir-18a,hsa-mir-182,hsa-mir-195,hsa-mir-139,hsa-mir-503,hsa-mir-218-2,hsa-mir-145,hsa-mir-125b-2,hsa-mir-455,hsa-mir-205,hsa-mir-93,hsa-mir-494,hsa-mir-143,hsa-mir-590,hsa-mir-486-2,hsa-let-7c,hsa-mir-106a,hsa-mir-149,hsa-mir-130b,hsa-mir-299,hsa-mir-191,hsa-mir-21,hsa-mir-9-3,hsa-mir-181b-2,hsa-mir-377,hsa-mir-1247,hsa-mir-92b,hsa-mir-142,hsa-mir-19a
+Disease	Glioma	71	0.34134615384615	4.5527597402597	2.171917e-35	2.098071822e-32	4.5521607326531e-34	hsa-mir-584,hsa-mir-203a,hsa-mir-9-1,hsa-mir-454,hsa-mir-96,hsa-mir-200c,hsa-mir-1224,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-767,hsa-mir-449a,hsa-mir-9-2,hsa-mir-210,hsa-mir-365a,hsa-mir-383,hsa-mir-181b-1,hsa-mir-497,hsa-mir-144,hsa-mir-155,hsa-mir-7-1,hsa-mir-135b,hsa-mir-215,hsa-mir-429,hsa-mir-129-2,hsa-mir-335,hsa-mir-451a,hsa-mir-326,hsa-mir-105-1,hsa-mir-378a,hsa-mir-10b,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-182,hsa-mir-133a-2,hsa-mir-592,hsa-mir-195,hsa-mir-204,hsa-mir-33a,hsa-mir-139,hsa-mir-105-2,hsa-mir-218-2,hsa-mir-675,hsa-mir-184,hsa-mir-145,hsa-mir-365b,hsa-mir-125b-2,hsa-mir-381,hsa-mir-183,hsa-mir-196a-1,hsa-mir-455,hsa-mir-205,hsa-mir-93,hsa-mir-494,hsa-mir-143,hsa-mir-342,hsa-mir-133a-1,hsa-mir-200a,hsa-mir-193a,hsa-mir-106a,hsa-mir-149,hsa-mir-130b,hsa-mir-200b,hsa-mir-140,hsa-mir-21,hsa-mir-9-3,hsa-mir-141,hsa-mir-181b-2,hsa-mir-495,hsa-mir-92b,hsa-mir-142,hsa-mir-19a
+Disease	Heart Failure	38	0.31666666666667	4.2235930735931	4.908786e-17	4.741887276e-14	8.1311664870968e-16	hsa-mir-129-1,hsa-mir-125b-1,hsa-mir-210,hsa-mir-365a,hsa-mir-1-2,hsa-mir-375,hsa-mir-497,hsa-mir-155,hsa-mir-429,hsa-mir-129-2,hsa-mir-1-1,hsa-mir-451a,hsa-mir-105-1,hsa-mir-378a,hsa-mir-10b,hsa-mir-182,hsa-mir-133a-2,hsa-mir-195,hsa-mir-204,hsa-mir-192,hsa-mir-33a,hsa-mir-139,hsa-mir-105-2,hsa-mir-218-2,hsa-mir-145,hsa-mir-365b,hsa-mir-125b-2,hsa-mir-205,hsa-mir-494,hsa-mir-342,hsa-mir-133a-1,hsa-let-7c,hsa-mir-130b,hsa-mir-299,hsa-mir-21,hsa-mir-377,hsa-mir-142,hsa-mir-378c
+Disease	Hypertension	13	0.33333333333333	4.4458874458874	2.899716e-07	0.0002801125656	2.5783621922078e-06	hsa-mir-584,hsa-mir-139,hsa-mir-135b,hsa-mir-133a-1,hsa-mir-105-2,hsa-mir-1-1,hsa-mir-105-1,hsa-mir-196a-2,hsa-mir-21,hsa-mir-133a-2,hsa-mir-204,hsa-mir-1-2,hsa-mir-155
+Disease	Leukemia	21	0.3134328358209	4.1804613297151	6.07132e-10	5.86489512e-07	7.5123441445783e-09	hsa-mir-139,hsa-mir-486-2,hsa-mir-9-1,hsa-mir-454,hsa-mir-486-1,hsa-mir-125b-1,hsa-mir-365b,hsa-mir-378a,hsa-mir-125b-2,hsa-mir-18a,hsa-mir-21,hsa-mir-183,hsa-mir-9-3,hsa-mir-9-2,hsa-mir-195,hsa-mir-365a,hsa-mir-511,hsa-mir-19a,hsa-mir-155,hsa-mir-378c,hsa-mir-143
+Disease	Leukemia, Myeloid	8	0.44444444444444	5.9278499278499	1.613683e-06	0.001558817778	1.27480957e-05	hsa-mir-139,hsa-mir-449b,hsa-mir-486-2,hsa-mir-486-1,hsa-mir-19a,hsa-mir-125b-1,hsa-mir-125b-2,hsa-mir-18a
+Disease	Liver Diseases [unspecific]	6	0.20689655172414	2.7595163457232	0.004436579	4.285735314	0.015393130516892	hsa-mir-139,hsa-mir-200a,hsa-let-7c,hsa-mir-200c,hsa-mir-200b,hsa-mir-21
+Disease	Neoplasms [unspecific]	73	0.35096153846154	4.6810064935065	1.563356e-37	1.510201896e-34	3.3104466226804e-36	hsa-mir-203a,hsa-mir-9-1,hsa-mir-96,hsa-mir-200c,hsa-mir-224,hsa-mir-486-1,hsa-mir-203b,hsa-mir-129-1,hsa-mir-125b-1,hsa-mir-100,hsa-mir-885,hsa-mir-493,hsa-mir-449a,hsa-mir-9-2,hsa-mir-210,hsa-mir-376c,hsa-mir-383,hsa-mir-181b-1,hsa-mir-1-2,hsa-mir-375,hsa-mir-452,hsa-mir-144,hsa-mir-497,hsa-mir-155,hsa-mir-7-1,hsa-mir-215,hsa-mir-429,hsa-mir-4728,hsa-mir-129-2,hsa-mir-1-1,hsa-mir-335,hsa-mir-451a,hsa-mir-326,hsa-mir-10b,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-182,hsa-mir-133a-2,hsa-mir-195,hsa-mir-204,hsa-mir-192,hsa-mir-139,hsa-mir-188,hsa-mir-218-2,hsa-mir-1301,hsa-mir-184,hsa-mir-145,hsa-mir-32,hsa-mir-125b-2,hsa-mir-183,hsa-mir-196a-1,hsa-mir-455,hsa-mir-205,hsa-mir-511,hsa-mir-494,hsa-mir-93,hsa-mir-143,hsa-mir-590,hsa-mir-486-2,hsa-mir-133a-1,hsa-mir-200a,hsa-let-7c,hsa-mir-193a,hsa-mir-106a,hsa-mir-149,hsa-mir-200b,hsa-mir-191,hsa-mir-21,hsa-mir-9-3,hsa-mir-141,hsa-mir-181b-2,hsa-mir-495,hsa-mir-142
+Disease	Neurodegenerative Diseases [unspecific]	4	0.21052631578947	2.8079289131921	0.01090409	10.53335094	0.032133430215208	hsa-mir-139,hsa-mir-337,hsa-mir-342,hsa-mir-144
+Disease	Neuroinflammation	7	0.63636363636364	8.4876033057851	1.140655e-07	0.000110187273	1.074727233945e-06	hsa-mir-139,hsa-mir-9-2,hsa-mir-9-1,hsa-mir-494,hsa-mir-93,hsa-mir-155,hsa-mir-9-3
+Disease	Osteoarthritis	16	0.39024390243902	5.2049414000634	9.979846e-10	9.640531236e-07	1.2058002167059e-08	hsa-mir-139,hsa-mir-483,hsa-mir-9-1,hsa-mir-125b-1,hsa-mir-335,hsa-mir-140,hsa-mir-145,hsa-mir-365b,hsa-mir-125b-2,hsa-mir-21,hsa-mir-9-3,hsa-mir-181b-2,hsa-mir-9-2,hsa-mir-204,hsa-mir-365a,hsa-mir-181b-1
+Disease	Squamous Cell Carcinoma, Esophageal	47	0.33098591549296	4.4145783793671	5.588169e-22	5.398171254e-19	1.0434635569091e-20	hsa-mir-203a,hsa-mir-9-1,hsa-mir-33b,hsa-mir-577,hsa-mir-224,hsa-mir-203b,hsa-mir-129-1,hsa-mir-100,hsa-mir-3651,hsa-mir-9-2,hsa-mir-383,hsa-mir-1-2,hsa-mir-375,hsa-mir-155,hsa-mir-7-1,hsa-mir-202,hsa-mir-129-2,hsa-mir-335,hsa-mir-1-1,hsa-mir-449b,hsa-mir-10b,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-133a-2,hsa-mir-195,hsa-mir-139,hsa-mir-218-2,hsa-mir-145,hsa-mir-183,hsa-mir-196a-1,hsa-mir-205,hsa-mir-494,hsa-mir-143,hsa-mir-133a-1,hsa-mir-483,hsa-mir-200a,hsa-let-7c,hsa-mir-337,hsa-mir-193a,hsa-mir-106a,hsa-mir-130b,hsa-mir-148b,hsa-mir-200b,hsa-mir-21,hsa-mir-9-3,hsa-mir-92b,hsa-mir-19a
+Disease	Squamous Cell Carcinoma, Laryngeal or Hypopharyngeal	13	0.46428571428571	6.1924860853432	1.600141e-09	1.545736206e-06	1.9108660546512e-08	hsa-mir-139,hsa-mir-203a,hsa-mir-519a-1,hsa-mir-149,hsa-mir-203b,hsa-mir-140,hsa-mir-451a,hsa-mir-21,hsa-mir-205,hsa-mir-375,hsa-mir-19a,hsa-mir-93,hsa-mir-155
+Disease	Squamous Cell Carcinoma, Oral	37	0.44578313253012	5.9457048975121	7.777096e-23	7.512674736e-20	1.479088442963e-21	hsa-mir-139,hsa-mir-203a,hsa-mir-133a-1,hsa-mir-9-1,hsa-mir-200c,hsa-mir-224,hsa-mir-143,hsa-mir-429,hsa-mir-218-2,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-433,hsa-mir-184,hsa-mir-145,hsa-mir-32,hsa-mir-10b,hsa-mir-125b-2,hsa-mir-196a-2,hsa-mir-21,hsa-mir-3651,hsa-mir-377,hsa-mir-133a-2,hsa-mir-9-3,hsa-mir-196a-1,hsa-mir-9-2,hsa-mir-210,hsa-mir-204,hsa-mir-455,hsa-mir-99a,hsa-mir-92b,hsa-mir-205,hsa-mir-142,hsa-mir-19a,hsa-mir-144,hsa-mir-155,hsa-mir-375,hsa-mir-494
+Disease	ACTH-Secreting Pituitary Adenoma	4	0.36363636363636	4.8500590318772	0.0007089292	0.6848256072	0.002977792590593	hsa-mir-145,hsa-mir-21,hsa-mir-141,hsa-mir-143
+Disease	Acute Cerebral Infarction	2	0.33333333333333	4.4458874458874	0.006985286	6.747786276	0.02103779683871	hsa-mir-210,hsa-mir-21
+Disease	Acute Coronary Syndrome	6	0.27272727272727	3.6375442739079	0.0007586137	0.7328208342	0.0031542359105263	hsa-mir-486-2,hsa-mir-486-1,hsa-mir-100,hsa-mir-21,hsa-mir-92b,hsa-mir-155
+Disease	Acute Kidney Injury	10	0.58823529411765	7.8456837280367	2.493545e-09	2.40876447e-06	2.9267093885714e-08	hsa-mir-449a,hsa-mir-192,hsa-mir-200a,hsa-mir-200c,hsa-mir-125b-1,hsa-mir-145,hsa-mir-200b,hsa-mir-125b-2,hsa-mir-21,hsa-mir-182
+Disease	Acute Myocardial Infarction	17	0.3695652173913	4.92913608131	9.646734e-10	9.318745044e-07	1.1724492092308e-08	hsa-mir-486-2,hsa-mir-133a-1,hsa-mir-486-1,hsa-mir-148b,hsa-mir-125b-1,hsa-mir-191,hsa-mir-1-1,hsa-mir-145,hsa-mir-125b-2,hsa-mir-21,hsa-mir-133a-2,hsa-mir-99a,hsa-mir-204,hsa-mir-1-2,hsa-mir-19a,hsa-mir-144,hsa-mir-497
+Disease	Adenocarcinoma, Colon	9	0.39130434782609	5.2190852625635	2.061783e-06	0.001991682378	1.6102290045627e-05	hsa-mir-135b,hsa-mir-96,hsa-mir-224,hsa-mir-429,hsa-mir-503,hsa-mir-145,hsa-mir-21,hsa-mir-18a,hsa-mir-182
+Disease	Adenocarcinoma, Esophageal	11	0.5	6.6688311688312	6.99168e-09	6.75396288e-06	7.6796314010695e-08	hsa-mir-203a,hsa-mir-224,hsa-mir-149,hsa-mir-203b,hsa-mir-145,hsa-mir-378a,hsa-mir-21,hsa-mir-210,hsa-mir-205,hsa-mir-452,hsa-mir-378c
+Disease	Adenocarcinoma, Gastric	21	0.55263157894737	7.3708133971292	3.261219e-16	3.150337554e-13	5.3163046238095e-15	hsa-mir-203a,hsa-mir-486-2,hsa-mir-483,hsa-mir-96,hsa-let-7c,hsa-mir-193a,hsa-mir-106a,hsa-mir-20b,hsa-mir-486-1,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-299,hsa-mir-145,hsa-mir-100,hsa-mir-125b-2,hsa-mir-21,hsa-mir-381,hsa-mir-455,hsa-mir-205,hsa-mir-93,hsa-mir-143
+Disease	Adenocarcinoma, Gastric-Esophageal Junction	6	0.4	5.3350649350649	4.49188e-05	0.0433915608	0.00025347037142857	hsa-mir-196a-1,hsa-mir-135b,hsa-mir-192,hsa-mir-196a-2,hsa-mir-21,hsa-mir-381
+Disease	Adenocarcinoma, Lung	44	0.43564356435644	5.8104667609618	1.496327e-26	1.445451882e-23	2.9839375320388e-25	hsa-mir-203a,hsa-mir-9-1,hsa-mir-33b,hsa-mir-200c,hsa-mir-224,hsa-mir-203b,hsa-mir-9-2,hsa-mir-210,hsa-mir-99a,hsa-mir-375,hsa-mir-452,hsa-mir-497,hsa-mir-155,hsa-mir-7-1,hsa-mir-215,hsa-mir-202,hsa-mir-449b,hsa-mir-451a,hsa-mir-326,hsa-mir-18a,hsa-mir-182,hsa-mir-133a-2,hsa-mir-592,hsa-mir-195,hsa-mir-192,hsa-mir-145,hsa-mir-187,hsa-mir-183,hsa-mir-205,hsa-mir-511,hsa-mir-494,hsa-mir-590,hsa-mir-342,hsa-mir-133a-1,hsa-mir-483,hsa-mir-200a,hsa-mir-551b,hsa-mir-106a,hsa-mir-519a-1,hsa-mir-149,hsa-mir-200b,hsa-mir-140,hsa-mir-21,hsa-mir-9-3
+Disease	Adenocarcinoma, Pancreatic Ductal	34	0.47887323943662	6.3870495701482	2.209279e-22	2.134163514e-19	4.1631734550459e-21	hsa-mir-483,hsa-mir-200a,hsa-mir-96,hsa-mir-301a,hsa-mir-337,hsa-mir-200c,hsa-mir-940,hsa-mir-106a,hsa-mir-224,hsa-mir-429,hsa-mir-615,hsa-mir-218-2,hsa-mir-125b-1,hsa-mir-200b,hsa-mir-326,hsa-mir-145,hsa-mir-100,hsa-mir-10b,hsa-mir-125b-2,hsa-mir-196a-2,hsa-mir-141,hsa-mir-181b-2,hsa-mir-21,hsa-mir-183,hsa-mir-378a,hsa-mir-196a-1,hsa-mir-210,hsa-mir-99a,hsa-mir-181b-1,hsa-mir-375,hsa-mir-494,hsa-mir-155,hsa-mir-378c,hsa-mir-143
+Disease	Adenocarcinoma, Prostate	2	0.4	5.3350649350649	0.003695237	3.569598942	0.013246102614311	hsa-mir-21,hsa-mir-141
+Disease	Allergy	10	0.47619047619048	6.3512677798392	5.451387e-08	5.266039842e-05	5.3574875110048e-07	hsa-mir-210,hsa-mir-301a,hsa-mir-615,hsa-mir-142,hsa-mir-375,hsa-mir-145,hsa-mir-452,hsa-mir-155,hsa-mir-21,hsa-mir-106a
+Disease	Ankylosing Spondylitis	3	0.33333333333333	4.4458874458874	0.00284374	2.74705284	0.01037485250444	hsa-mir-155,hsa-mir-10b,hsa-mir-21
+Disease	Aortic Aneurysm, Abdominal	5	0.23809523809524	3.1756338899196	0.003396035	3.28056981	0.012259149191564	hsa-mir-205,hsa-mir-181b-1,hsa-mir-155,hsa-mir-21,hsa-mir-181b-2
+Disease	Arrhythmia	5	0.625	8.336038961039	3.995092e-06	0.003859258872	2.8102462219178e-05	hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-133a-1,hsa-mir-1-2,hsa-mir-21
+Disease	Arteriosclerosis Obliterans	8	0.44444444444444	5.9278499278499	1.613683e-06	0.001558817778	1.27480957e-05	hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-133a-1,hsa-mir-1-2,hsa-mir-142,hsa-mir-125b-1,hsa-mir-125b-2,hsa-mir-21
+Disease	Asthma	18	0.4390243902439	5.8555590750713	8.348428e-12	8.064581448e-09	1.1508504102013e-10	hsa-mir-9-1,hsa-mir-200c,hsa-mir-224,hsa-mir-149,hsa-mir-148b,hsa-mir-125b-1,hsa-mir-140,hsa-mir-145,hsa-mir-125b-2,hsa-mir-18a,hsa-mir-196a-2,hsa-mir-187,hsa-mir-21,hsa-mir-9-3,hsa-mir-9-2,hsa-mir-19a,hsa-mir-155,hsa-mir-143
+Disease	Astrocytoma	6	0.35294117647059	4.707410236822	0.0001193238	0.1152667908	0.00061119971371571	hsa-mir-210,hsa-mir-181b-1,hsa-mir-155,hsa-mir-21,hsa-mir-106a,hsa-mir-181b-2
+Disease	Atherosclerosis	31	0.32631578947368	4.3522898154477	1.668754e-14	1.612016364e-11	2.5579259074627e-13	hsa-mir-9-1,hsa-mir-33b,hsa-mir-100,hsa-mir-9-2,hsa-mir-210,hsa-mir-99a,hsa-mir-365a,hsa-mir-181b-1,hsa-mir-497,hsa-mir-144,hsa-mir-155,hsa-mir-135b,hsa-mir-432,hsa-mir-433,hsa-mir-378a,hsa-mir-10b,hsa-mir-182,hsa-mir-133a-2,hsa-mir-33a,hsa-mir-503,hsa-mir-145,hsa-mir-365b,hsa-mir-143,hsa-mir-133a-1,hsa-mir-21,hsa-mir-9-3,hsa-mir-181b-2,hsa-mir-495,hsa-mir-142,hsa-mir-19a,hsa-mir-378c
+Disease	Atopic Dermatitis	5	0.55555555555556	7.4098124098124	1.124431e-05	0.01086200346	7.5723976196721e-05	hsa-mir-200a,hsa-mir-125b-1,hsa-mir-155,hsa-mir-125b-2,hsa-mir-21
+Disease	Atrial Fibrillation	20	0.33333333333333	4.4458874458874	3.987144e-10	3.851581104e-07	4.9936547414634e-09	hsa-mir-590,hsa-mir-486-2,hsa-mir-215,hsa-mir-483,hsa-mir-106a,hsa-mir-486-1,hsa-mir-1-1,hsa-mir-451a,hsa-mir-10b,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-21,hsa-mir-183,hsa-mir-377,hsa-mir-1-2,hsa-mir-93,hsa-mir-19a,hsa-mir-144,hsa-mir-155,hsa-mir-192
+Disease	Autism Spectrum Disorder	11	0.39285714285714	5.2397959183673	2.208929e-07	0.0002133825414	1.9899737570175e-06	hsa-mir-486-2,hsa-mir-106a,hsa-mir-486-1,hsa-mir-148b,hsa-mir-129-1,hsa-mir-129-2,hsa-mir-140,hsa-mir-21,hsa-mir-181b-2,hsa-mir-181b-1,hsa-mir-93
+Disease	Autoimmune Diseases [unspecific]	8	0.22222222222222	2.963924963925	0.0009602196	0.9275721336	0.0039288666501992	hsa-mir-584,hsa-mir-301a,hsa-mir-200c,hsa-mir-106a,hsa-mir-149,hsa-mir-21,hsa-mir-142,hsa-mir-155
+Disease	Barrett's Esophagus	9	0.81818181818182	10.912632821724	4.383112e-11	4.234086192e-08	5.8842562405229e-10	hsa-mir-196a-1,hsa-mir-203a,hsa-mir-205,hsa-mir-215,hsa-mir-203b,hsa-mir-192,hsa-mir-196a-2,hsa-mir-21,hsa-mir-143
+Disease	Biliary Atresia	5	0.83333333333333	11.114718614719	1.621369e-07	0.0001566242454	1.4801297448889e-06	hsa-mir-129-2,hsa-mir-129-1,hsa-mir-200b,hsa-mir-155,hsa-mir-21
+Disease	Bladder Neoplasms	24	0.64864864864865	8.6514566514567	9.55328e-21	9.22846848e-18	1.7212664140351e-19	hsa-mir-203a,hsa-mir-133a-1,hsa-mir-9-1,hsa-mir-1224,hsa-mir-503,hsa-mir-149,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-200b,hsa-mir-1-1,hsa-mir-145,hsa-mir-125b-2,hsa-mir-21,hsa-mir-9-3,hsa-mir-181b-2,hsa-mir-133a-2,hsa-mir-9-2,hsa-mir-210,hsa-mir-99a,hsa-mir-205,hsa-mir-181b-1,hsa-mir-1-2,hsa-mir-93,hsa-mir-143
+Disease	Brain Neoplasms	12	0.5	6.6688311688312	1.756735e-09	1.69700601e-06	2.085742017341e-08	hsa-mir-9-1,hsa-mir-129-1,hsa-mir-191,hsa-mir-129-2,hsa-mir-451a,hsa-mir-21,hsa-mir-9-3,hsa-mir-181b-2,hsa-mir-9-2,hsa-mir-383,hsa-mir-92b,hsa-mir-181b-1
+Disease	Breast Neoplasms	52	0.35135135135135	4.6862056862057	7.226124e-26	6.980435784e-23	1.4002319524528e-24	hsa-mir-9-1,hsa-mir-96,hsa-mir-200c,hsa-mir-20b,hsa-mir-486-1,hsa-mir-125b-1,hsa-mir-493,hsa-mir-345,hsa-mir-9-2,hsa-mir-210,hsa-mir-383,hsa-mir-181b-1,hsa-mir-1-2,hsa-mir-497,hsa-mir-155,hsa-mir-7-1,hsa-mir-135b,hsa-mir-215,hsa-mir-429,hsa-mir-190b,hsa-mir-129-2,hsa-mir-1-1,hsa-mir-335,hsa-mir-451a,hsa-mir-10b,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-182,hsa-mir-133a-2,hsa-mir-195,hsa-mir-204,hsa-mir-218-2,hsa-mir-184,hsa-mir-145,hsa-mir-125b-2,hsa-mir-183,hsa-mir-196a-1,hsa-mir-205,hsa-mir-93,hsa-mir-143,hsa-mir-486-2,hsa-mir-342,hsa-mir-133a-1,hsa-mir-200a,hsa-mir-149,hsa-mir-148b,hsa-mir-200b,hsa-mir-21,hsa-mir-141,hsa-mir-181b-2,hsa-mir-142,hsa-mir-19a
+Disease	Bronchiolitis Obliterans Syndrome	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-21,hsa-mir-144
+Disease	Bronchopulmonary Dysplasia	3	0.1875	2.5008116883117	0.02714878	26.22572148	0.071583561129653	hsa-mir-503,hsa-mir-130b,hsa-mir-21
+Disease	Carcinoma, Basal Cell	3	0.3	4.0012987012987	0.004465277	4.313457582	0.015466574971332	hsa-mir-92b,hsa-mir-375,hsa-mir-21
+Disease	Carcinoma, Biliary Tract	5	0.71428571428571	9.5269016697588	1.064657e-06	0.001028458662	8.6434999130435e-06	hsa-mir-140,hsa-mir-205,hsa-mir-200a,hsa-mir-21,hsa-mir-141
+Disease	Carcinoma, Breast, Triple Negative	20	0.33333333333333	4.4458874458874	3.987144e-10	3.851581104e-07	4.9936547414634e-09	hsa-mir-135b,hsa-mir-7-1,hsa-mir-9-1,hsa-mir-200c,hsa-mir-940,hsa-mir-218-2,hsa-mir-200b,hsa-mir-145,hsa-mir-18a,hsa-mir-182,hsa-mir-21,hsa-mir-493,hsa-mir-9-3,hsa-mir-9-2,hsa-mir-210,hsa-mir-195,hsa-mir-205,hsa-mir-93,hsa-mir-155,hsa-mir-143
+Disease	Carcinoma, Esophageal	29	0.43939393939394	5.8604879968516	6.389491e-18	6.172248306e-15	1.0936678761667e-16	hsa-mir-203a,hsa-mir-133a-1,hsa-mir-483,hsa-mir-200a,hsa-mir-96,hsa-mir-200c,hsa-mir-106a,hsa-mir-193a,hsa-mir-20b,hsa-mir-429,hsa-mir-503,hsa-mir-218-2,hsa-mir-203b,hsa-mir-140,hsa-mir-451a,hsa-mir-145,hsa-mir-196a-2,hsa-mir-21,hsa-mir-141,hsa-mir-183,hsa-mir-133a-2,hsa-mir-196a-1,hsa-mir-204,hsa-mir-205,hsa-mir-375,hsa-mir-93,hsa-mir-144,hsa-mir-192,hsa-mir-143
+Disease	Carcinoma, Gallbladder	11	0.40740740740741	5.4338624338624	1.348846e-07	0.0001302985236	1.2536333411765e-06	hsa-mir-202,hsa-mir-125b-1,hsa-mir-335,hsa-mir-1-1,hsa-mir-145,hsa-mir-125b-2,hsa-mir-21,hsa-mir-182,hsa-mir-187,hsa-mir-1-2,hsa-mir-143
+Disease	Carcinoma, Hepatocellular, HCV-Related	2	0.4	5.3350649350649	0.003695237	3.569598942	0.013246102614311	hsa-mir-155,hsa-mir-21
+Disease	Carcinoma, Nasopharyngeal	34	0.29824561403509	3.9778992936888	2.034774e-14	1.965591684e-11	3.09587096e-13	hsa-mir-203a,hsa-mir-9-1,hsa-mir-200c,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-449a,hsa-mir-9-2,hsa-mir-1-2,hsa-mir-155,hsa-mir-1-1,hsa-mir-451a,hsa-mir-378a,hsa-mir-10b,hsa-mir-18a,hsa-mir-195,hsa-mir-204,hsa-mir-940,hsa-mir-4501,hsa-mir-184,hsa-mir-145,hsa-mir-125b-2,hsa-mir-183,hsa-mir-205,hsa-mir-93,hsa-mir-494,hsa-mir-143,hsa-mir-483,hsa-mir-200a,hsa-let-7c,hsa-mir-200b,hsa-mir-21,hsa-mir-9-3,hsa-mir-142,hsa-mir-378c
+Disease	Carcinoma, Oropharyngeal	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-21
+Disease	Carcinoma, Ovarian	62	0.31958762886598	4.2625518811086	1.879406e-28	1.815506196e-25	3.860299924e-27	hsa-mir-203a,hsa-mir-9-1,hsa-mir-96,hsa-mir-200c,hsa-mir-224,hsa-mir-203b,hsa-mir-129-1,hsa-mir-125b-1,hsa-mir-1307,hsa-mir-100,hsa-mir-449a,hsa-mir-9-2,hsa-mir-210,hsa-mir-99a,hsa-mir-383,hsa-mir-181b-1,hsa-mir-1-2,hsa-mir-497,hsa-mir-155,hsa-mir-7-1,hsa-mir-135b,hsa-mir-432,hsa-mir-429,hsa-mir-433,hsa-mir-129-2,hsa-mir-1-1,hsa-mir-335,hsa-mir-451a,hsa-mir-378a,hsa-mir-196a-2,hsa-mir-182,hsa-mir-133a-2,hsa-mir-195,hsa-mir-204,hsa-mir-940,hsa-mir-184,hsa-mir-145,hsa-mir-125b-2,hsa-mir-187,hsa-mir-381,hsa-mir-183,hsa-mir-196a-1,hsa-mir-205,hsa-mir-93,hsa-mir-494,hsa-mir-143,hsa-mir-133a-1,hsa-mir-483,hsa-mir-200a,hsa-mir-551b,hsa-mir-193a,hsa-mir-106a,hsa-mir-149,hsa-mir-130b,hsa-mir-200b,hsa-mir-760,hsa-mir-21,hsa-mir-141,hsa-mir-181b-2,hsa-mir-9-3,hsa-mir-92b,hsa-mir-378c
+Disease	Carcinoma, Ovarian, Clear Cell	4	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-9-1,hsa-mir-21,hsa-mir-9-3,hsa-mir-9-2
+Disease	Carcinoma, Ovarian, Serous	4	0.16666666666667	2.2229437229437	0.02940757	28.40771262	0.077340779487836	hsa-mir-483,hsa-mir-106a,hsa-mir-191,hsa-mir-21
+Disease	Carcinoma, Renal Cell	42	0.35294117647059	4.707410236822	6.618435e-21	6.39340821e-18	1.2030323442478e-19	hsa-mir-203a,hsa-mir-96,hsa-mir-454,hsa-mir-200c,hsa-mir-224,hsa-mir-210,hsa-mir-452,hsa-mir-144,hsa-mir-497,hsa-mir-155,hsa-mir-3065,hsa-mir-7-1,hsa-mir-429,hsa-mir-129-2,hsa-mir-451a,hsa-mir-378a,hsa-mir-196a-2,hsa-mir-182,hsa-mir-195,hsa-mir-204,hsa-mir-218-2,hsa-mir-184,hsa-mir-145,hsa-mir-381,hsa-mir-183,hsa-mir-196a-1,hsa-mir-205,hsa-mir-93,hsa-mir-143,hsa-mir-590,hsa-mir-200a,hsa-let-7c,hsa-mir-193a,hsa-mir-106a,hsa-mir-148b,hsa-mir-200b,hsa-mir-21,hsa-mir-141,hsa-mir-495,hsa-mir-142,hsa-mir-19a,hsa-mir-378c
+Disease	Carcinoma, Renal Cell, Clear-Cell	21	0.36206896551724	4.8291536050157	2.259253e-11	2.182438398e-08	3.0936704413333e-10	hsa-mir-9-1,hsa-mir-429,hsa-mir-125b-1,hsa-mir-299,hsa-mir-335,hsa-mir-1-1,hsa-mir-145,hsa-mir-10b,hsa-mir-125b-2,hsa-mir-21,hsa-mir-187,hsa-mir-141,hsa-mir-9-3,hsa-mir-377,hsa-mir-210,hsa-mir-195,hsa-mir-204,hsa-mir-9-2,hsa-mir-142,hsa-mir-19a,hsa-mir-452
+Disease	Carcinoma, Salivary Adenoid Cystic	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-21
+Disease	Carcinoma, Skin	6	0.75	10.003246753247	8.784548e-08	8.485873368e-05	8.4315241084112e-07	hsa-mir-383,hsa-mir-205,hsa-mir-200a,hsa-mir-200b,hsa-mir-200c,hsa-mir-21
+Disease	Carcinoma, Supraglottic	4	0.8	10.67012987013	2.229655e-06	0.00215384673	1.7152477041198e-05	hsa-mir-21,hsa-mir-19a,hsa-mir-33a,hsa-mir-375
+Disease	Carcinoma, Thyroid	15	0.41666666666667	5.5573593073593	9.212924e-10	8.899684584e-07	1.1263896366667e-08	hsa-mir-584,hsa-mir-486-2,hsa-mir-200a,hsa-mir-551b,hsa-mir-149,hsa-mir-486-1,hsa-mir-449b,hsa-mir-145,hsa-mir-21,hsa-mir-204,hsa-mir-205,hsa-mir-142,hsa-mir-144,hsa-mir-155,hsa-mir-7-1
+Disease	Carcinoma, Thyroid, Medullary	8	0.72727272727273	9.7001180637544	2.894374e-09	2.795965284e-06	3.3587820316384e-08	hsa-mir-129-2,hsa-mir-99a,hsa-mir-375,hsa-mir-129-1,hsa-mir-200b,hsa-mir-200c,hsa-mir-21,hsa-mir-182
+Disease	Carcinoma, Thyroid, Papillary	20	0.35714285714286	4.7634508348794	8.731014e-11	8.434159524e-08	1.1422613220382e-09	hsa-mir-135b,hsa-mir-9-1,hsa-mir-96,hsa-mir-130b,hsa-mir-140,hsa-mir-451a,hsa-mir-21,hsa-mir-182,hsa-mir-9-3,hsa-mir-181b-2,hsa-mir-183,hsa-mir-9-2,hsa-mir-99a,hsa-mir-204,hsa-mir-181b-1,hsa-mir-375,hsa-mir-144,hsa-mir-155,hsa-mir-192,hsa-mir-7-1
+Disease	Carcinoma, Urothelial	9	0.6	8.0025974025974	9.18339e-09	8.87115474e-06	9.8757502931937e-08	hsa-mir-129-2,hsa-mir-183,hsa-mir-99a,hsa-mir-96,hsa-mir-497,hsa-mir-145,hsa-mir-100,hsa-mir-21,hsa-mir-182
+Disease	Carcinoma, Urothelial, Upper Tract	11	0.35483870967742	4.7327188940092	8.397234e-07	0.0008111728044	6.8991674544e-06	hsa-mir-135b,hsa-mir-96,hsa-mir-33b,hsa-let-7c,hsa-mir-429,hsa-mir-200b,hsa-mir-191,hsa-mir-21,hsa-mir-182,hsa-mir-141,hsa-mir-205
+Disease	Cardiac Myocyte Injury	4	0.44444444444444	5.9278499278499	0.0002189053	0.2114625198	0.001070551157619	hsa-mir-133a-2,hsa-mir-133a-1,hsa-mir-21,hsa-mir-7-1
+Disease	Cardiomyopathy	11	0.45833333333333	6.1130952380952	2.560393e-08	2.473339638e-05	2.6034887237624e-07	hsa-mir-133a-1,hsa-mir-200a,hsa-mir-9-1,hsa-mir-200c,hsa-mir-200b,hsa-mir-451a,hsa-mir-21,hsa-mir-9-3,hsa-mir-133a-2,hsa-mir-9-2,hsa-mir-155
+Disease	Cardiomyopathy, Hypertrophic	26	0.47272727272727	6.3050767414404	2.923537e-17	2.824136742e-14	4.9220860639344e-16	hsa-mir-133a-1,hsa-mir-9-1,hsa-mir-96,hsa-mir-106a,hsa-mir-125b-1,hsa-mir-1-1,hsa-mir-451a,hsa-mir-184,hsa-mir-145,hsa-mir-10b,hsa-mir-125b-2,hsa-mir-21,hsa-mir-181b-2,hsa-mir-9-3,hsa-mir-133a-2,hsa-mir-9-2,hsa-mir-195,hsa-mir-204,hsa-mir-99a,hsa-mir-383,hsa-mir-181b-1,hsa-mir-1-2,hsa-mir-19a,hsa-mir-497,hsa-mir-192,hsa-mir-143
+Disease	Cardiovascular Diseases [unspecific]	21	0.328125	4.3764204545455	2.186221e-10	2.111889486e-07	2.7891291515528e-09	hsa-mir-590,hsa-mir-33a,hsa-mir-133a-1,hsa-mir-33b,hsa-mir-200c,hsa-mir-149,hsa-mir-1-1,hsa-mir-451a,hsa-mir-145,hsa-mir-100,hsa-mir-32,hsa-mir-10b,hsa-mir-21,hsa-mir-378a,hsa-mir-133a-2,hsa-mir-210,hsa-mir-99a,hsa-mir-1-2,hsa-mir-144,hsa-mir-155,hsa-mir-143
+Disease	Central Nervous System Embryonal Tumor	1	0.2	2.6675324675325	0.04804596	46.41239736	0.12093921794118	hsa-mir-21
+Disease	Cholangiocarcinoma	18	0.51428571428571	6.8593692022263	2.051704e-13	1.981946064e-10	3.0537681275362e-12	hsa-mir-203a,hsa-mir-483,hsa-mir-200a,hsa-mir-96,hsa-mir-200c,hsa-mir-106a,hsa-mir-224,hsa-mir-429,hsa-mir-203b,hsa-mir-200b,hsa-mir-1-1,hsa-mir-21,hsa-mir-141,hsa-mir-205,hsa-mir-1-2,hsa-mir-144,hsa-mir-155,hsa-mir-192
+Disease	Cholesteatoma	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-21
+Disease	Choriocarcinoma	30	0.5	6.6688311688312	1.267963e-20	1.224852258e-17	2.2451689672414e-19	hsa-mir-203a,hsa-mir-215,hsa-mir-133a-1,hsa-mir-200a,hsa-mir-200c,hsa-mir-106a,hsa-mir-429,hsa-mir-218-2,hsa-mir-203b,hsa-mir-200b,hsa-mir-191,hsa-mir-145,hsa-mir-10b,hsa-mir-196a-2,hsa-mir-21,hsa-mir-182,hsa-mir-181b-2,hsa-mir-183,hsa-mir-133a-2,hsa-mir-449a,hsa-mir-196a-1,hsa-mir-210,hsa-mir-195,hsa-mir-204,hsa-mir-205,hsa-mir-181b-1,hsa-mir-93,hsa-mir-155,hsa-mir-192,hsa-mir-143
+Disease	Chronic Atrial Fibrillation	3	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-1-2,hsa-mir-1-1,hsa-mir-21
+Disease	Chronic Heart Failure	1	0.16666666666667	2.2229437229437	0.06857629	66.24469614	0.16669313569231	hsa-mir-21
+Disease	Chronic Kidney Disease	9	0.28125	3.7512175324675	6.42024e-05	0.0620195184	0.00034794651609499	hsa-mir-133a-1,hsa-mir-125b-1,hsa-mir-125b-2,hsa-mir-21,hsa-mir-133a-2,hsa-mir-210,hsa-mir-204,hsa-mir-19a,hsa-mir-143
+Disease	Chronic Obstructive Pulmonary Disease	11	0.39285714285714	5.2397959183673	2.208929e-07	0.0002133825414	1.9899737570175e-06	hsa-mir-9-1,hsa-mir-106a,hsa-mir-149,hsa-mir-218-2,hsa-mir-1-1,hsa-mir-196a-2,hsa-mir-21,hsa-mir-9-3,hsa-mir-9-2,hsa-mir-1-2,hsa-mir-192
+Disease	Chronic Pancreatitis	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-21
+Disease	Colitis, Ulcerative	12	0.46153846153846	6.1558441558442	6.409878e-09	6.191942148e-06	7.1166969794595e-08	hsa-mir-342,hsa-mir-200c,hsa-mir-429,hsa-mir-200b,hsa-mir-335,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-21,hsa-mir-141,hsa-mir-195,hsa-mir-142,hsa-mir-155
+Disease	Colon Adenoma	7	0.33333333333333	4.4458874458874	7.321738e-05	0.07072798908	0.00039472046855643	hsa-mir-503,hsa-mir-378c,hsa-mir-145,hsa-mir-378a,hsa-mir-192,hsa-mir-21,hsa-mir-182
+Disease	Colon Neoplasms	27	0.35064935064935	4.6768426378816	1.011847e-13	9.77444202e-11	1.5281865720588e-12	hsa-mir-584,hsa-mir-135b,hsa-mir-486-2,hsa-let-7c,hsa-mir-106a,hsa-mir-143,hsa-mir-615,hsa-mir-486-1,hsa-mir-125b-1,hsa-mir-200b,hsa-mir-191,hsa-mir-140,hsa-mir-145,hsa-mir-365b,hsa-mir-32,hsa-mir-125b-2,hsa-mir-18a,hsa-mir-21,hsa-mir-141,hsa-mir-449a,hsa-mir-210,hsa-mir-365a,hsa-mir-205,hsa-mir-142,hsa-mir-19a,hsa-mir-155,hsa-mir-192
+Disease	Coronary Atherosclerosis	3	0.21428571428571	2.8580705009276	0.01679412	16.22311992	0.046178209477912	hsa-mir-155,hsa-mir-100,hsa-mir-21
+Disease	Coronary Heart Diseases	18	0.32142857142857	4.2871057513915	5.412969e-09	5.228928054e-06	6.1089221571429e-08	hsa-mir-486-2,hsa-mir-133a-1,hsa-mir-454,hsa-mir-224,hsa-mir-149,hsa-mir-486-1,hsa-mir-125b-1,hsa-mir-1-1,hsa-mir-451a,hsa-mir-145,hsa-mir-32,hsa-mir-196a-2,hsa-mir-125b-2,hsa-mir-18a,hsa-mir-21,hsa-mir-133a-2,hsa-mir-1-2,hsa-mir-155
+Disease	Crohn Disease	13	0.39393939393939	5.254230617867	2.344039e-08	2.264341674e-05	2.3953512965174e-07	hsa-mir-301a,hsa-mir-149,hsa-mir-196a-2,hsa-mir-21,hsa-mir-18a,hsa-mir-141,hsa-mir-495,hsa-mir-196a-1,hsa-mir-99a,hsa-mir-142,hsa-mir-19a,hsa-mir-155,hsa-mir-192
+Disease	Cryptosporidium infection	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-21
+Disease	Cutaneous Melanoma	6	0.31578947368421	4.2118933697881	0.0002717951	0.2625540666	0.0013013219939394	hsa-mir-149,hsa-mir-193a,hsa-mir-205,hsa-mir-125b-1,hsa-mir-21,hsa-mir-182
+Disease	Diabetes Mellitus	29	0.39189189189189	5.2269217269217	3.304946e-16	3.192577836e-13	5.3451646330709e-15	hsa-mir-486-2,hsa-mir-133a-1,hsa-mir-342,hsa-mir-7-1,hsa-mir-200a,hsa-mir-9-1,hsa-mir-200c,hsa-mir-429,hsa-mir-503,hsa-mir-149,hsa-mir-486-1,hsa-mir-130b,hsa-mir-200b,hsa-mir-1-1,hsa-mir-326,hsa-mir-145,hsa-mir-196a-2,hsa-mir-21,hsa-mir-9-3,hsa-mir-133a-2,hsa-mir-495,hsa-mir-196a-1,hsa-mir-9-2,hsa-mir-204,hsa-mir-1-2,hsa-mir-375,hsa-mir-19a,hsa-mir-155,hsa-mir-143
+Disease	Diabetes Mellitus, Type 2	44	0.29931972789116	3.9922254616132	1.499083e-18	1.448114178e-15	2.6094207474576e-17	hsa-mir-9-1,hsa-mir-33b,hsa-mir-454,hsa-mir-96,hsa-mir-200c,hsa-mir-20b,hsa-mir-486-1,hsa-mir-9-2,hsa-mir-376c,hsa-mir-383,hsa-mir-181b-1,hsa-mir-1-2,hsa-mir-375,hsa-mir-144,hsa-mir-155,hsa-mir-7-1,hsa-mir-1-1,hsa-mir-451a,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-182,hsa-mir-133a-2,hsa-mir-195,hsa-mir-192,hsa-mir-33a,hsa-mir-503,hsa-mir-145,hsa-mir-187,hsa-mir-196a-1,hsa-mir-455,hsa-mir-93,hsa-mir-143,hsa-mir-590,hsa-mir-486-2,hsa-mir-133a-1,hsa-mir-200a,hsa-let-7c,hsa-mir-148b,hsa-mir-200b,hsa-mir-191,hsa-mir-21,hsa-mir-9-3,hsa-mir-181b-2,hsa-mir-142
+Disease	Diabetic Nephropathy	6	0.25	3.3344155844156	0.001354235	1.30819101	0.005422219668616	hsa-mir-342,hsa-mir-218-2,hsa-mir-130b,hsa-mir-125b-1,hsa-mir-125b-2,hsa-mir-21
+Disease	Diabetic Retinopathy	6	0.28571428571429	3.8107606679035	0.0005515377	0.5327854182	0.0023503287049793	hsa-mir-195,hsa-mir-20b,hsa-mir-106a,hsa-mir-93,hsa-mir-200b,hsa-mir-21
+Disease	Digestive System Neoplasms	4	0.66666666666667	8.8917748917749	1.256725e-05	0.0121399635	8.2207425159236e-05	hsa-mir-196a-1,hsa-mir-155,hsa-mir-196a-2,hsa-mir-21
+Disease	Esophageal Neoplasms	6	0.66666666666667	8.8917748917749	3.704811e-07	0.0003578847426	3.1973452915966e-06	hsa-mir-203a,hsa-mir-203b,hsa-mir-145,hsa-mir-21,hsa-mir-141,hsa-mir-143
+Disease	Essential Hypertension	11	0.57894736842105	7.7218045112782	6.648146e-10	6.422109036e-07	8.1768214874251e-09	hsa-mir-590,hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-9-2,hsa-mir-133a-1,hsa-mir-9-3,hsa-mir-1-2,hsa-mir-483,hsa-mir-9-1,hsa-let-7c,hsa-mir-21
+Disease	Fatty Liver, Non-Alcoholic	9	0.6	8.0025974025974	9.18339e-09	8.87115474e-06	9.8757502931937e-08	hsa-mir-9-2,hsa-mir-149,hsa-mir-577,hsa-mir-9-3,hsa-mir-9-1,hsa-mir-125b-1,hsa-mir-155,hsa-mir-125b-2,hsa-mir-21
+Disease	Fetal Alcohol Syndrome	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-335,hsa-mir-21
+Disease	Fibromyalgia	4	0.66666666666667	8.8917748917749	1.256725e-05	0.0121399635	8.2207425159236e-05	hsa-mir-451a,hsa-mir-145,hsa-mir-21,hsa-mir-143
+Disease	Gastric Neoplasms	6	0.54545454545455	7.2750885478158	2.98334e-06	0.00288190644	2.1425805454545e-05	hsa-mir-129-2,hsa-mir-9-2,hsa-mir-148b,hsa-mir-9-1,hsa-mir-100,hsa-mir-21
+Disease	Glaucoma	11	0.37931034482759	5.0591133004926	3.526247e-07	0.0003406354602	3.0560807333333e-06	hsa-mir-483,hsa-mir-202,hsa-mir-149,hsa-mir-451a,hsa-mir-184,hsa-mir-21,hsa-mir-182,hsa-mir-205,hsa-mir-93,hsa-mir-19a,hsa-mir-144
+Disease	Graft-Versus-Host Disease	5	0.27777777777778	3.7049062049062	0.001403588	1.355866008	0.0055871506821705	hsa-mir-377,hsa-mir-93,hsa-mir-200b,hsa-mir-155,hsa-mir-21
+Disease	Granular Corneal Dystrophy	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-21
+Disease	Growth Disorders	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-503,hsa-mir-21
+Disease	Hamartoma Syndrome	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-21,hsa-mir-19a
+Disease	Head And Neck Neoplasms	16	0.44444444444444	5.9278499278499	7.871923e-11	7.604277618e-08	1.0364698616667e-09	hsa-mir-133a-1,hsa-let-7c,hsa-mir-200c,hsa-mir-130b,hsa-mir-1-1,hsa-mir-18a,hsa-mir-21,hsa-mir-181b-2,hsa-mir-133a-2,hsa-mir-204,hsa-mir-455,hsa-mir-205,hsa-mir-181b-1,hsa-mir-1-2,hsa-mir-142,hsa-mir-155
+Disease	Heart Diseases [unspecific]	10	0.26315789473684	3.5099111414901	6.034099e-05	0.05828939634	0.00032875435931034	hsa-mir-133a-1,hsa-mir-301a,hsa-mir-193a,hsa-mir-200b,hsa-mir-1-1,hsa-mir-184,hsa-mir-100,hsa-mir-21,hsa-mir-133a-2,hsa-mir-1-2
+Disease	Hematologic Neoplasms	9	0.26470588235294	3.5305576776165	0.0001143887	0.1104994842	0.00059182465944584	hsa-mir-149,hsa-mir-378c,hsa-mir-148b,hsa-mir-125b-1,hsa-mir-378a,hsa-mir-125b-2,hsa-mir-21,hsa-mir-497,hsa-mir-155
+Disease	Hemophagocytic Lymphohistiocytosis	5	0.625	8.336038961039	3.995092e-06	0.003859258872	2.8102462219178e-05	hsa-mir-142,hsa-mir-19a,hsa-mir-144,hsa-mir-21,hsa-mir-143
+Disease	Hepatitis B Virus Infection	18	0.26865671641791	3.5832525683272	1.4917e-07	0.00014409822	1.3739694170404e-06	hsa-mir-203a,hsa-mir-215,hsa-let-7c,hsa-mir-149,hsa-mir-218-2,hsa-mir-125b-1,hsa-mir-191,hsa-mir-125b-2,hsa-mir-18a,hsa-mir-196a-2,hsa-mir-141,hsa-mir-181b-2,hsa-mir-21,hsa-mir-99a,hsa-mir-205,hsa-mir-181b-1,hsa-mir-155,hsa-mir-143
+Disease	Hepatitis C Virus Infection	20	0.22988505747126	3.0661292730258	6.447144e-07	0.0006227941104	5.3831031609756e-06	hsa-mir-96,hsa-mir-224,hsa-mir-125b-1,hsa-mir-885,hsa-mir-449a,hsa-mir-99a,hsa-mir-155,hsa-mir-215,hsa-mir-182,hsa-mir-195,hsa-mir-192,hsa-mir-503,hsa-mir-145,hsa-mir-125b-2,hsa-mir-200a,hsa-let-7c,hsa-mir-200b,hsa-mir-21,hsa-mir-142,hsa-mir-19a
+Disease	Hepatitis [unspecific]	4	0.33333333333333	4.4458874458874	0.001142324	1.103484984	0.0046187667244094	hsa-mir-9-2,hsa-mir-9-1,hsa-mir-21,hsa-mir-9-3
+Disease	Hepatoblastoma	9	0.34615384615385	4.6168831168831	7.852419e-06	0.007585436754	5.3584281149502e-05	hsa-mir-96,hsa-mir-224,hsa-mir-191,hsa-mir-140,hsa-mir-145,hsa-mir-18a,hsa-mir-21,hsa-mir-210,hsa-mir-195
+Disease	Human Cytomegalovirus Infection	5	0.55555555555556	7.4098124098124	1.124431e-05	0.01086200346	7.5723976196721e-05	hsa-mir-218-2,hsa-mir-200a,hsa-mir-200b,hsa-mir-200c,hsa-mir-21
+Disease	Human Immunodeficiency Virus Infection	10	0.21276595744681	2.837800497375	0.0004819435	0.465557421	0.0020666220229645	hsa-mir-7-1,hsa-let-7c,hsa-mir-125b-1,hsa-mir-125b-2,hsa-mir-196a-2,hsa-mir-21,hsa-mir-183,hsa-mir-196a-1,hsa-mir-210,hsa-mir-155
+Disease	Human Papilloma Virus Infection	13	0.38235294117647	5.0996944232238	3.729015e-08	3.60222849e-05	3.7001916956522e-07	hsa-mir-203a,hsa-mir-96,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-145,hsa-mir-196a-2,hsa-mir-21,hsa-mir-125b-2,hsa-mir-196a-1,hsa-mir-205,hsa-mir-497,hsa-mir-155,hsa-mir-143
+Disease	Idiopathic Pulmonary Fibrosis	4	0.26666666666667	3.55670995671	0.003599152	3.476780832	0.012969575803509	hsa-mir-210,hsa-mir-96,hsa-mir-155,hsa-mir-21
+Disease	IgA Nephropathy	4	0.8	10.67012987013	2.229655e-06	0.00215384673	1.7152477041198e-05	hsa-mir-100,hsa-mir-155,hsa-mir-21,hsa-mir-877
+Disease	In Vitro Fertilization Failure	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-21
+Disease	Inflammatory Bowel Diseases	12	0.375	5.0016233766234	1.437514e-07	0.0001388638524	1.3300242144144e-06	hsa-mir-200a,hsa-mir-301a,hsa-mir-200c,hsa-mir-193a,hsa-mir-129-1,hsa-mir-125b-1,hsa-mir-200b,hsa-mir-191,hsa-mir-129-2,hsa-mir-125b-2,hsa-mir-18a,hsa-mir-21
+Disease	Ischemia-Reperfusion Injury	7	0.30434782608696	4.0592885375494	0.0001548845	0.149618427	0.00077593356829268	hsa-mir-21,hsa-mir-187,hsa-mir-377,hsa-mir-494,hsa-mir-155,hsa-mir-192,hsa-mir-7-1
+Disease	Keloid	6	0.46153846153846	6.1558441558442	1.363045e-05	0.0131670147	8.5617566666667e-05	hsa-mir-205,hsa-mir-181b-1,hsa-mir-145,hsa-mir-200b,hsa-mir-21,hsa-mir-181b-2
+Disease	Kidney Diseases [unspecific]	6	0.85714285714286	11.432282003711	1.171693e-08	1.131855438e-05	1.2405450628866e-07	hsa-mir-200c,hsa-mir-125b-1,hsa-mir-200b,hsa-mir-155,hsa-mir-125b-2,hsa-mir-21
+Disease	Kidney Injury	11	0.39285714285714	5.2397959183673	2.208929e-07	0.0002133825414	1.9899737570175e-06	hsa-let-7c,hsa-mir-200c,hsa-mir-125b-1,hsa-mir-125b-2,hsa-mir-21,hsa-mir-182,hsa-mir-210,hsa-mir-204,hsa-mir-494,hsa-mir-155,hsa-mir-192
+Disease	Kidney Transplant Rejection	8	0.72727272727273	9.7001180637544	2.894374e-09	2.795965284e-06	3.3587820316384e-08	hsa-mir-99a,hsa-mir-486-2,hsa-mir-486-1,hsa-mir-142,hsa-mir-200b,hsa-mir-155,hsa-mir-192,hsa-mir-21
+Disease	Leukemia, Lymphocytic, Chronic	11	0.26829268292683	3.5783972125436	2.421174e-05	0.02338854084	0.00015024445305136	hsa-mir-9-1,hsa-mir-125b-1,hsa-mir-125b-2,hsa-mir-21,hsa-mir-9-3,hsa-mir-181b-2,hsa-mir-9-2,hsa-mir-181b-1,hsa-mir-497,hsa-mir-155,hsa-mir-143
+Disease	Leukemia, Lymphocytic, Chronic, B-Cell	5	0.14705882352941	1.9614209320092	0.03743801	36.16511766	0.094935398197531	hsa-mir-21,hsa-mir-181b-2,hsa-mir-195,hsa-mir-181b-1,hsa-mir-155
+Disease	Leukemia, Myeloid, Acute	38	0.31932773109244	4.2590854523628	3.516233e-17	3.396681078e-14	5.8718232373984e-16	hsa-mir-203a,hsa-mir-9-1,hsa-mir-96,hsa-mir-200c,hsa-mir-224,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-9-2,hsa-mir-210,hsa-mir-181b-1,hsa-mir-155,hsa-mir-7-1,hsa-mir-215,hsa-mir-335,hsa-mir-326,hsa-mir-378a,hsa-mir-18a,hsa-mir-204,hsa-mir-188,hsa-mir-301b,hsa-mir-125b-2,hsa-mir-494,hsa-mir-200a,hsa-let-7c,hsa-mir-551b,hsa-mir-193a,hsa-mir-519a-1,hsa-mir-149,hsa-mir-200b,hsa-mir-299,hsa-mir-191,hsa-mir-21,hsa-mir-9-3,hsa-mir-181b-2,hsa-mir-377,hsa-mir-142,hsa-mir-19a,hsa-mir-378c
+Disease	Leukemia, Myeloid, Chronic	16	0.23880597014925	3.1851133940686	3.972527e-06	0.003837461082	2.8039761024055e-05	hsa-mir-483,hsa-mir-200a,hsa-let-7c,hsa-mir-9-1,hsa-mir-224,hsa-mir-148b,hsa-mir-299,hsa-mir-140,hsa-mir-145,hsa-mir-378a,hsa-mir-21,hsa-mir-9-3,hsa-mir-9-2,hsa-mir-142,hsa-mir-155,hsa-mir-378c
+Disease	Liver Cirrhosis	18	0.31578947368421	4.2118933697881	7.60251e-09	7.34402466e-06	8.2621986984127e-08	hsa-mir-33a,hsa-mir-203a,hsa-mir-200a,hsa-mir-454,hsa-mir-9-1,hsa-mir-193a,hsa-mir-203b,hsa-mir-200b,hsa-mir-145,hsa-mir-378a,hsa-mir-10b,hsa-mir-18a,hsa-mir-21,hsa-mir-9-3,hsa-mir-9-2,hsa-mir-494,hsa-mir-144,hsa-mir-155
+Disease	Liver Injury	6	0.4	5.3350649350649	4.49188e-05	0.0433915608	0.00025347037142857	hsa-mir-877,hsa-mir-200a,hsa-mir-155,hsa-mir-192,hsa-mir-21,hsa-mir-182
+Disease	Liver Neoplasms	9	0.36	4.8015584415584	5.162006e-06	0.004986497796	3.5699529710438e-05	hsa-mir-486-2,hsa-mir-200a,hsa-mir-486-1,hsa-mir-148b,hsa-mir-10b,hsa-mir-21,hsa-mir-210,hsa-mir-375,hsa-mir-93
+Disease	Lofgren's Syndrome	4	0.33333333333333	4.4458874458874	0.001142324	1.103484984	0.0046187667244094	hsa-mir-1-1,hsa-mir-1-2,hsa-mir-93,hsa-mir-21
+Disease	Lung Fibrosis	8	0.36363636363636	4.8500590318772	1.26921e-05	0.0122605686	8.0214072e-05	hsa-mir-486-2,hsa-mir-149,hsa-mir-130b,hsa-mir-486-1,hsa-mir-326,hsa-mir-21,hsa-mir-18a,hsa-mir-19a
+Disease	Lung Neoplasms	40	0.36363636363636	4.8500590318772	1.684947e-20	1.627658802e-17	2.9580180666667e-19	hsa-mir-203a,hsa-mir-9-1,hsa-mir-224,hsa-mir-486-1,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-9-2,hsa-mir-210,hsa-mir-181b-1,hsa-mir-1-2,hsa-mir-375,hsa-mir-155,hsa-mir-129-2,hsa-mir-1-1,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-182,hsa-mir-192,hsa-mir-33a,hsa-mir-218-2,hsa-mir-145,hsa-mir-125b-2,hsa-mir-187,hsa-mir-381,hsa-mir-183,hsa-mir-196a-1,hsa-mir-205,hsa-mir-93,hsa-mir-143,hsa-mir-486-2,hsa-let-7c,hsa-mir-193a,hsa-mir-106a,hsa-mir-1258,hsa-mir-191,hsa-mir-140,hsa-mir-21,hsa-mir-181b-2,hsa-mir-495,hsa-mir-142
+Disease	Lymphoma	18	0.3	4.0012987012987	2.003211e-08	1.935101826e-05	2.0676358763819e-07	hsa-mir-203a,hsa-mir-486-2,hsa-mir-200c,hsa-mir-224,hsa-mir-20b,hsa-mir-486-1,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-10b,hsa-mir-125b-2,hsa-mir-18a,hsa-mir-21,hsa-mir-19a,hsa-mir-144,hsa-mir-494,hsa-mir-497,hsa-mir-155,hsa-mir-143
+Disease	Lymphoma, Hodgkin	8	0.36363636363636	4.8500590318772	1.26921e-05	0.0122605686	8.0214072e-05	hsa-mir-9-1,hsa-mir-96,hsa-mir-21,hsa-mir-9-3,hsa-mir-196a-1,hsa-mir-9-2,hsa-mir-494,hsa-mir-155
+Disease	Lymphoma, Large B-Cell	5	0.71428571428571	9.5269016697588	1.064657e-06	0.001028458662	8.6434999130435e-06	hsa-mir-129-2,hsa-mir-9-2,hsa-mir-9-1,hsa-mir-21,hsa-mir-9-3
+Disease	Lymphoma, Large B-Cell, Diffuse	13	0.34210526315789	4.5628844839371	1.986385e-07	0.000191884791	1.797372154185e-06	hsa-mir-147b,hsa-mir-33a,hsa-mir-5586,hsa-mir-342,hsa-mir-200a,hsa-mir-200c,hsa-mir-224,hsa-mir-200b,hsa-mir-18a,hsa-mir-21,hsa-mir-455,hsa-mir-511,hsa-mir-155
+Disease	Lymphoma, T-Cell	8	0.30769230769231	4.1038961038961	6.131579e-05	0.05923105314	0.0003331815678836	hsa-mir-342,hsa-mir-145,hsa-mir-18a,hsa-mir-21,hsa-mir-142,hsa-mir-511,hsa-mir-93,hsa-mir-155
+Disease	Malignant Neoplasms [unspecific]	19	0.38	5.0683116883117	6.366322e-11	6.149867052e-08	8.4911853168831e-10	hsa-mir-135b,hsa-let-7c,hsa-mir-200c,hsa-mir-149,hsa-mir-218-2,hsa-mir-125b-1,hsa-mir-200b,hsa-mir-299,hsa-mir-335,hsa-mir-140,hsa-mir-451a,hsa-mir-145,hsa-mir-125b-2,hsa-mir-21,hsa-mir-141,hsa-mir-205,hsa-mir-375,hsa-mir-155,hsa-mir-143
+Disease	Melanoma	44	0.33333333333333	4.4458874458874	1.041682e-20	1.006264812e-17	1.8605346330435e-19	hsa-mir-203a,hsa-mir-9-1,hsa-mir-33b,hsa-mir-200c,hsa-mir-224,hsa-mir-20b,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-767,hsa-mir-493,hsa-mir-9-2,hsa-mir-210,hsa-mir-375,hsa-mir-452,hsa-mir-155,hsa-mir-429,hsa-mir-451a,hsa-mir-378a,hsa-mir-10b,hsa-mir-196a-2,hsa-mir-182,hsa-mir-204,hsa-mir-33a,hsa-mir-218-2,hsa-mir-145,hsa-mir-125b-2,hsa-mir-183,hsa-mir-196a-1,hsa-mir-455,hsa-mir-205,hsa-mir-143,hsa-mir-342,hsa-mir-200a,hsa-let-7c,hsa-mir-301a,hsa-mir-148b,hsa-mir-200b,hsa-mir-191,hsa-mir-21,hsa-mir-141,hsa-mir-9-3,hsa-mir-377,hsa-mir-142,hsa-mir-378c
+Disease	Meningioma	3	0.75	10.003246753247	3.047195e-05	0.0294359037	0.00018462945516224	hsa-mir-200a,hsa-mir-21,hsa-mir-224
+Disease	Mesothelioma	3	0.27272727272727	3.6375442739079	0.006611761	6.386961126	0.02003032019764	hsa-mir-21,hsa-mir-106a,hsa-mir-143
+Disease	Metabolic Syndrome	3	0.33333333333333	4.4458874458874	0.00284374	2.74705284	0.01037485250444	hsa-mir-33a,hsa-mir-145,hsa-mir-21
+Disease	Multiple Myeloma	19	0.31666666666667	4.2235930735931	2.941614e-09	2.841599124e-06	3.3381630696133e-08	hsa-mir-135b,hsa-mir-215,hsa-mir-342,hsa-mir-33b,hsa-mir-9-1,hsa-mir-301a,hsa-mir-96,hsa-mir-202,hsa-mir-149,hsa-mir-335,hsa-mir-451a,hsa-mir-145,hsa-mir-18a,hsa-mir-182,hsa-mir-21,hsa-mir-9-3,hsa-mir-9-2,hsa-mir-155,hsa-mir-192
+Disease	Muscle Atrophy	5	0.29411764705882	3.9228418640183	0.0009967502	0.9628606932	0.0040702284508946	hsa-mir-335,hsa-mir-140,hsa-mir-100,hsa-mir-21,hsa-mir-143
+Disease	Muscular Dystrophy	10	0.3448275862069	4.5991939095387	3.147295e-06	0.00304028697	2.2368664117647e-05	hsa-mir-133a-1,hsa-let-7c,hsa-mir-1-1,hsa-mir-145,hsa-mir-21,hsa-mir-381,hsa-mir-133a-2,hsa-mir-195,hsa-mir-1-2,hsa-mir-155
+Disease	Myasthenia Gravis	5	0.35714285714286	4.7634508348794	0.0002924636	0.2825198376	0.0013970238009302	hsa-mir-140,hsa-mir-20b,hsa-mir-885,hsa-mir-192,hsa-mir-21
+Disease	Mycobacterium Tuberculosis Infection	6	0.46153846153846	6.1558441558442	1.363045e-05	0.0131670147	8.5617566666667e-05	hsa-mir-140,hsa-mir-326,hsa-mir-32,hsa-mir-155,hsa-mir-21,hsa-mir-193a
+Disease	Myelodysplastic Syndromes	10	0.35714285714286	4.7634508348794	2.087248e-06	0.002016281568	1.6117321022556e-05	hsa-mir-125b-1,hsa-mir-1-1,hsa-mir-145,hsa-mir-378a,hsa-mir-125b-2,hsa-mir-21,hsa-mir-205,hsa-mir-1-2,hsa-mir-155,hsa-mir-378c
+Disease	Myocardial Fibrosis	8	0.5	6.6688311688312	4.33095e-07	0.00041836977	3.6911914107884e-06	hsa-mir-203a,hsa-mir-21,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-378a,hsa-mir-433,hsa-mir-125b-2,hsa-mir-18a
+Disease	Myocardial Infarction	13	0.25	3.3344155844156	1.434011e-05	0.01385254626	8.9527616838906e-05	hsa-mir-106a,hsa-mir-149,hsa-mir-218-2,hsa-mir-125b-1,hsa-mir-1-1,hsa-mir-451a,hsa-mir-125b-2,hsa-mir-196a-2,hsa-mir-21,hsa-mir-210,hsa-mir-1-2,hsa-mir-144,hsa-mir-155
+Disease	Myocardial Ischemic-Reperfusion Injury	4	0.25	3.3344155844156	0.004922826	4.755449916	0.016908837130435	hsa-mir-1-1,hsa-mir-1-2,hsa-mir-155,hsa-mir-21
+Disease	Necrotizing Enterocolitis	4	0.36363636363636	4.8500590318772	0.0007089292	0.6848256072	0.002977792590593	hsa-mir-203a,hsa-mir-451a,hsa-mir-203b,hsa-mir-21
+Disease	Neuroblastoma	16	0.27118644067797	3.6169931763152	5.556912e-07	0.0005367976992	4.6587335706122e-06	hsa-mir-203a,hsa-mir-432,hsa-mir-200a,hsa-mir-337,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-335,hsa-mir-10b,hsa-mir-18a,hsa-mir-21,hsa-mir-204,hsa-mir-205,hsa-mir-375,hsa-mir-19a,hsa-mir-192,hsa-mir-143
+Disease	Neutropenia	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-21
+Disease	Obesity	15	0.29411764705882	3.9228418640183	3.349959e-07	0.0003236060394	2.915599909322e-06	hsa-mir-33a,hsa-mir-342,hsa-mir-200a,hsa-mir-33b,hsa-mir-483,hsa-mir-503,hsa-mir-130b,hsa-mir-200b,hsa-mir-335,hsa-mir-378a,hsa-mir-21,hsa-mir-210,hsa-mir-155,hsa-mir-378c,hsa-mir-143
+Disease	Oral Leukoplakia	7	0.58333333333333	7.780303030303	3.205185e-07	0.000309620871	2.8376939612069e-06	hsa-mir-129-2,hsa-mir-345,hsa-mir-205,hsa-mir-181b-1,hsa-mir-129-1,hsa-mir-21,hsa-mir-181b-2
+Disease	Osteosarcoma	67	0.39181286549708	5.2258676995519	1.089716e-37	1.052665656e-34	2.3315381916667e-36	hsa-mir-203a,hsa-mir-9-1,hsa-mir-33b,hsa-mir-454,hsa-mir-200c,hsa-mir-224,hsa-mir-486-1,hsa-mir-203b,hsa-mir-129-1,hsa-mir-125b-1,hsa-mir-100,hsa-mir-449a,hsa-mir-9-2,hsa-mir-210,hsa-mir-181b-1,hsa-mir-1-2,hsa-mir-375,hsa-mir-497,hsa-mir-144,hsa-mir-155,hsa-mir-7-1,hsa-mir-135b,hsa-mir-202,hsa-mir-429,hsa-mir-129-2,hsa-mir-335,hsa-mir-1-1,hsa-mir-451a,hsa-mir-326,hsa-mir-10b,hsa-mir-196a-2,hsa-mir-182,hsa-mir-133a-2,hsa-mir-195,hsa-mir-204,hsa-mir-192,hsa-mir-33a,hsa-mir-379,hsa-mir-503,hsa-mir-218-2,hsa-mir-145,hsa-mir-32,hsa-mir-125b-2,hsa-mir-381,hsa-mir-183,hsa-mir-196a-1,hsa-mir-205,hsa-mir-93,hsa-mir-143,hsa-mir-486-2,hsa-mir-133a-1,hsa-mir-200a,hsa-mir-301a,hsa-mir-193a,hsa-mir-106a,hsa-mir-130b,hsa-mir-200b,hsa-mir-191,hsa-mir-140,hsa-mir-21,hsa-mir-9-3,hsa-mir-141,hsa-mir-181b-2,hsa-mir-377,hsa-mir-1247,hsa-mir-142,hsa-mir-19a
+Disease	Ovarian Neoplasms	35	0.33018867924528	4.4039451114923	2.001019e-16	1.932984354e-13	3.2880744208e-15	hsa-mir-9-1,hsa-mir-200c,hsa-mir-224,hsa-mir-486-1,hsa-mir-125b-1,hsa-mir-100,hsa-mir-9-2,hsa-mir-99a,hsa-mir-376c,hsa-mir-383,hsa-mir-1-2,hsa-mir-155,hsa-mir-135b,hsa-mir-215,hsa-mir-429,hsa-mir-335,hsa-mir-1-1,hsa-mir-18a,hsa-mir-133a-2,hsa-mir-218-2,hsa-mir-145,hsa-mir-125b-2,hsa-mir-183,hsa-mir-93,hsa-mir-486-2,hsa-mir-133a-1,hsa-mir-200a,hsa-let-7c,hsa-mir-200b,hsa-mir-191,hsa-mir-21,hsa-mir-9-3,hsa-mir-141,hsa-mir-92b,hsa-mir-19a
+Disease	Pancreatic Neoplasms	22	0.34375	4.5848214285714	2.805324e-11	2.709942984e-08	3.7908786157895e-10	hsa-mir-203a,hsa-mir-486-2,hsa-mir-200a,hsa-let-7c,hsa-mir-96,hsa-mir-200c,hsa-mir-106a,hsa-mir-224,hsa-mir-203b,hsa-mir-486-1,hsa-mir-200b,hsa-mir-191,hsa-mir-145,hsa-mir-32,hsa-mir-196a-2,hsa-mir-21,hsa-mir-181b-2,hsa-mir-196a-1,hsa-mir-210,hsa-mir-181b-1,hsa-mir-155,hsa-mir-143
+Disease	Parkinson's Disease	14	0.34146341463415	4.5543237250554	7.854009e-08	7.586972694e-05	7.6819688028571e-07	hsa-mir-9-1,hsa-mir-106a,hsa-mir-129-1,hsa-mir-433,hsa-mir-129-2,hsa-mir-1-1,hsa-mir-21,hsa-mir-9-3,hsa-mir-495,hsa-mir-9-2,hsa-mir-195,hsa-mir-1-2,hsa-mir-144,hsa-mir-7-1
+Disease	Periodontitis	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-21,hsa-mir-495
+Disease	Peritoneal Dialysis Failure	13	0.41935483870968	5.5932132383745	8.668766e-09	8.374027956e-06	9.3713922968421e-08	hsa-mir-200a,hsa-mir-193a,hsa-mir-129-1,hsa-mir-200b,hsa-mir-129-2,hsa-mir-335,hsa-mir-100,hsa-mir-21,hsa-mir-205,hsa-mir-142,hsa-mir-497,hsa-mir-93,hsa-mir-192
+Disease	Pleural Mesothelioma	7	0.21875	2.9176136363636	0.00185329	1.79027814	0.0068836485714286	hsa-mir-193a,hsa-mir-379,hsa-mir-191,hsa-mir-335,hsa-mir-145,hsa-mir-21,hsa-mir-143
+Disease	Polycystic Ovarian Syndrome	9	0.31034482758621	4.1392745185849	2.429323e-05	0.02346726018	0.00015029606753012	hsa-mir-486-2,hsa-mir-483,hsa-mir-486-1,hsa-mir-32,hsa-mir-21,hsa-mir-592,hsa-mir-375,hsa-mir-93,hsa-mir-155
+Disease	Polycythemia Vera	7	0.35	4.6681818181818	4.837616e-05	0.04673137056	0.00026928084726287	hsa-mir-451a,hsa-mir-125b-1,hsa-mir-378a,hsa-mir-155,hsa-mir-125b-2,hsa-mir-378c,hsa-mir-21
+Disease	Preeclampsia	28	0.37837837837838	5.046683046683	3.293847e-15	3.181856202e-12	5.1645509450382e-14	hsa-mir-135b,hsa-mir-203a,hsa-mir-342,hsa-mir-301a,hsa-mir-106a,hsa-mir-202,hsa-mir-188,hsa-mir-224,hsa-mir-149,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-191,hsa-mir-335,hsa-mir-1301,hsa-mir-885,hsa-mir-125b-2,hsa-mir-18a,hsa-mir-182,hsa-mir-21,hsa-mir-495,hsa-mir-210,hsa-mir-195,hsa-mir-204,hsa-mir-92b,hsa-mir-205,hsa-mir-142,hsa-mir-93,hsa-mir-155
+Disease	Prostate Neoplasms	26	0.34666666666667	4.6237229437229	3.959192e-13	3.824579472e-10	5.8087002628571e-12	hsa-mir-135b,hsa-mir-203a,hsa-mir-486-2,hsa-mir-200a,hsa-mir-200c,hsa-mir-105-2,hsa-mir-106a,hsa-mir-486-1,hsa-mir-130b,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-200b,hsa-mir-191,hsa-mir-145,hsa-mir-105-1,hsa-mir-100,hsa-mir-32,hsa-mir-125b-2,hsa-mir-21,hsa-mir-182,hsa-mir-181b-2,hsa-mir-99a,hsa-mir-205,hsa-mir-181b-1,hsa-mir-93,hsa-mir-143
+Disease	Psoriasis	15	0.45454545454545	6.0625737898465	1.793637e-10	1.732653342e-07	2.30258149875e-09	hsa-mir-33a,hsa-mir-203a,hsa-mir-33b,hsa-mir-106a,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-125b-2,hsa-mir-21,hsa-mir-181b-2,hsa-mir-210,hsa-mir-99a,hsa-mir-181b-1,hsa-mir-19a,hsa-mir-155,hsa-mir-143
+Disease	Pulmonary Hypertension	9	0.25	3.3344155844156	0.0001943808	0.1877718528	0.0009597552	hsa-mir-96,hsa-mir-193a,hsa-mir-503,hsa-mir-130b,hsa-mir-145,hsa-mir-21,hsa-mir-210,hsa-mir-204,hsa-mir-143
+Disease	Recurrent Wheezing	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-21
+Disease	Renal Fibrosis	5	0.41666666666667	5.5573593073593	0.000102177	0.098702982	0.00054796751436031	hsa-mir-196a-1,hsa-mir-378a,hsa-mir-378c,hsa-mir-196a-2,hsa-mir-21
+Disease	Retinoblastoma	14	0.31111111111111	4.1494949494949	3.274793e-07	0.0003163450038	2.8745405222222e-06	hsa-mir-215,hsa-mir-200a,hsa-let-7c,hsa-mir-218-2,hsa-mir-125b-1,hsa-mir-433,hsa-mir-125b-2,hsa-mir-18a,hsa-mir-21,hsa-mir-181b-2,hsa-mir-183,hsa-mir-204,hsa-mir-181b-1,hsa-mir-494
+Disease	Rheumatoid Arthritis	14	0.25925925925926	3.4579124579125	4.521297e-06	0.004367572902	3.1374135263514e-05	hsa-mir-203a,hsa-mir-342,hsa-mir-9-1,hsa-mir-106a,hsa-mir-188,hsa-mir-149,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-451a,hsa-mir-125b-2,hsa-mir-21,hsa-mir-9-3,hsa-mir-9-2,hsa-mir-155
+Disease	Salivary Gland Neoplasms	4	0.44444444444444	5.9278499278499	0.0002189053	0.2114625198	0.001070551157619	hsa-mir-140,hsa-mir-375,hsa-mir-21,hsa-mir-299
+Disease	Sciatic Nerve Injury	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-21
+Disease	Sepsis	13	0.38235294117647	5.0996944232238	3.729015e-08	3.60222849e-05	3.7001916956522e-07	hsa-mir-486-2,hsa-mir-342,hsa-mir-133a-1,hsa-mir-486-1,hsa-mir-145,hsa-mir-182,hsa-mir-21,hsa-mir-133a-2,hsa-mir-210,hsa-mir-375,hsa-mir-19a,hsa-mir-155,hsa-mir-143
+Disease	Spinal Cord Injuries	4	0.30769230769231	4.1038961038961	0.00174498	1.68565068	0.0065285772677596	hsa-mir-383,hsa-mir-142,hsa-mir-145,hsa-mir-21
+Disease	Squamous Cell Carcinoma, Head and Neck	19	0.39583333333333	5.2794913419913	2.576478e-11	2.488877748e-08	3.5046925907285e-10	hsa-mir-147b,hsa-mir-200c,hsa-mir-106a,hsa-mir-20b,hsa-mir-200b,hsa-mir-1-1,hsa-mir-675,hsa-mir-196a-2,hsa-mir-21,hsa-mir-182,hsa-mir-141,hsa-mir-196a-1,hsa-mir-210,hsa-mir-376c,hsa-mir-1-2,hsa-mir-375,hsa-mir-494,hsa-mir-93,hsa-mir-155
+Disease	Squamous Cell Carcinoma, Lung	9	0.39130434782609	5.2190852625635	2.061783e-06	0.001991682378	1.6102290045627e-05	hsa-mir-133a-1,hsa-mir-218-2,hsa-mir-21,hsa-mir-182,hsa-mir-183,hsa-mir-133a-2,hsa-mir-205,hsa-mir-375,hsa-mir-19a
+Disease	Squamous Cell Carcinoma, Skin or Unspecific	6	0.33333333333333	4.4458874458874	0.000183074	0.176849484	0.000910493937046	hsa-mir-204,hsa-mir-135b,hsa-mir-205,hsa-mir-365a,hsa-mir-365b,hsa-mir-21
+Disease	Squamous Cell Carcinoma, Tongue	10	0.37037037037037	4.9398749398749	1.354037e-06	0.001307999742	1.0738193042471e-05	hsa-mir-203a,hsa-mir-483,hsa-mir-96,hsa-mir-940,hsa-mir-203b,hsa-mir-21,hsa-mir-183,hsa-mir-195,hsa-mir-375,hsa-mir-494
+Disease	Stroke	6	0.16216216216216	2.1628641628642	0.01761219	17.01337554	0.047412107811271	hsa-mir-133a-1,hsa-mir-145,hsa-mir-21,hsa-mir-133a-2,hsa-mir-19a,hsa-mir-155
+Disease	Systemic Lupus Erythematosus	15	0.27272727272727	3.6375442739079	1.065406e-06	0.001029182196	8.548218453125e-06	hsa-mir-342,hsa-mir-224,hsa-mir-335,hsa-mir-326,hsa-mir-145,hsa-mir-196a-2,hsa-mir-21,hsa-mir-181b-2,hsa-mir-345,hsa-mir-196a-1,hsa-mir-181b-1,hsa-mir-142,hsa-mir-494,hsa-mir-155,hsa-mir-7-1
+Disease	Systemic Sclerosis	2	0.22222222222222	2.963924963925	0.02480428	23.96093448	0.066080403527886	hsa-mir-155,hsa-mir-21
+Disease	Thyroid Neoplasms	5	0.3125	4.1680194805195	0.0006870703	0.6637099098	0.0028978283289528	hsa-mir-200a,hsa-mir-144,hsa-mir-200b,hsa-mir-21,hsa-mir-141
+Disease	Thyroid-Associated Ophthalmopathy	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-21
+Disease	Tuberculosis, Pulmonary	11	0.42307692307692	5.6428571428571	8.007724e-08	7.735461384e-05	7.7951967279621e-07	hsa-mir-200c,hsa-mir-149,hsa-mir-125b-1,hsa-mir-196a-2,hsa-mir-21,hsa-mir-125b-2,hsa-mir-196a-1,hsa-mir-204,hsa-mir-376c,hsa-mir-155,hsa-mir-192
+Disease	Tumor Metastasis, to Liver	2	0.25	3.3344155844156	0.0174841	16.8896406	0.0476291	hsa-mir-93,hsa-mir-21
+Disease	Type 2 Diabetes Complications	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-21
+Disease	Uveal Melanoma	5	0.45454545454545	6.0625737898465	5.444417e-05	0.05259306822	0.00030142405708895	hsa-mir-454,hsa-mir-144,hsa-mir-145,hsa-mir-155,hsa-mir-21
+Disease	Vascular Diseases [unspecific]	9	0.33333333333333	4.4458874458874	1.1675e-05	0.01127805	7.7107556270096e-05	hsa-mir-483,hsa-mir-145,hsa-mir-196a-2,hsa-mir-21,hsa-mir-18a,hsa-mir-210,hsa-mir-19a,hsa-mir-155,hsa-mir-143
+Disease	Vascular Hypertrophy	6	0.28571428571429	3.8107606679035	0.0005515377	0.5327854182	0.0023503287049793	hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-133a-1,hsa-mir-1-2,hsa-let-7c,hsa-mir-21
+Disease	Vascular Injuries	3	0.23076923076923	3.0779220779221	0.01272492	12.29227272	0.037179211493599	hsa-mir-147b,hsa-mir-100,hsa-mir-21
+Disease	Wound Inflammation	3	0.375	5.0016233766234	0.001677147	1.620124002	0.0063793702555556	hsa-mir-181b-1,hsa-mir-21,hsa-mir-181b-2
+Disease	Carcinoma, Hepatocellular, HBV-Related	7	0.38888888888889	5.1868686868687	1.914498e-05	0.01849405068	0.00011916299672727	hsa-mir-183,hsa-mir-196a-1,hsa-mir-196a-2,hsa-mir-96,hsa-mir-125b-1,hsa-let-7c,hsa-mir-125b-2
+Disease	Congenital Heart Diseases	9	0.40909090909091	5.4563164108619	1.244934e-06	0.001202606244	9.9497837976654e-06	hsa-mir-133a-1,hsa-mir-96,hsa-mir-1-1,hsa-mir-10b,hsa-mir-196a-2,hsa-mir-133a-2,hsa-mir-195,hsa-mir-1-2,hsa-mir-143
+Disease	Down Syndrome	5	0.41666666666667	5.5573593073593	0.000102177	0.098702982	0.00054796751436031	hsa-mir-99a,hsa-mir-96,hsa-let-7c,hsa-mir-155,hsa-mir-125b-2
+Disease	Endometrial Neoplasms	7	0.58333333333333	7.780303030303	3.205185e-07	0.000309620871	2.8376939612069e-06	hsa-mir-183,hsa-mir-9-2,hsa-mir-9-3,hsa-mir-9-1,hsa-mir-96,hsa-mir-155,hsa-mir-182
+Disease	Epstein-Barr Virus Infection	9	0.5	6.6688311688312	1.097349e-07	0.0001060039134	1.0386888691244e-06	hsa-mir-183,hsa-mir-9-2,hsa-mir-9-3,hsa-mir-142,hsa-mir-9-1,hsa-mir-96,hsa-mir-10b,hsa-mir-182,hsa-mir-7-1
+Disease	Hyperactivity Disorder	3	0.75	10.003246753247	3.047195e-05	0.0294359037	0.00018462945516224	hsa-mir-96,hsa-mir-182,hsa-mir-183
+Disease	Intrahepatic Cholangiocarcinoma	10	0.45454545454545	6.0625737898465	1.020361e-07	9.85668726e-05	9.702877287037e-07	hsa-mir-483,hsa-mir-96,hsa-mir-193a,hsa-mir-1-1,hsa-mir-675,hsa-mir-145,hsa-mir-195,hsa-mir-204,hsa-mir-376c,hsa-mir-1-2
+Disease	Keratitis	5	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-155,hsa-mir-183,hsa-mir-96,hsa-mir-182,hsa-mir-145
+Disease	Learned Helplessness	8	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-183,hsa-mir-429,hsa-mir-200a,hsa-mir-96,hsa-mir-200b,hsa-mir-200c,hsa-mir-182,hsa-mir-141
+Disease	Light-Induced Retinal Injury	3	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-183,hsa-mir-96,hsa-mir-182
+Disease	Multiple Sclerosis	10	0.21276595744681	2.837800497375	0.0004819435	0.465557421	0.0020666220229645	hsa-mir-200a,hsa-mir-96,hsa-mir-326,hsa-mir-145,hsa-mir-100,hsa-mir-141,hsa-mir-3614,hsa-mir-142,hsa-mir-494,hsa-mir-155
+Disease	Pain[unspecific]	3	0.75	10.003246753247	3.047195e-05	0.0294359037	0.00018462945516224	hsa-mir-96,hsa-mir-183,hsa-mir-182
+Disease	Retinal Degeneration	7	0.77777777777778	10.373737373737	7.092445e-09	6.85130187e-06	7.7488734202128e-08	hsa-mir-183,hsa-mir-1-1,hsa-mir-204,hsa-mir-1-2,hsa-mir-142,hsa-mir-96,hsa-mir-182
+Disease	Squamous Cell Carcinoma, Cerevial	5	0.29411764705882	3.9228418640183	0.0009967502	0.9628606932	0.0040702284508946	hsa-mir-205,hsa-mir-96,hsa-mir-144,hsa-mir-145,hsa-mir-143
+Disease	Tumor Metastasis, to Bone	3	0.5	6.6688311688312	0.0004051889	0.3914124774	0.0019132367829885	hsa-mir-1-2,hsa-mir-96,hsa-mir-192
+Disease	Carcinoma, Laryngeal	20	0.31746031746032	4.2341785198928	1.133764e-09	1.095216024e-06	1.3618428397661e-08	hsa-mir-486-2,hsa-mir-133a-1,hsa-mir-9-1,hsa-mir-20b,hsa-mir-486-1,hsa-mir-1-1,hsa-mir-378a,hsa-mir-10b,hsa-mir-196a-2,hsa-mir-9-3,hsa-mir-133a-2,hsa-mir-196a-1,hsa-mir-9-2,hsa-mir-210,hsa-mir-195,hsa-mir-205,hsa-mir-1-2,hsa-mir-375,hsa-mir-144,hsa-mir-378c
+Disease	Prolactinoma	6	0.4	5.3350649350649	4.49188e-05	0.0433915608	0.00025347037142857	hsa-mir-486-2,hsa-mir-451a,hsa-mir-486-1,hsa-mir-142,hsa-mir-144,hsa-mir-93
+Disease	Carcinoma, Thyroid, Follicular	4	0.44444444444444	5.9278499278499	0.0002189053	0.2114625198	0.001070551157619	hsa-mir-183,hsa-mir-148b,hsa-mir-375,hsa-mir-100
+Disease	Early-Stage Non-Small-Cell Lung Carcinoma	5	0.71428571428571	9.5269016697588	1.064657e-06	0.001028458662	8.6434999130435e-06	hsa-mir-183,hsa-mir-210,hsa-mir-429,hsa-mir-93,hsa-mir-182
+Disease	Endometriosis	21	0.51219512195122	6.8314855875831	2.956196e-15	2.855685336e-12	4.67078968e-14	hsa-mir-200a,hsa-mir-202,hsa-mir-125b-1,hsa-mir-200b,hsa-mir-191,hsa-mir-1-1,hsa-mir-449b,hsa-mir-451a,hsa-mir-145,hsa-mir-100,hsa-mir-365b,hsa-mir-10b,hsa-mir-125b-2,hsa-mir-141,hsa-mir-183,hsa-mir-99a,hsa-mir-195,hsa-mir-365a,hsa-mir-1-2,hsa-mir-142,hsa-mir-143
+Disease	Fatty Liver [unspecific]	3	0.75	10.003246753247	3.047195e-05	0.0294359037	0.00018462945516224	hsa-mir-1224,hsa-mir-182,hsa-mir-183
+Disease	Graves' Disease	3	0.3	4.0012987012987	0.004465277	4.313457582	0.015466574971332	hsa-mir-183,hsa-mir-224,hsa-mir-155
+Disease	Leukemia, Myeloid, Acute, Pediatric	6	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-335,hsa-mir-183,hsa-mir-203a,hsa-mir-203b,hsa-mir-375,hsa-mir-155
+Disease	Schizophrenia	16	0.30188679245283	4.0264641019358	9.624668e-08	9.297429288e-05	9.1949153823256e-07	hsa-mir-432,hsa-mir-7-1,hsa-mir-9-1,hsa-mir-193a,hsa-mir-130b,hsa-mir-335,hsa-mir-365b,hsa-mir-9-3,hsa-mir-181b-2,hsa-mir-183,hsa-mir-449a,hsa-mir-9-2,hsa-mir-195,hsa-mir-365a,hsa-mir-181b-1,hsa-mir-19a
+Disease	Tuberculosis	7	0.53846153846154	7.1818181818182	7.80579e-07	0.000754039314	6.4649567177419e-06	hsa-mir-183,hsa-mir-93,hsa-mir-125b-1,hsa-mir-337,hsa-mir-155,hsa-mir-125b-2,hsa-mir-381
+Disease	Acute Ischemic Stroke	3	0.21428571428571	2.8580705009276	0.01679412	16.22311992	0.046178209477912	hsa-mir-335,hsa-mir-19a,hsa-mir-145
+Disease	Aortic Aneurysm	8	0.72727272727273	9.7001180637544	2.894374e-09	2.795965284e-06	3.3587820316384e-08	hsa-mir-1-1,hsa-mir-195,hsa-mir-1-2,hsa-mir-125b-1,hsa-mir-145,hsa-mir-378a,hsa-mir-125b-2,hsa-mir-143
+Disease	Aplastic Anemia	4	0.4	5.3350649350649	0.000411436	0.397447176	0.0018863605892857	hsa-mir-1-1,hsa-mir-204,hsa-mir-1-2,hsa-mir-145
+Disease	Carcinoma, Endometrial	22	0.37931034482759	5.0591133004926	2.479898e-12	2.395581468e-09	3.4888428027397e-11	hsa-mir-135b,hsa-mir-203a,hsa-mir-200a,hsa-let-7c,hsa-mir-200c,hsa-mir-429,hsa-mir-203b,hsa-mir-218-2,hsa-mir-125b-1,hsa-mir-200b,hsa-mir-1-1,hsa-mir-145,hsa-mir-10b,hsa-mir-125b-2,hsa-mir-196a-2,hsa-mir-182,hsa-mir-141,hsa-mir-449a,hsa-mir-204,hsa-mir-205,hsa-mir-1-2,hsa-mir-93
+Disease	Carcinoma, Endometrioid Endometrial	6	0.85714285714286	11.432282003711	1.171693e-08	1.131855438e-05	1.2405450628866e-07	hsa-mir-205,hsa-mir-200a,hsa-mir-145,hsa-mir-200c,hsa-mir-141,hsa-mir-143
+Disease	Carotid Atherosclerosis	4	0.4	5.3350649350649	0.000411436	0.397447176	0.0018863605892857	hsa-mir-133a-2,hsa-mir-133a-1,hsa-mir-145,hsa-mir-100
+Disease	Cerebral Aneurysm	10	0.5	6.6688311688312	2.773789e-08	2.679480174e-05	2.806582564532e-07	hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-9-2,hsa-mir-455,hsa-mir-133a-1,hsa-mir-9-3,hsa-mir-1-2,hsa-mir-9-1,hsa-mir-145,hsa-mir-143
+Disease	Cervical Neoplasms	8	0.42105263157895	5.6158578263841	2.870839e-06	0.002773230474	2.0763039809859e-05	hsa-mir-215,hsa-mir-218-2,hsa-mir-200a,hsa-mir-125b-1,hsa-mir-145,hsa-mir-155,hsa-mir-125b-2,hsa-mir-143
+Disease	Chondrosarcoma	7	0.33333333333333	4.4458874458874	7.321738e-05	0.07072798908	0.00039472046855643	hsa-mir-129-2,hsa-mir-129-1,hsa-mir-200b,hsa-mir-145,hsa-mir-100,hsa-mir-494,hsa-mir-141
+Disease	Chronic Hepatitis	5	0.45454545454545	6.0625737898465	5.444417e-05	0.05259306822	0.00030142405708895	hsa-mir-224,hsa-mir-203a,hsa-mir-215,hsa-mir-145,hsa-mir-143
+Disease	Depression Disorder	4	0.17391304347826	2.3195934500282	0.02473467	23.89369122	0.06606633573472	hsa-mir-335,hsa-mir-451a,hsa-mir-145,hsa-mir-511
+Disease	Leukemia-Lymphoma, Adult T-Cell	1	0.11111111111111	1.4819624819625	0.1420785	137.247831	0.32863653040541	hsa-mir-145
+Disease	Liposarcoma	3	0.75	10.003246753247	3.047195e-05	0.0294359037	0.00018462945516224	hsa-mir-155,hsa-mir-451a,hsa-mir-145
+Disease	Lupus Nephritis	4	0.30769230769231	4.1038961038961	0.00174498	1.68565068	0.0065285772677596	hsa-mir-1224,hsa-mir-130b,hsa-mir-145,hsa-mir-155
+Disease	Lymphoma, Burkitt's	3	0.23076923076923	3.0779220779221	0.01272492	12.29227272	0.037179211493599	hsa-mir-145,hsa-mir-155,hsa-mir-143
+Disease	Male Infertility	7	0.53846153846154	7.1818181818182	7.80579e-07	0.000754039314	6.4649567177419e-06	hsa-mir-885,hsa-mir-335,hsa-mir-449a,hsa-mir-210,hsa-mir-200a,hsa-mir-145,hsa-mir-155
+Disease	Mesial Temporal Lobe Epilepsy	6	0.33333333333333	4.4458874458874	0.000183074	0.176849484	0.000910493937046	hsa-mir-204,hsa-mir-365a,hsa-mir-155,hsa-mir-218-2,hsa-mir-145,hsa-mir-143
+Disease	Nervous System Diseases [unspecific]	4	0.4	5.3350649350649	0.000411436	0.397447176	0.0018863605892857	hsa-mir-9-2,hsa-mir-9-1,hsa-mir-145,hsa-mir-9-3
+Disease	Osteoporosis, Postmenopausal	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-210,hsa-mir-145
+Disease	Peripheral Vascular Disease	4	0.28571428571429	3.8107606679035	0.002551933	2.465167278	0.0093936745197133	hsa-mir-335,hsa-mir-195,hsa-mir-20b,hsa-mir-145
+Disease	Reflux Esophagitis	3	0.6	8.0025974025974	0.0001434411	0.1385641026	0.00072927727574257	hsa-mir-192,hsa-mir-145,hsa-mir-143
+Disease	Tumor Metastasis, to Brain	2	0.4	5.3350649350649	0.003695237	3.569598942	0.013246102614311	hsa-mir-19a,hsa-mir-145
+Disease	Wounds and Injuries [unspecific]	2	0.4	5.3350649350649	0.003695237	3.569598942	0.013246102614311	hsa-mir-145,hsa-mir-143
+Disease	Gallstones	4	0.8	10.67012987013	2.229655e-06	0.00215384673	1.7152477041198e-05	hsa-mir-210,hsa-mir-155,hsa-mir-375,hsa-mir-429
+Disease	Glomerulonephritis	4	0.57142857142857	7.6215213358071	4.132372e-05	0.03991871352	0.00023643153448468	hsa-mir-429,hsa-mir-200a,hsa-mir-200b,hsa-mir-155
+Disease	Hirschsprung's Disease	7	0.31818181818182	4.2438016528926	0.0001078033	0.1041379878	0.00056057716	hsa-mir-215,hsa-mir-429,hsa-mir-885,hsa-mir-141,hsa-mir-195,hsa-mir-142,hsa-mir-192
+Disease	Nephrosclerosis	6	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-429,hsa-mir-205,hsa-mir-200a,hsa-mir-200b,hsa-mir-192,hsa-mir-141
+Disease	Respiratory Syncytial Virus Pneumonia	5	0.27777777777778	3.7049062049062	0.001403588	1.355866008	0.0055871506821705	hsa-mir-429,hsa-mir-203a,hsa-mir-125b-1,hsa-mir-155,hsa-mir-125b-2
+Disease	Amyotrophic Lateral Sclerosis	6	0.66666666666667	8.8917748917749	3.704811e-07	0.0003578847426	3.1973452915966e-06	hsa-mir-129-2,hsa-mir-9-2,hsa-mir-200a,hsa-mir-125b-1,hsa-mir-125b-2,hsa-mir-141
+Disease	Carcinoma, Gastroesophageal	2	0.4	5.3350649350649	0.003695237	3.569598942	0.013246102614311	hsa-mir-200c,hsa-mir-141
+Disease	Early-Stage Gastric Carcinoma	5	0.5	6.6688311688312	2.637463e-05	0.02547789258	0.00016075219590504	hsa-mir-196a-1,hsa-mir-142,hsa-mir-9-1,hsa-mir-196a-2,hsa-mir-141
+Disease	Idiopathic Asthenospermia	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-141
+Disease	Adenovirus Infection	10	0.27777777777778	3.7049062049062	3.438837e-05	0.03321916542	0.00019730087145251	hsa-mir-125b-1,hsa-mir-191,hsa-mir-378a,hsa-mir-125b-2,hsa-mir-181b-2,hsa-mir-210,hsa-mir-181b-1,hsa-mir-452,hsa-mir-155,hsa-mir-378c
+Disease	Dengue Virus Infection	4	0.26666666666667	3.55670995671	0.003599152	3.476780832	0.012969575803509	hsa-mir-133a-2,hsa-mir-133a-1,hsa-mir-378a,hsa-mir-378c
+Disease	Rhabdomyosarcoma	10	0.55555555555556	7.4098124098124	6.000673e-09	5.796650118e-06	6.6985773597826e-08	hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-9-2,hsa-mir-203a,hsa-mir-133a-1,hsa-mir-1-2,hsa-mir-203b,hsa-mir-9-1,hsa-mir-9-3,hsa-mir-378a
+Disease	Alcoholic Hepatitis	3	0.3	4.0012987012987	0.004465277	4.313457582	0.015466574971332	hsa-mir-483,hsa-mir-192,hsa-mir-182
+Disease	Leukemia, Biphenotypic, Acute	4	0.66666666666667	8.8917748917749	1.256725e-05	0.0121399635	8.2207425159236e-05	hsa-mir-584,hsa-mir-125b-1,hsa-mir-125b-2,hsa-mir-182
+Disease	Soft Tissue Sarcoma	2	0.25	3.3344155844156	0.0174841	16.8896406	0.0476291	hsa-mir-182,hsa-mir-381
+Disease	Acute Megakaryoblastic Leukemia	3	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-99a,hsa-mir-125b-2,hsa-mir-125b-1
+Disease	Alopecia	4	0.44444444444444	5.9278499278499	0.0002189053	0.2114625198	0.001070551157619	hsa-mir-203a,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-125b-2
+Disease	Carcinoma, Thyroid, Anaplastic	3	0.25	3.3344155844156	0.00934648	9.02869968	0.027662348587896	hsa-mir-99a,hsa-mir-125b-1,hsa-mir-125b-2
+Disease	Cervical Dysplasia	5	0.83333333333333	11.114718614719	1.621369e-07	0.0001566242454	1.4801297448889e-06	hsa-mir-196a-1,hsa-mir-125b-2,hsa-mir-125b-1,hsa-mir-196a-2,hsa-mir-143
+Disease	Early-Stage Colon Carcinoma	4	0.8	10.67012987013	2.229655e-06	0.00215384673	1.7152477041198e-05	hsa-mir-100,hsa-mir-125b-2,hsa-mir-125b-1,hsa-mir-106a
+Disease	Essential Thrombocythemia	4	0.66666666666667	8.8917748917749	1.256725e-05	0.0121399635	8.2207425159236e-05	hsa-mir-203a,hsa-mir-203b,hsa-mir-125b-1,hsa-mir-125b-2
+Disease	Ewing's Sarcoma	2	0.16666666666667	2.2229437229437	0.05503379	53.16264114	0.13553885450839	hsa-mir-125b-1,hsa-mir-125b-2
+Disease	Leukemia, B-Cell	6	0.42857142857143	5.7161410018553	2.555484e-05	0.02468597544	0.00015762655063063	hsa-mir-142,hsa-mir-18a,hsa-mir-19a,hsa-mir-125b-1,hsa-mir-155,hsa-mir-125b-2
+Disease	Leukemia, Lymphoblastic, Acute, Childhood	5	0.41666666666667	5.5573593073593	0.000102177	0.098702982	0.00054796751436031	hsa-mir-210,hsa-mir-99a,hsa-mir-125b-1,hsa-mir-100,hsa-mir-125b-2
+Disease	Leukemia, Promyelocytic, Acute	5	0.33333333333333	4.4458874458874	0.0004574935	0.441938721	0.0019741421197479	hsa-mir-181b-1,hsa-mir-142,hsa-mir-125b-1,hsa-mir-125b-2,hsa-mir-181b-2
+Disease	Leukemia-Lymphoma, Precursor B-Cell Lymphoblastic	4	0.44444444444444	5.9278499278499	0.0002189053	0.2114625198	0.001070551157619	hsa-mir-451a,hsa-mir-142,hsa-mir-125b-1,hsa-mir-125b-2
+Disease	Machado-Joseph Disease	6	0.54545454545455	7.2750885478158	2.98334e-06	0.00288190644	2.1425805454545e-05	hsa-mir-9-2,hsa-mir-9-1,hsa-mir-494,hsa-mir-125b-1,hsa-mir-125b-2,hsa-mir-9-3
+Disease	Medulloblastoma	11	0.36666666666667	4.8904761904762	5.499768e-07	0.0005312775888	4.6297227344262e-06	hsa-mir-135b,hsa-mir-9-1,hsa-mir-125b-1,hsa-mir-10b,hsa-mir-125b-2,hsa-mir-18a,hsa-mir-9-3,hsa-mir-495,hsa-mir-9-2,hsa-mir-19a,hsa-mir-192
+Disease	Myeloma	9	0.5625	7.5024350649351	2.292171e-08	2.214237186e-05	2.354059617e-07	hsa-mir-140,hsa-mir-135b,hsa-mir-149,hsa-mir-203a,hsa-mir-203b,hsa-mir-483,hsa-mir-19a,hsa-mir-125b-1,hsa-mir-125b-2
+Disease	Nevus	3	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-125b-1,hsa-mir-125b-2,hsa-let-7c
+Disease	Rectal Neoplasms	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-125b-2,hsa-mir-125b-1
+Disease	Rhinosinusitis	5	0.38461538461538	5.1298701298701	0.0001780741	0.1720195806	0.0008899372296837	hsa-mir-181b-1,hsa-mir-125b-1,hsa-mir-155,hsa-mir-125b-2,hsa-mir-181b-2
+Disease	Adenocarcinoma, Endometrial	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-200a
+Disease	Carcinoma, Spindle Cell	4	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-200b,hsa-mir-200c,hsa-mir-200a,hsa-mir-205
+Disease	Chronic Hepatitis B	11	0.34375	4.5848214285714	1.257307e-06	0.001214558562	1.0009723170543e-05	hsa-mir-200a,hsa-mir-200c,hsa-mir-106a,hsa-mir-200b,hsa-mir-885,hsa-mir-196a-2,hsa-mir-181b-2,hsa-mir-210,hsa-mir-181b-1,hsa-mir-511,hsa-mir-192
+Disease	Kallmann Syndrome	6	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-9-2,hsa-mir-200a,hsa-mir-9-1,hsa-mir-200b,hsa-mir-200c,hsa-mir-9-3
+Disease	Kaposi's Sarcoma	9	0.33333333333333	4.4458874458874	1.1675e-05	0.01127805	7.7107556270096e-05	hsa-mir-200a,hsa-let-7c,hsa-mir-200c,hsa-mir-149,hsa-mir-1258,hsa-mir-200b,hsa-mir-335,hsa-mir-100,hsa-mir-99a
+Disease	Ovarian Serous Cystadenocarcinoma	3	0.75	10.003246753247	3.047195e-05	0.0294359037	0.00018462945516224	hsa-mir-200b,hsa-mir-200c,hsa-mir-200a
+Disease	Habitual Abortion	6	0.42857142857143	5.7161410018553	2.555484e-05	0.02468597544	0.00015762655063063	hsa-mir-519a-1,hsa-mir-149,hsa-mir-196a-2,hsa-mir-184,hsa-mir-125b-2,hsa-mir-187
+Disease	Aortic Stenosis	9	0.36	4.8015584415584	5.162006e-06	0.004986497796	3.5699529710438e-05	hsa-mir-133a-1,hsa-mir-106a,hsa-mir-1-1,hsa-mir-451a,hsa-mir-133a-2,hsa-mir-210,hsa-mir-195,hsa-mir-204,hsa-mir-1-2
+Disease	Ectopic Pregnancy	2	0.15384615384615	2.0519480519481	0.06772645	65.4237507	0.16482242689573	hsa-mir-451a,hsa-mir-337
+Disease	Fungal Keratitis	4	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-155,hsa-mir-142,hsa-mir-511,hsa-mir-451a
+Disease	Leukemia, Lymphoblastic, Acute, B-Cell	1	0.076923076923077	1.025974025974	0.2542448	245.6004768	0.56762915130435	hsa-mir-451a
+Disease	Plasmodium vivax Infection	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-451a
+Disease	Retinal Neovascularization	3	0.42857142857143	5.7161410018553	0.0008903426	0.8600709516	0.0036870235895161	hsa-mir-451a,hsa-mir-106a,hsa-mir-184
+Disease	Adrenal Cortex Neoplasms	8	0.66666666666667	8.8917748917749	1.083906e-08	1.047053196e-05	1.1535455564767e-07	hsa-mir-210,hsa-mir-503,hsa-mir-99a,hsa-mir-203a,hsa-mir-203b,hsa-mir-142,hsa-mir-200b,hsa-mir-100
+Disease	Carcinoma, Renal Cell, Chromophobe	3	0.75	10.003246753247	3.047195e-05	0.0294359037	0.00018462945516224	hsa-mir-191,hsa-mir-19a,hsa-mir-210
+Disease	Early-Stage Lung Carcinoma	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-210
+Disease	Giant Cell Tumor of Bone	1	0.14285714285714	1.9053803339518	0.09138421	88.27714686	0.21750077327926	hsa-mir-210
+Disease	Hemoglobin Diseases	3	0.23076923076923	3.0779220779221	0.01272492	12.29227272	0.037179211493599	hsa-mir-210,hsa-let-7c,hsa-mir-940
+Disease	Hypoxic-Ischemic Encephalopathy	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-210
+Disease	Ischemic Diseases [unspecific]	4	0.30769230769231	4.1038961038961	0.00174498	1.68565068	0.0065285772677596	hsa-mir-495,hsa-mir-210,hsa-mir-494,hsa-mir-144
+Disease	Lupus Vulgaris	1	0.16666666666667	2.2229437229437	0.06857629	66.24469614	0.16669313569231	hsa-mir-210
+Disease	Malignant Peripheral Nerve Sheath Tumor	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-210
+Disease	Nephrotic Syndrome	3	0.375	5.0016233766234	0.001677147	1.620124002	0.0063793702555556	hsa-mir-210,hsa-mir-503,hsa-mir-192
+Disease	Pheochromocytoma	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-210
+Disease	Stroke, Ischemic	9	0.26470588235294	3.5305576776165	0.0001143887	0.1104994842	0.00059182465944584	hsa-mir-149,hsa-mir-130b,hsa-mir-200b,hsa-mir-196a-2,hsa-mir-495,hsa-mir-196a-1,hsa-mir-210,hsa-mir-144,hsa-mir-155
+Disease	Chronic Hepatitis C	9	0.25	3.3344155844156	0.0001943808	0.1877718528	0.0009597552	hsa-mir-33a,hsa-mir-224,hsa-mir-149,hsa-mir-1-1,hsa-mir-196a-2,hsa-mir-196a-1,hsa-mir-99a,hsa-mir-1-2,hsa-mir-155
+Disease	Chronic Inflammation	5	0.35714285714286	4.7634508348794	0.0002924636	0.2825198376	0.0013970238009302	hsa-mir-33a,hsa-mir-99a,hsa-mir-92b,hsa-mir-142,hsa-mir-143
+Disease	Leukemia, Lymphoblastic, Acute	6	0.25	3.3344155844156	0.001354235	1.30819101	0.005422219668616	hsa-mir-149,hsa-mir-100,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-99a,hsa-mir-142
+Disease	Pancreatic Intraductal Papillary Mucinous Neoplasms	3	0.5	6.6688311688312	0.0004051889	0.3914124774	0.0019132367829885	hsa-mir-99a,hsa-mir-342,hsa-mir-100
+Disease	Synovial Sarcoma	3	0.27272727272727	3.6375442739079	0.006611761	6.386961126	0.02003032019764	hsa-mir-195,hsa-mir-99a,hsa-mir-148b
+Disease	Thrombocytopenia	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-99a,hsa-mir-155
+Disease	Carcinoma, Head And Neck	8	0.61538461538462	8.2077922077922	3.298068e-08	3.185933688e-05	3.3045032546341e-07	hsa-mir-196a-1,hsa-mir-149,hsa-mir-203a,hsa-mir-203b,hsa-mir-375,hsa-mir-200b,hsa-mir-10b,hsa-mir-196a-2
+Disease	Huntington's Disease	3	0.5	6.6688311688312	0.0004051889	0.3914124774	0.0019132367829885	hsa-mir-196a-1,hsa-mir-10b,hsa-mir-196a-2
+Disease	Intervertebral Disc Degeneration	5	0.38461538461538	5.1298701298701	0.0001780741	0.1720195806	0.0008899372296837	hsa-mir-93,hsa-mir-494,hsa-mir-100,hsa-mir-10b,hsa-mir-7-1
+Disease	Nasopharyngeal Neoplasms	3	0.5	6.6688311688312	0.0004051889	0.3914124774	0.0019132367829885	hsa-mir-204,hsa-mir-100,hsa-mir-10b
+Disease	Pituitary Adenoma	7	0.36842105263158	4.9138755980861	3.098072e-05	0.02992737552	0.00017925182783099	hsa-mir-191,hsa-mir-383,hsa-mir-181b-1,hsa-mir-130b,hsa-mir-200c,hsa-mir-10b,hsa-mir-181b-2
+Disease	Carcinoma, Vulvar	4	0.44444444444444	5.9278499278499	0.0002189053	0.2114625198	0.001070551157619	hsa-mir-133a-2,hsa-mir-133a-1,hsa-mir-19a,hsa-mir-100
+Disease	Carcinoma, Periampullary	4	0.8	10.67012987013	2.229655e-06	0.00215384673	1.7152477041198e-05	hsa-mir-192,hsa-mir-196a-2,hsa-mir-196a-1,hsa-mir-375
+Disease	Cardiomyopathy, Dilated	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-196a-2,hsa-mir-196a-1
+Disease	Focal Segmental Glomerulosclerosis	4	0.23529411764706	3.1382734912147	0.006558691	6.335695506	0.019928330346154	hsa-mir-196a-1,hsa-mir-342,hsa-mir-196a-2,hsa-mir-193a
+Disease	Lymphoma, Non-Hodgkin	3	0.5	6.6688311688312	0.0004051889	0.3914124774	0.0019132367829885	hsa-mir-196a-1,hsa-mir-155,hsa-mir-196a-2
+Disease	Neuroendocrine Tumors	6	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-191,hsa-mir-133a-2,hsa-mir-196a-1,hsa-mir-133a-1,hsa-mir-93,hsa-mir-196a-2
+Disease	Scleroderma, Localized	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-196a-2,hsa-mir-196a-1
+Disease	Allergic Rhinitis	8	0.38095238095238	5.0810142238714	8.009167e-06	0.007736855322	5.4293165075908e-05	hsa-mir-224,hsa-mir-149,hsa-mir-19a,hsa-mir-155,hsa-mir-196a-2,hsa-mir-18a,hsa-mir-187,hsa-mir-143
+Disease	Ossification of Posterior Longitudinal Ligament	2	0.4	5.3350649350649	0.003695237	3.569598942	0.013246102614311	hsa-mir-196a-2,hsa-mir-149
+Disease	Vitiligo	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-155,hsa-mir-196a-2
+Disease	Allergic Asthma	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-155,hsa-mir-144
+Disease	Influenza	6	0.23076923076923	3.0779220779221	0.002264581	2.187585246	0.0083659161402878	hsa-mir-33a,hsa-mir-106a,hsa-mir-449b,hsa-mir-376c,hsa-mir-144,hsa-mir-192
+Disease	Non-Alcoholic Steatohepatitis	4	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-9-3,hsa-mir-9-1,hsa-mir-144,hsa-mir-9-2
+Disease	Thyroid Adenomas	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-144
+Disease	Cataract	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-184
+Disease	Macular Degeneration	3	0.21428571428571	2.8580705009276	0.01679412	16.22311992	0.046178209477912	hsa-mir-93,hsa-mir-184,hsa-mir-155
+Disease	Cerebral Ischemia	2	0.18181818181818	2.4250295159386	0.04361196	42.12915336	0.11045495171393	hsa-mir-224,hsa-let-7c
+Disease	Lymphoma, Primary Effusion	1	0.076923076923077	1.025974025974	0.2542448	245.6004768	0.56762915130435	hsa-let-7c
+Disease	Non-Traumatic Osteonecrosis	2	0.33333333333333	4.4458874458874	0.006985286	6.747786276	0.02103779683871	hsa-mir-335,hsa-let-7c
+Disease	Pituitary Neoplasms	2	0.125	1.6672077922078	0.1126559	108.8255994	0.26414979292237	hsa-let-7c,hsa-mir-381
+Disease	HIV-Associated Lipodystrophy	8	0.28571428571429	3.8107606679035	0.0001188842	0.1148421372	0.0006120003679198	hsa-mir-342,hsa-mir-454,hsa-mir-149,hsa-mir-218-2,hsa-mir-191,hsa-mir-365b,hsa-mir-365a,hsa-mir-452
+Disease	Neuropsychiatric Disorders [unspecific]	5	0.22727272727273	3.0312868949233	0.004385068	4.235975688	0.015291900971138	hsa-mir-129-1,hsa-mir-129-2,hsa-mir-365b,hsa-mir-365a,hsa-mir-511
+Disease	Spinal Cord Ischemia-Reperfusion Injury	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-204,hsa-mir-497
+Disease	Kawasaki's Syndrome	3	0.5	6.6688311688312	0.0004051889	0.3914124774	0.0019132367829885	hsa-mir-483,hsa-mir-155,hsa-mir-200c
+Disease	Kidney Neoplasms	1	0.090909090909091	1.2125147579693	0.1971303	190.4278698	0.44790446482301	hsa-mir-200c
+Disease	Leiomyoma	2	0.33333333333333	4.4458874458874	0.006985286	6.747786276	0.02103779683871	hsa-mir-200b,hsa-mir-200c
+Disease	Leiomyosarcoma	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-200c
+Disease	Congenital Diaphragmatic Hernia	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-200b
+Disease	Muscular Dystrophy, Facioscapulohumeral	5	0.27777777777778	3.7049062049062	0.001403588	1.355866008	0.0055871506821705	hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-133a-1,hsa-mir-1-2,hsa-mir-32
+Disease	Non-Traumatic Subarachnoid Hemorrhage	5	0.45454545454545	6.0625737898465	5.444417e-05	0.05259306822	0.00030142405708895	hsa-mir-191,hsa-mir-193a,hsa-mir-142,hsa-mir-32,hsa-mir-155
+Disease	Epithelioid Sarcoma	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-193a,hsa-mir-381
+Disease	Carcinoma, Lung, Small-Cell	3	0.14285714285714	1.9053803339518	0.06674155	64.4723373	0.16281133456057	hsa-mir-335,hsa-mir-495,hsa-mir-155
+Disease	Myotonic Muscular Dystrophy	5	0.35714285714286	4.7634508348794	0.0002924636	0.2825198376	0.0013970238009302	hsa-mir-335,hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-133a-1,hsa-mir-1-2
+Disease	Sjogren's Syndrome	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-155,hsa-mir-335
+Disease	Spinal Muscular Atrophy	4	0.66666666666667	8.8917748917749	1.256725e-05	0.0121399635	8.2207425159236e-05	hsa-mir-335,hsa-mir-9-2,hsa-mir-9-1,hsa-mir-9-3
+Disease	Aortic Insufficiency	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-195
+Disease	Lymphoma, B-Cell	7	0.29166666666667	3.8901515151515	0.0002176987	0.2102969442	0.0010697443296651	hsa-mir-224,hsa-mir-195,hsa-mir-204,hsa-mir-376c,hsa-mir-92b,hsa-mir-142,hsa-mir-155
+Disease	Hypercholesterolaemia	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-33b,hsa-mir-33a
+Disease	Hyperglycemia	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-33b
+Disease	Combined Pituitary Hormone Deficiency	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-511
+Disease	Celiac Disease	2	0.2	2.6675324675325	0.033521	32.381286	0.085318629491945	hsa-mir-551b,hsa-mir-192
+Disease	Diabetes Mellitus, Gestational	6	0.26086956521739	3.4793901750423	0.001022745	0.98797167	0.004151617055336	hsa-mir-33a,hsa-mir-9-1,hsa-mir-130b,hsa-mir-9-3,hsa-mir-9-2,hsa-mir-452
+Disease	Digeorge Syndrome	1	0.16666666666667	2.2229437229437	0.06857629	66.24469614	0.16669313569231	hsa-mir-130b
+Disease	Scleroderma, Systemic	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-202,hsa-mir-130b
+Disease	Adenocarcinoma, Cervical	3	0.6	8.0025974025974	0.0001434411	0.1385641026	0.00072927727574257	hsa-mir-9-1,hsa-mir-192,hsa-mir-135b
+Disease	Mandibular Prognathism	2	0.14285714285714	1.9053803339518	0.08161708	78.84209928	0.19470555437863	hsa-mir-342,hsa-mir-192
+Disease	Prediabetes	2	0.28571428571429	3.8107606679035	0.01155649	11.16356934	0.034007206962751	hsa-mir-192,hsa-mir-143
+Disease	Pulmonary Sarcoidosis	1	0.090909090909091	1.2125147579693	0.1971303	190.4278698	0.44790446482301	hsa-mir-192
+Disease	Endometrial Stromal Sarcoma	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-142
+Disease	Fever	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-142,hsa-mir-143
+Disease	Heart Transplant Rejection	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-142
+Disease	Lymphoma, Follicular	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-142
+Disease	Testicular Germ Cell Tumor	1	0.1	1.3337662337662	0.1692179	163.4644914	0.38662243225806	hsa-mir-142
+Disease	Traumatic Brain Injury	4	0.33333333333333	4.4458874458874	0.001142324	1.103484984	0.0046187667244094	hsa-mir-191,hsa-mir-142,hsa-mir-93,hsa-mir-155
+Disease	Vasculitis	2	0.25	3.3344155844156	0.0174841	16.8896406	0.0476291	hsa-mir-383,hsa-mir-142
+Disease	Chronic Alcohol-Induced Alveolar Macrophage Dysfunction	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-301a
+Disease	Sickle Cell Disease	2	0.4	5.3350649350649	0.003695237	3.569598942	0.013246102614311	hsa-mir-454,hsa-mir-301a
+Disease	Carcinoma, Merkel Cell	3	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-203b,hsa-mir-375,hsa-mir-203a
+Disease	Carcinoma, Tongue	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-375,hsa-mir-140
+Disease	Helicobacter Pylori Infection	3	0.3	4.0012987012987	0.004465277	4.313457582	0.015466574971332	hsa-mir-203a,hsa-mir-203b,hsa-mir-375
+Disease	Liver Failure	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-375
+Disease	Maternal Obesity During Childbirth	1	0.066666666666667	0.88917748917749	0.3116919	301.0943754	0.68840340064516	hsa-mir-375
+Disease	Myeloproliferative Neoplasms	3	0.33333333333333	4.4458874458874	0.00284374	2.74705284	0.01037485250444	hsa-mir-375,hsa-mir-155,hsa-mir-143
+Disease	Leukemia, T-Cell	2	0.4	5.3350649350649	0.003695237	3.569598942	0.013246102614311	hsa-mir-181b-1,hsa-mir-181b-2
+Disease	Mycosis Fungoides	4	0.8	10.67012987013	2.229655e-06	0.00215384673	1.7152477041198e-05	hsa-mir-181b-1,hsa-mir-155,hsa-mir-326,hsa-mir-181b-2
+Disease	Bipolar Disorder	1	0.125	1.6672077922078	0.1160176	112.0730016	0.27110369783845	hsa-mir-449a
+Disease	Bladder Outlet Obstruction	3	0.21428571428571	2.8580705009276	0.01679412	16.22311992	0.046178209477912	hsa-mir-1-1,hsa-mir-204,hsa-mir-1-2
+Disease	Leukemia, Lymphoblastic, Acute, T-Cell	1	0.083333333333333	1.1114718614719	0.2255496	217.8809136	0.50798122631579	hsa-mir-204
+Disease	Costello Syndrome	1	0.16666666666667	2.2229437229437	0.06857629	66.24469614	0.16669313569231	hsa-mir-342
+Disease	Irritable Bowel Syndrome	1	0.16666666666667	2.2229437229437	0.06857629	66.24469614	0.16669313569231	hsa-mir-342
+Disease	Prion Diseases	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-494,hsa-mir-342
+Disease	Chordoma	5	0.35714285714286	4.7634508348794	0.0002924636	0.2825198376	0.0013970238009302	hsa-mir-1-1,hsa-mir-140,hsa-mir-149,hsa-mir-1-2,hsa-mir-155
+Disease	Gout	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-155,hsa-mir-140
+Disease	Inner Ear Inflammation	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-224,hsa-mir-140
+Disease	Spinal Chordoma	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-140
+Disease	Laryngeal Neoplasms	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-93
+Disease	Distal Myopathy	4	0.8	10.67012987013	2.229655e-06	0.00215384673	1.7152477041198e-05	hsa-mir-1-2,hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-133a-1
+Disease	HELLP Syndrome	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-133a-1,hsa-mir-133a-2
+Disease	Hepatic Ischemia-Reperfusion Injury	3	0.5	6.6688311688312	0.0004051889	0.3914124774	0.0019132367829885	hsa-mir-133a-2,hsa-mir-133a-1,hsa-mir-494
+Disease	Long QT Syndrome	4	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-1-2,hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-133a-1
+Disease	Muscle Diseases [unspecific]	2	0.25	3.3344155844156	0.0174841	16.8896406	0.0476291	hsa-mir-133a-2,hsa-mir-133a-1
+Disease	Muscular Dystrophy, Duchenne	4	0.66666666666667	8.8917748917749	1.256725e-05	0.0121399635	8.2207425159236e-05	hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-133a-1,hsa-mir-1-2
+Disease	Musculoskeletal Abnormalities [unspecific]	4	0.8	10.67012987013	2.229655e-06	0.00215384673	1.7152477041198e-05	hsa-mir-1-2,hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-133a-1
+Disease	Polycystic Kidney Disease	6	0.42857142857143	5.7161410018553	2.555484e-05	0.02468597544	0.00015762655063063	hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-205,hsa-mir-133a-1,hsa-mir-1-2,hsa-mir-143
+Disease	Ventricular Tachycardia	4	0.8	10.67012987013	2.229655e-06	0.00215384673	1.7152477041198e-05	hsa-mir-1-2,hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-133a-1
+Disease	Acute Lung Injury	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-155
+Disease	Cystic Fibrosis	1	0.0625	0.8336038961039	0.3401256	328.5613296	0.74798499186295	hsa-mir-155
+Disease	Encephalomyelitis	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-155,hsa-mir-20b
+Disease	Enterovirus Infection	3	0.42857142857143	5.7161410018553	0.0008903426	0.8600709516	0.0036870235895161	hsa-mir-590,hsa-mir-135b,hsa-mir-155
+Disease	Gastrojejunal Ulcer	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-155
+Disease	Intracerebral Haemorrhage	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-155
+Disease	Japanese Encephalitis Virus Infection	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-155,hsa-mir-33a
+Disease	Lymphoma, Large-Cell, Anaplastic	2	0.16666666666667	2.2229437229437	0.05503379	53.16264114	0.13553885450839	hsa-mir-135b,hsa-mir-155
+Disease	Lymphoma, T-Cell, Cutaneous	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-155
+Disease	Narcolepsy	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-155
+Disease	Oral Lichen Planus	1	0.14285714285714	1.9053803339518	0.09138421	88.27714686	0.21750077327926	hsa-mir-155
+Disease	Pneumonia	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-155
+Disease	Pregnancy Complications [unspecific]	1	0.2	2.6675324675325	0.04804596	46.41239736	0.12093921794118	hsa-mir-155
+Disease	Toxoplasma gondii Infection	1	0.16666666666667	2.2229437229437	0.06857629	66.24469614	0.16669313569231	hsa-mir-155
+Disease	Unstable Angina	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-155
+Disease	Viral Myocarditis	4	0.4	5.3350649350649	0.000411436	0.397447176	0.0018863605892857	hsa-mir-1-1,hsa-mir-20b,hsa-mir-1-2,hsa-mir-155
+Disease	Waldenstrom Macroglobulinemia	4	0.5	6.6688311688312	0.0001035381	0.1000178046	0.00054952779689922	hsa-mir-9-2,hsa-mir-9-1,hsa-mir-155,hsa-mir-9-3
+Disease	Diabetic Foot	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-203b,hsa-mir-203a
+Disease	Cardiac Myxoma	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-218-2
+Disease	Childhood Solid Tumor [unspecific]	5	0.45454545454545	6.0625737898465	5.444417e-05	0.05259306822	0.00030142405708895	hsa-mir-9-2,hsa-mir-218-2,hsa-mir-483,hsa-mir-9-1,hsa-mir-9-3
+Disease	Cardiomegaly	2	0.4	5.3350649350649	0.003695237	3.569598942	0.013246102614311	hsa-mir-1-2,hsa-mir-1-1
+Disease	Chikungunya Virus Infection	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-503
+Disease	Diabetic Vasculopathy	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-503,hsa-mir-20b
+Disease	Azoospermia	2	0.18181818181818	2.4250295159386	0.04361196	42.12915336	0.11045495171393	hsa-mir-188,hsa-mir-383
+Disease	Interstitial Cystitis	1	0.090909090909091	1.2125147579693	0.1971303	190.4278698	0.44790446482301	hsa-mir-449b
+Disease	Leukemia, Lymphoblastic	1	0.047619047619048	0.63512677798392	0.4749565	458.807979	1.0323393132275	hsa-mir-449b
+Disease	Toxic Epidermal Necrolysis	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-18a
+Disease	Carotid Artery Diseases	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-494
+Disease	Immune Thrombocytopenic Purpura	1	0.076923076923077	1.025974025974	0.2542448	245.6004768	0.56762915130435	hsa-mir-483
+Disease	Osteoporosis	1	0.11111111111111	1.4819624819625	0.1420785	137.247831	0.32863653040541	hsa-mir-483
+Disease	Knee Osteoarthritis	3	0.75	10.003246753247	3.047195e-05	0.0294359037	0.00018462945516224	hsa-mir-9-1,hsa-mir-9-3,hsa-mir-9-2
+Disease	MELAS Syndrome	3	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-9-1,hsa-mir-9-3,hsa-mir-9-2
+Disease	Carcinoma, Gastrointestinal	1	0.16666666666667	2.2229437229437	0.06857629	66.24469614	0.16669313569231	hsa-mir-149
+Disease	Lymphoma, Mantle-Cell	1	0.16666666666667	2.2229437229437	0.06857629	66.24469614	0.16669313569231	hsa-mir-20b
+Disease	Carcinoma, Embryonal	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-383
+Tissue Specificity	spleen	8	0.14814814814815	1.97594997595	0.01685629	16.28317614	0.046102289826897	hsa-mir-139,hsa-mir-142,hsa-mir-144,hsa-mir-3150b,hsa-mir-32,hsa-mir-342,hsa-mir-1307,hsa-mir-877
+Tissue Specificity	tonsil	8	0.14285714285714	1.9053803339518	0.02110834	20.39065644	0.056675203084967	hsa-mir-21,hsa-mir-141,hsa-mir-142,hsa-mir-7705,hsa-mir-3677,hsa-mir-4677,hsa-mir-4638,hsa-mir-148b
+Tissue Specificity	adrenal_gland	24	0.25531914893617	3.40536059685	5.488534e-09	5.301923844e-06	6.1603545551913e-08	hsa-mir-375,hsa-mir-433,hsa-mir-155,hsa-mir-299,hsa-mir-381,hsa-mir-376c,hsa-mir-183,hsa-mir-494,hsa-mir-33b,hsa-mir-32,hsa-mir-495,hsa-mir-592,hsa-mir-551b,hsa-mir-2114,hsa-mir-20b,hsa-mir-301a,hsa-mir-195,hsa-mir-377,hsa-mir-493,hsa-mir-379,hsa-mir-106a,hsa-mir-337,hsa-mir-130b,hsa-mir-454
+Tissue Specificity	eye	6	0.35294117647059	4.707410236822	0.0001193238	0.1152667908	0.00061119971371571	hsa-mir-184,hsa-mir-204,hsa-mir-183,hsa-mir-182,hsa-mir-2114,hsa-mir-190b
+Tissue Specificity	urethra	2	0.11764705882353	1.5691367456073	0.1296212	125.2140792	0.30049880902935	hsa-mir-10b,hsa-mir-145
+Tissue Specificity	esophagus	2	0.4	5.3350649350649	0.003695237	3.569598942	0.013246102614311	hsa-mir-551b,hsa-mir-145
+Tissue Specificity	submandibular_gland	9	0.20454545454545	2.7281582054309	0.001121557	1.083424062	0.0045437437435897	hsa-mir-885,hsa-mir-200c,hsa-mir-135b,hsa-mir-33b,hsa-mir-429,hsa-mir-106a,hsa-mir-590,hsa-let-7c,hsa-mir-299
+Tissue Specificity	limb_muscle	3	0.125	1.6672077922078	0.0997255	96.334833	0.23490387270642	hsa-mir-378a,hsa-mir-5683,hsa-mir-381
+Tissue Specificity	diaphragm	4	0.066666666666667	0.88917748917749	0.4725274	456.4614684	1.0281475419492	hsa-mir-378c,hsa-mir-378a,hsa-mir-497,hsa-mir-188
+Tissue Specificity	artery	4	0.33333333333333	4.4458874458874	0.001142324	1.103484984	0.0046187667244094	hsa-mir-100,hsa-mir-4326,hsa-mir-125b-1,hsa-mir-1307
+Tissue Specificity	bladder	4	0.13793103448276	1.8396775638155	0.06081391	58.74623706	0.14852767079667	hsa-mir-200a,hsa-mir-365a,hsa-mir-200b,hsa-mir-148b
+Tissue Specificity	spinal_cord	8	0.064516129032258	0.86049434436531	0.5942833	574.0776678	1.2795156165618	hsa-mir-1247,hsa-mir-4724,hsa-mir-4746,hsa-mir-615,hsa-mir-210,hsa-mir-483,hsa-mir-377,hsa-mir-125b-2
+Tissue Specificity	vein	3	0.42857142857143	5.7161410018553	0.0008903426	0.8600709516	0.0036870235895161	hsa-mir-143,hsa-mir-3200,hsa-mir-451a
+Tissue Specificity	salivary_glands	2	0.057142857142857	0.7621521335807	0.4949126	478.0855716	1.0711806958904	hsa-mir-210,hsa-mir-4677
+Tissue Specificity	uterus	1	0.14285714285714	1.9053803339518	0.09138421	88.27714686	0.21750077327926	hsa-mir-10b
+Tissue Specificity	airway	7	0.25925925925926	3.4579124579125	0.000540795	0.52240797	0.0023093408108108	hsa-mir-449a,hsa-mir-449b,hsa-mir-342,hsa-mir-200b,hsa-mir-3065,hsa-mir-190b,hsa-mir-1295a
+Tissue Specificity	bowel	3	0.5	6.6688311688312	0.0004051889	0.3914124774	0.0019132367829885	hsa-mir-215,hsa-mir-192,hsa-mir-196a-1
+Tissue Specificity	brain	23	0.034848484848485	0.46479732388823	0.9999996	965.9996136	2.1262931453416	hsa-mir-1468,hsa-mir-1301,hsa-mir-6892,hsa-mir-3677,hsa-mir-129-2,hsa-mir-149,hsa-mir-129-1,hsa-mir-383,hsa-mir-3170,hsa-mir-7156,hsa-mir-187,hsa-mir-3127,hsa-mir-3150b,hsa-mir-204,hsa-mir-4638,hsa-mir-3200,hsa-mir-877,hsa-mir-5586,hsa-mir-432,hsa-mir-4728,hsa-mir-4668,hsa-mir-1258,hsa-mir-7-1
+Tissue Specificity	liver	6	0.10909090909091	1.4550177095632	0.1128535	109.016481	0.26401035193622	hsa-mir-433,hsa-mir-885,hsa-mir-1269b,hsa-mir-1224,hsa-mir-1269a,hsa-mir-1301
+Tissue Specificity	cervix	2	0.055555555555556	0.74098124098124	0.5142511	496.7665626	1.1095291590336	hsa-mir-144,hsa-mir-455
+Tissue Specificity	placenta	16	0.046376811594203	0.61855825334086	0.985671	952.158186	2.1001745165975	hsa-mir-4728,hsa-mir-503,hsa-mir-3614,hsa-mir-483,hsa-mir-675,hsa-mir-1247,hsa-mir-584,hsa-mir-224,hsa-mir-767,hsa-mir-432,hsa-mir-495,hsa-mir-337,hsa-mir-493,hsa-mir-335,hsa-mir-200c,hsa-mir-20b
+Tissue Specificity	umbilical_cord	8	0.19512195121951	2.6024707000317	0.002579355	2.49165693	0.009443841657754	hsa-mir-4746,hsa-mir-584,hsa-mir-147b,hsa-mir-379,hsa-mir-301b,hsa-mir-301a,hsa-let-7c,hsa-mir-181b-2
+Tissue Specificity	adipose	7	0.29166666666667	3.8901515151515	0.0002176987	0.2102969442	0.0010697443296651	hsa-mir-224,hsa-mir-193a,hsa-mir-511,hsa-mir-452,hsa-mir-365a,hsa-mir-365b,hsa-mir-497
+Tissue Specificity	prostate	1	0.14285714285714	1.9053803339518	0.09138421	88.27714686	0.21750077327926	hsa-mir-195
+Tissue Specificity	glandular_breast_Tissue	2	0.18181818181818	2.4250295159386	0.04361196	42.12915336	0.11045495171393	hsa-mir-511,hsa-mir-3127
+Tissue Specificity	lung	2	0.11764705882353	1.5691367456073	0.1296212	125.2140792	0.30049880902935	hsa-mir-452,hsa-mir-130b
+Tissue Specificity	pancreas	4	0.19047619047619	2.5405071119357	0.01689069	16.31640654	0.046134943164894	hsa-mir-3065,hsa-mir-375,hsa-mir-1224,hsa-mir-4501
+Tissue Specificity	bone	3	0.125	1.6672077922078	0.0997255	96.334833	0.23490387270642	hsa-mir-1468,hsa-mir-454,hsa-mir-191
+Tissue Specificity	heart	1	0.083333333333333	1.1114718614719	0.2255496	217.8809136	0.50798122631579	hsa-mir-187
+Tissue Specificity	ovary	2	0.1	1.3337662337662	0.1851511	178.8559626	0.4211521145072	hsa-mir-6892,hsa-mir-654
+Tissue Specificity	lymph_node	2	0.058823529411765	0.78456837280367	0.4752052	459.0482232	1.0296112666667	hsa-mir-4724,hsa-mir-345
+Tissue Specificity	connective_Tissue	3	0.23076923076923	3.0779220779221	0.01272492	12.29227272	0.037179211493599	hsa-mir-140,hsa-mir-455,hsa-mir-147b
+Tissue Specificity	bone_marrow	4	0.068965517241379	0.91983878190775	0.4422927	427.2547482	0.963381978579	hsa-mir-3651,hsa-mir-191,hsa-mir-18a,hsa-mir-326
+Tissue Specificity	nerve	4	0.4	5.3350649350649	0.000411436	0.397447176	0.0018863605892857	hsa-mir-301b,hsa-mir-218-2,hsa-mir-19a,hsa-mir-33a
+Tissue Specificity	tongue	7	0.12962962962963	1.7289562289562	0.04478825	43.2654495	0.1128773809816	hsa-mir-203a,hsa-mir-205,hsa-mir-203b,hsa-mir-33a,hsa-mir-6510,hsa-mir-19a,hsa-mir-18a
+Tissue Specificity	skin	3	0.078947368421053	1.052973342447	0.3170443	306.2647938	0.69872209463519	hsa-mir-203b,hsa-mir-6510,hsa-mir-7706
+Tissue Specificity	thyroid	5	0.16129032258065	2.1512358609133	0.02467414	23.83521924	0.065990473385417	hsa-mir-1251,hsa-mir-615,hsa-mir-760,hsa-mir-345,hsa-mir-135b
+Tissue Specificity	stomach	2	0.28571428571429	3.8107606679035	0.01155649	11.16356934	0.034007206962751	hsa-mir-215,hsa-mir-577
+Tissue Specificity	kidney	2	0.018518518518519	0.24699374699375	0.9908218	957.1338588	2.1089616344041	hsa-mir-188,hsa-mir-654
+Tissue Specificity	pleurae	1	0.033333333333333	0.44458874458874	0.6709191	648.1078506	1.4414935474895	hsa-mir-5586
+Tissue Specificity	testis	1	0.032258064516129	0.43024717218266	0.6886248	665.2115568	1.4764460743215	hsa-mir-202
+Cell Specificity	Hepatic_Sinusoidal_Endothelial_Cells	2	0.11111111111111	1.4819624819625	0.1474233	142.4109078	0.33833235553073	hsa-mir-139,hsa-mir-3677
+Cell Specificity	pineal_gland	12	0.23076923076923	3.0779220779221	6.964421e-05	0.06727630686	0.00037644528247368	hsa-mir-129-2,hsa-mir-129-1,hsa-mir-1301,hsa-mir-139,hsa-mir-182,hsa-mir-183,hsa-mir-3127,hsa-mir-3200,hsa-mir-551b,hsa-mir-760,hsa-mir-885,hsa-mir-96
+Cell Specificity	MCF7_breast_cancer_cell_line_response_to_HRG_04hr	1	0.1	1.3337662337662	0.1692179	163.4644914	0.38662243225806	hsa-mir-21
+Cell Specificity	iPS_derived_from_Dermal_Fibroblast_(nuclear)	5	0.065789473684211	0.87747778537252	0.5113284	493.9432344	1.1043833160883	hsa-mir-18a,hsa-mir-4501,hsa-mir-4677,hsa-mir-4728,hsa-mir-96
+Cell Specificity	CD19+_B_Lymphocytes_(nuclear)	3	0.085714285714286	1.1432282003711	0.264993	255.983238	0.58779224838013	hsa-mir-3150b,hsa-mir-486-1,hsa-mir-486-2
+Cell Specificity	CD19+_B_Cells	6	0.15384615384615	2.0519480519481	0.02319175	22.4032305	0.062106720338983	hsa-mir-142,hsa-mir-3150b,hsa-mir-32,hsa-mir-486-1,hsa-mir-486-2,hsa-mir-577
+Cell Specificity	mesenchymal_stem_cells_(adipose_derived)_adipogenic_induction_day12	4	0.33333333333333	4.4458874458874	0.001142324	1.103484984	0.0046187667244094	hsa-mir-145,hsa-mir-193a,hsa-mir-224,hsa-mir-33b
+Cell Specificity	Fibroblast_Mammary	3	0.2	2.6675324675325	0.02159229	20.85815214	0.057898908172324	hsa-mir-1224,hsa-mir-145,hsa-mir-202
+Cell Specificity	Renal_Cortical_Epithelial_Cells	2	0.18181818181818	2.4250295159386	0.04361196	42.12915336	0.11045495171393	hsa-mir-200a,hsa-mir-429
+Cell Specificity	MCF7_breast_cancer_cell_line_response_to_HRG_00hr30min	3	0.5	6.6688311688312	0.0004051889	0.3914124774	0.0019132367829885	hsa-mir-141,hsa-mir-301a,hsa-mir-433
+Cell Specificity	Keratinocyte_epidermal	3	0.3	4.0012987012987	0.004465277	4.313457582	0.015466574971332	hsa-mir-141,hsa-mir-205,hsa-mir-7156
+Cell Specificity	Dendritic_Cells_monocyte_immature_derived	5	0.125	1.6672077922078	0.07393524	71.42144184	0.17658486390698	hsa-mir-191,hsa-mir-378a,hsa-mir-4668,hsa-mir-511,hsa-mir-7705
+Cell Specificity	Neural_stem_cells	9	0.21951219512195	2.9277795375356	0.0006170866	0.5961056556	0.0026080162065844	hsa-let-7c,hsa-mir-125b-1,hsa-mir-125b-2,hsa-mir-130b,hsa-mir-33a,hsa-mir-9-1,hsa-mir-9-2,hsa-mir-9-3,hsa-mir-99a
+Cell Specificity	Skeletal_Muscle_Cells	2	0.22222222222222	2.963924963925	0.02480428	23.96093448	0.066080403527886	hsa-mir-125b-1,hsa-mir-615
+Cell Specificity	MCF7_breast_cancer_cell_line_response_to_HRG_00hr45min	2	0.125	1.6672077922078	0.1126559	108.8255994	0.26414979292237	hsa-mir-200a,hsa-mir-345
+Cell Specificity	spinal_cord	3	0.071428571428571	0.95269016697588	0.3874906	374.3159196	0.84851353134328	hsa-mir-125b-2,hsa-mir-5586,hsa-mir-584
+Cell Specificity	COBL-a_rinderpest(-C)_infection	4	0.30769230769231	4.1038961038961	0.00174498	1.68565068	0.0065285772677596	hsa-mir-195,hsa-mir-19a,hsa-mir-449b,hsa-mir-592
+Cell Specificity	Neutrophils	3	0.061224489795918	0.81659157169361	0.5074562	490.2026892	1.0971737208421	hsa-mir-144,hsa-mir-451a,hsa-mir-4724
+Cell Specificity	SRhi10043.GTGGCC.4540+4541	6	0.16216216216216	2.1628641628642	0.01761219	17.01337554	0.047412107811271	hsa-mir-1251,hsa-mir-378c,hsa-mir-7706,hsa-mir-877,hsa-mir-92b,hsa-mir-937
+Cell Specificity	amniotic_membrane_cells	10	0.22727272727273	3.0312868949233	0.0002586947	0.2498990802	0.0012414927892523	hsa-mir-1247,hsa-mir-135b,hsa-mir-144,hsa-mir-149,hsa-mir-203a,hsa-mir-210,hsa-mir-365a,hsa-mir-365b,hsa-mir-495,hsa-mir-675
+Cell Specificity	Mesenchymal_Stem_Cells_hepatic	1	0.083333333333333	1.1114718614719	0.2255496	217.8809136	0.50798122631579	hsa-mir-210
+Cell Specificity	Mast_cell	2	0.066666666666667	0.88917748917749	0.3933401	379.9665366	0.86040528796592	hsa-mir-202,hsa-mir-99a
+Cell Specificity	Lymphatic_Endothelial_cells_response_to_VEGFC_08hr00min	1	0.2	2.6675324675325	0.04804596	46.41239736	0.12093921794118	hsa-mir-10b
+Cell Specificity	Lymphatic_Endothelial_cells_response_to_VEGFC_01hr00min	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-10b
+Cell Specificity	Fibroblast_Conjunctival	1	0.083333333333333	1.1114718614719	0.2255496	217.8809136	0.50798122631579	hsa-mir-100
+Cell Specificity	Fibroblast_Periodontal_Ligament	1	0.11111111111111	1.4819624819625	0.1420785	137.247831	0.32863653040541	hsa-mir-100
+Cell Specificity	Fibroblast_skin_normal	3	0.15789473684211	2.1059466848941	0.04853246	46.88235636	0.12010322028916	hsa-mir-196a-1,hsa-mir-196a-2,hsa-mir-497
+Cell Specificity	Retinal_Pigment_Epithelial_Cells	4	0.11764705882353	1.5691367456073	0.1058301	102.2318766	0.24842860045714	hsa-mir-1301,hsa-mir-1468,hsa-mir-204,hsa-mir-218-2
+Cell Specificity	Skeletal_Muscle_Satellite_Cells	2	0.22222222222222	2.963924963925	0.02480428	23.96093448	0.066080403527886	hsa-mir-1-1,hsa-mir-196a-2
+Cell Specificity	Smooth_Muscle_Cells_Pulmonary_Artery	2	0.25	3.3344155844156	0.0174841	16.8896406	0.0476291	hsa-mir-184,hsa-mir-345
+Cell Specificity	Pancreatic_stromal_cells	7	0.28	3.7345454545455	0.0002999996	0.2897996136	0.0014198137751152	hsa-mir-193a,hsa-mir-218-2,hsa-mir-337,hsa-mir-379,hsa-mir-433,hsa-mir-495,hsa-mir-654
+Cell Specificity	Astrocyte_cerebellum	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-let-7c
+Cell Specificity	H9_Embryonic_Stem_cells	14	0.16279069767442	2.1712473572939	0.001356528	1.310406048	0.0054103077902913	hsa-mir-106a,hsa-mir-1269b,hsa-mir-130b,hsa-mir-187,hsa-mir-20b,hsa-mir-301a,hsa-mir-301b,hsa-mir-3170,hsa-mir-365a,hsa-mir-365b,hsa-mir-877,hsa-mir-92b,hsa-mir-93,hsa-mir-940
+Cell Specificity	chorionic_membrane_cells	3	0.049180327868852	0.65595060677028	0.6838946	660.6421836	1.467836476907	hsa-mir-483,hsa-mir-497,hsa-mir-519a-1
+Cell Specificity	pituitary_gland	7	0.18421052631579	2.4569377990431	0.005850868	5.651938488	0.017803974625185	hsa-mir-129-1,hsa-mir-195,hsa-mir-200b,hsa-mir-383,hsa-mir-432,hsa-mir-497,hsa-mir-7-1
+Cell Specificity	Keratinocyte_oral	4	0.090909090909091	1.2125147579693	0.2304511	222.6157626	0.51506698520131	hsa-mir-200b,hsa-mir-200c,hsa-mir-205,hsa-mir-3170
+Cell Specificity	Tracheal_Epithelial_Cells	2	0.22222222222222	2.963924963925	0.02480428	23.96093448	0.066080403527886	hsa-mir-1307,hsa-mir-200c
+Cell Specificity	Prostate_Epithelial_Cells_(polarized)	4	0.13333333333333	1.778354978355	0.06874225	66.4050135	0.16456478030303	hsa-mir-192,hsa-mir-301b,hsa-mir-32,hsa-mir-767
+Cell Specificity	Ciliary_Epithelial_Cells	3	0.125	1.6672077922078	0.0997255	96.334833	0.23490387270642	hsa-mir-335,hsa-mir-551b,hsa-mir-891a
+Cell Specificity	Mesenchymal_Stem_Cells_Wharton's_Jelly	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-335
+Cell Specificity	Gingival_epithelial_cells_(GEA14)	3	0.14285714285714	1.9053803339518	0.06674155	64.4723373	0.16281133456057	hsa-mir-33b,hsa-mir-455,hsa-mir-584
+Cell Specificity	Intestinal_epithelial_cells_(polarized)	4	0.2	2.6675324675325	0.01367768	13.21263888	0.03968072700565	hsa-mir-1247,hsa-mir-192,hsa-mir-215,hsa-mir-452
+Cell Specificity	CD14+_Monocytes	5	0.10204081632653	1.3609859528227	0.1562641	150.9511206	0.35782214202899	hsa-mir-142,hsa-mir-19a,hsa-mir-33a,hsa-mir-5586,hsa-mir-590
+Cell Specificity	SRhi10043.GTCCGC.4538+4539	6	0.10169491525424	1.3563724411182	0.1484243	143.3778738	0.34024945558036	hsa-mir-1258,hsa-mir-187,hsa-mir-203b,hsa-mir-4728,hsa-mir-6892,hsa-mir-937
+Cell Specificity	Fibroblast_Pulmonary_Artery	5	0.084745762711864	1.1303103675985	0.2784196	268.9533336	0.61690815361381	hsa-mir-1307,hsa-mir-181b-1,hsa-mir-181b-2,hsa-mir-224,hsa-mir-6892
+Cell Specificity	Saos-2_osteosarcoma_treated_with_ascorbic_acid_and_BGP_to_induce_calcification_01hr00min	4	0.36363636363636	4.8500590318772	0.0007089292	0.6848256072	0.002977792590593	hsa-mir-105-1,hsa-mir-105-2,hsa-mir-181b-2,hsa-mir-181b-1
+Cell Specificity	Smooth_Muscle_Cells_Brachiocephalic	2	0.16666666666667	2.2229437229437	0.05503379	53.16264114	0.13553885450839	hsa-mir-454,hsa-mir-937
+Cell Specificity	Saos-2_osteosarcoma_treated_with_ascorbic_acid_and_BGP_to_induce_calcification_day04	2	0.14285714285714	1.9053803339518	0.08161708	78.84209928	0.19470555437863	hsa-mir-1468,hsa-mir-454
+Cell Specificity	COBL-a_rinderpest_infection_00hr	3	0.15789473684211	2.1059466848941	0.04853246	46.88235636	0.12010322028916	hsa-mir-155,hsa-mir-449a,hsa-mir-449b
+Cell Specificity	Saos-2_osteosarcoma_treated_with_ascorbic_acid_and_BGP_to_induce_calcification_24hr	1	0.083333333333333	1.1114718614719	0.2255496	217.8809136	0.50798122631579	hsa-mir-3677
+Cell Specificity	Amniotic_Epithelial_Cells	5	0.18518518518519	2.4699374699375	0.01272144	12.28891104	0.037275089529244	hsa-mir-3065,hsa-mir-483,hsa-mir-493,hsa-mir-494,hsa-mir-675
+Cell Specificity	CD4+_T_Cells	1	0.125	1.6672077922078	0.1160176	112.0730016	0.27110369783845	hsa-mir-342
+Cell Specificity	Saos-2_osteosarcoma_treated_with_ascorbic_acid_and_BGP_to_induce_calcification_00hr00min	4	0.26666666666667	3.55670995671	0.003599152	3.476780832	0.012969575803509	hsa-mir-105-1,hsa-mir-105-2,hsa-mir-1269a,hsa-mir-767
+Cell Specificity	Chondrocyte_re_diff	3	0.375	5.0016233766234	0.001677147	1.620124002	0.0063793702555556	hsa-mir-140,hsa-mir-3614,hsa-mir-4638
+Cell Specificity	iPS_derived_from_Dermal_Fibroblast_(cytosolic)	1	0.041666666666667	0.55573593073593	0.5475894	528.9713604	1.1802189166842	hsa-mir-93
+Cell Specificity	Skeletal_muscle_cells_differentiated_into_Myotubes_multinucleated	3	0.25	3.3344155844156	0.00934648	9.02869968	0.027662348587896	hsa-mir-133a-1,hsa-mir-133a-2,hsa-mir-188
+Cell Specificity	CD14+_monocytes_treated_with_BCG	2	0.16666666666667	2.2229437229437	0.05503379	53.16264114	0.13553885450839	hsa-mir-191,hsa-mir-3614
+Cell Specificity	CD3+_T_Lymphocytes_(nuclear)	3	0.076923076923077	1.025974025974	0.3346219	323.2447554	0.73667029217578	hsa-mir-1251,hsa-mir-155,hsa-mir-433
+Cell Specificity	Embryonic_Stem_cell_(cytosolic)	3	0.10344827586207	1.3797581728616	0.1678465	162.139719	0.38391615924276	hsa-mir-20b,hsa-mir-381,hsa-mir-4677
+Cell Specificity	Anulus_Pulposus_Cell	4	0.12121212121212	1.6166863439591	0.09577241	92.51614806	0.22611095418391	hsa-mir-1295a,hsa-mir-377,hsa-mir-381,hsa-mir-615
+Cell Specificity	Alveolar_Epithelial_Cells	1	0.2	2.6675324675325	0.04804596	46.41239736	0.12093921794118	hsa-mir-203b
+Cell Specificity	Saos-2_osteosarcoma_treated_with_ascorbic_acid_and_BGP_to_induce_calcification_day28	1	0.090909090909091	1.2125147579693	0.1971303	190.4278698	0.44790446482301	hsa-mir-5683
+Cell Specificity	Placental_Epithelial_Cells	5	0.21739130434783	2.8994918125353	0.00557177	5.38232982	0.019042288818636	hsa-mir-376c,hsa-mir-377,hsa-mir-432,hsa-mir-433,hsa-mir-493
+Cell Specificity	Meningeal_Cells	1	0.11111111111111	1.4819624819625	0.1420785	137.247831	0.32863653040541	hsa-mir-452
+Cell Specificity	Fibroblast_Choroid_Plexus	1	0.066666666666667	0.88917748917749	0.3116919	301.0943754	0.68840340064516	hsa-mir-299
+Cell Specificity	Pericytes	1	0.2	2.6675324675325	0.04804596	46.41239736	0.12093921794118	hsa-mir-299
+Cell Specificity	CD8+_T_Cells	1	0.055555555555556	0.74098124098124	0.395789	382.332174	0.86484107021277	hsa-mir-7-1
+Cell Specificity	Preadipocyte_breast	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-143
+Cell Specificity	Renal_Proximal_Tubular_Epithelial_Cell	2	0.16666666666667	2.2229437229437	0.05503379	53.16264114	0.13553885450839	hsa-mir-4668,hsa-mir-6510
+Cell Specificity	Embryonic_Stem_cell_(nuclear)	4	0.040816326530612	0.54439438112908	0.8726389	842.9691774	1.8632019756757	hsa-mir-3651,hsa-mir-379,hsa-mir-432,hsa-mir-654
+Cell Specificity	Mesenchymal_Stem_Cells_Vertebral	1	0.029411764705882	0.39228418640183	0.737106	712.044396	1.5787442377477	hsa-mir-4326
+Cell Specificity	COBL-a_rinderpest_infection_24hr	2	0.16666666666667	2.2229437229437	0.05503379	53.16264114	0.13553885450839	hsa-mir-1-1,hsa-mir-4638
+Cell Specificity	Mesenchymal_Stem_Cells_umbilical	1	0.11111111111111	1.4819624819625	0.1420785	137.247831	0.32863653040541	hsa-mir-4746
+Cell Specificity	SRhi10043.GTGAAA.4080+4081	1	0.03448275862069	0.45991939095387	0.6524138	630.2317308	1.4032020368586	hsa-mir-4746
+Cell Specificity	Preadipocyte_subcutaneous	1	0.11111111111111	1.4819624819625	0.1420785	137.247831	0.32863653040541	hsa-mir-503
+Cell Specificity	Smooth_Muscle_Cells_Esophageal	1	0.025	0.33344155844156	0.8150475	787.335885	1.743862046875	hsa-mir-503
+Cell Specificity	Macrophage_monocyte_derived	1	0.047619047619048	0.63512677798392	0.4749565	458.807979	1.0323393132275	hsa-mir-326
+Cell Specificity	Mast_cell_stimulated	1	0.052631578947368	0.70198222829802	0.4228271	408.4509786	0.92196057685775	hsa-mir-188
+Cell Specificity	Gingival_epithelial_cells_(GEA15)	1	0.0625	0.8336038961039	0.3401256	328.5613296	0.74798499186295	hsa-mir-135b
+Cell Specificity	Adipocyte_omental	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-2114
+Cell Specificity	Nucleus_Pulposus_Cell	1	0.071428571428571	0.95269016697588	0.2830161	273.3935526	0.62641710064655	hsa-mir-494
+Cell Specificity	Hair_Follicle_Dermal_Papilla_Cells	1	0.16666666666667	2.2229437229437	0.06857629	66.24469614	0.16669313569231	hsa-mir-455
+Cell Specificity	Natural_Killer_Cells	1	0.047619047619048	0.63512677798392	0.4749565	458.807979	1.0323393132275	hsa-mir-106a
+Cell Specificity	Mesenchymal_Stem_Cells_adipose	1	0.071428571428571	0.95269016697588	0.2830161	273.3935526	0.62641710064655	hsa-mir-149
+Cell Specificity	Prostate_Epithelial_Cells	1	0.076923076923077	1.025974025974	0.2542448	245.6004768	0.56762915130435	hsa-mir-6510
+Sports	After a single fatiguing 1500-m freestyle swimming session vs. before exercise (upregulated)	21	0.38888888888889	5.1868686868687	4.066363e-12	3.928106658e-09	5.6434524337838e-11	hsa-mir-144,hsa-mir-145,hsa-mir-495,hsa-mir-486-1,hsa-mir-486-2,hsa-mir-937,hsa-mir-432,hsa-mir-139,hsa-mir-451a,hsa-mir-130b,hsa-mir-143,hsa-mir-142,hsa-mir-155,hsa-mir-503,hsa-mir-7-1,hsa-mir-193a,hsa-mir-1301,hsa-mir-21,hsa-mir-378a,hsa-mir-181b-2,hsa-mir-181b-1
+Sports	Immediately after acute endurance exercise vs. before exercise | 1h after acute endurance exercise vs. before exercise | 3h after acute endurance exercise vs. before exercise | After 12weeks of endurance training vs. before training | 1h after acute endurance exercise vs. before exercise (additional nominally significant entries) | 3h after acute endurance exercise vs. before exercise (additional nominally significant entries) | After 12weeks of endurance training vs. before training (additional nominally significant entries) (upregulated)	7	0.46666666666667	6.2242424242424	3.424586e-06	0.003308150076	2.4255516013793e-05	hsa-mir-139,hsa-mir-143,hsa-mir-1-1,hsa-mir-1-2,hsa-mir-145,hsa-mir-133a-1,hsa-mir-133a-2
+Sports	After acute high-intensity interval exercise vs. before exercise (males) | After acute high-intensity interval exercise vs. before exercise (females) (upregulated)	50	0.29940119760479	3.9933120771444	3.958593e-21	3.824000838e-18	7.2597768053571e-20	hsa-let-7c,hsa-mir-1-1,hsa-mir-1-2,hsa-mir-100,hsa-mir-106a,hsa-mir-10b,hsa-mir-125b-1,hsa-mir-125b-2,hsa-mir-133a-1,hsa-mir-133a-2,hsa-mir-135b,hsa-mir-139,hsa-mir-140,hsa-mir-141,hsa-mir-142,hsa-mir-143,hsa-mir-145,hsa-mir-149,hsa-mir-155,hsa-mir-18a,hsa-mir-192,hsa-mir-193a,hsa-mir-195,hsa-mir-19a,hsa-mir-200c,hsa-mir-202,hsa-mir-204,hsa-mir-20b,hsa-mir-210,hsa-mir-21,hsa-mir-218-2,hsa-mir-299,hsa-mir-301a,hsa-mir-301b,hsa-mir-335,hsa-mir-345,hsa-mir-365a,hsa-mir-376c,hsa-mir-379,hsa-mir-449b,hsa-mir-451a,hsa-mir-455,hsa-mir-486-1,hsa-mir-486-2,hsa-mir-494,hsa-mir-495,hsa-mir-519a-1,hsa-mir-93,hsa-mir-99a,hsa-mir-144
+Sports	Immediately and 3h after 60min of cycling at 70% VO2peak vs. before exercise (whole muscle; not significant mitochondrial findings) (downregulated)	2	0.22222222222222	2.963924963925	0.02480428	23.96093448	0.066080403527886	hsa-mir-452,hsa-mir-139
+Sports	After high-intensity resistance training at 70% 1RM vs. before exercise | After low-intensity resistance training at 30% 1RM with blood flow restriction vs. before exercise (upregulated)	4	0.66666666666667	8.8917748917749	1.256725e-05	0.0121399635	8.2207425159236e-05	hsa-mir-139,hsa-mir-143,hsa-mir-195,hsa-mir-10b
+Sports	Before and after 30min of treadmill exercise at 80% VO2peak (microarray differential-expression list across all time points) | 60min after acute treadmill exercise vs. before exercise (qPCR validation) (downregulated)	9	0.24324324324324	3.2442962442962	0.0002494089	0.2409289974	0.001199732741452	hsa-mir-96,hsa-mir-675,hsa-mir-139,hsa-mir-129-1,hsa-mir-129-2,hsa-mir-877,hsa-mir-125b-1,hsa-mir-125b-2,hsa-mir-378a
+Sports	40-70h after 3weeks of endurance exercise training vs. before training (upregulated)	3	0.75	10.003246753247	3.047195e-05	0.0294359037	0.00018462945516224	hsa-mir-139,hsa-mir-1-1,hsa-mir-1-2
+Sports	12weeks of high-intensity interval training (HIIT) plus hormone therapy vs. hormone therapy alone (downregulated)	3	0.6	8.0025974025974	0.0001434411	0.1385641026	0.00072927727574257	hsa-mir-21,hsa-mir-155,hsa-mir-10b
+Sports	Immediately after acute exhaustive incremental cycling exercise vs. before exercise (upregulated)	3	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-21,hsa-mir-378a,hsa-mir-940
+Sports	Immediately after acute endurance exercise vs. before exercise | 1h after acute endurance exercise vs. before exercise | 3h after acute endurance exercise vs. before exercise | After 12weeks of endurance training vs. before training | 1h after acute endurance exercise vs. before exercise (additional nominally significant entries) | 3h after acute endurance exercise vs. before exercise (additional nominally significant entries) | After 12weeks of endurance training vs. before training (additional nominally significant entries) (downregulated)	6	0.28571428571429	3.8107606679035	0.0005515377	0.5327854182	0.0023503287049793	hsa-mir-106a,hsa-mir-342,hsa-mir-21,hsa-mir-148b,hsa-mir-133a-1,hsa-mir-133a-2
+Sports	Immediately after maximal cardiopulmonary exercise testing (CPET) vs. before CPET at baseline | Immediately after maximal CPET vs. before CPET after a 4-month exercise intervention (downregulated)	3	0.42857142857143	5.7161410018553	0.0008903426	0.8600709516	0.0036870235895161	hsa-mir-143,hsa-mir-145,hsa-mir-21
+Sports	Increase in response to 30min of aerobic exercise at 75% VO2max: obese vs. normal-weight subjects (including recovery-period AUCi) (upregulated)	2	0.4	5.3350649350649	0.003695237	3.569598942	0.013246102614311	hsa-mir-21,hsa-mir-130b
+Sports	12weeks of combined aerobic and weight-bearing exercise vs. non-exercise control (upregulated)	3	0.6	8.0025974025974	0.0001434411	0.1385641026	0.00072927727574257	hsa-mir-21,hsa-mir-133a-1,hsa-mir-133a-2
+Sports	30-min acute aerobic exercise: Mid-AAE vs. Pre-AAE | 30-min acute aerobic exercise: Post-AAE vs. Pre-AAE | 30-min acute aerobic exercise: 75min Post-AAE vs. Pre-AAE (downregulated)	5	0.10869565217391	1.4497459062676	0.125362	121.099692	0.29095316158192	hsa-mir-183,hsa-mir-21,hsa-mir-224,hsa-mir-4746,hsa-mir-940
+Sports	Long-term synchronized swimmers vs. female college students without regular exercise training (complete sequencing list) (downregulated)	28	0.23529411764706	3.1382734912147	2.596097e-09	2.507829702e-06	3.0297632034091e-08	hsa-mir-21,hsa-mir-143,hsa-mir-148b,hsa-mir-142,hsa-mir-381,hsa-mir-379,hsa-mir-1-1,hsa-mir-1-2,hsa-mir-654,hsa-mir-493,hsa-mir-495,hsa-mir-335,hsa-mir-32,hsa-mir-452,hsa-mir-301a,hsa-mir-337,hsa-mir-590,hsa-mir-376c,hsa-mir-301b,hsa-mir-4677,hsa-mir-377,hsa-mir-33a,hsa-mir-7-1,hsa-mir-3065,hsa-mir-497,hsa-mir-9-1,hsa-mir-9-3,hsa-mir-9-2
+Sports	After a maximal incremental exercise test vs. before exercise (7 of 13 upregulated miRNAs correlated with HRmax/CK; partial list) (upregulated)	3	0.375	5.0016233766234	0.001677147	1.620124002	0.0063793702555556	hsa-mir-21,hsa-mir-183,hsa-let-7c
+Sports	Immediately after a single HIIT session vs. before exercise | Immediately after a single continuous aerobic training session vs. before exercise (top 20 entries shown in the figure) (downregulated)	5	0.3125	4.1680194805195	0.0006870703	0.6637099098	0.0028978283289528	hsa-mir-192,hsa-mir-21,hsa-mir-145,hsa-mir-143,hsa-mir-299
+Sports	After acute incremental exhaustive cycling vs. before exercise (before 90days of rowing training) (upregulated)	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-21
+Sports	Long-term synchronized swimmers vs. female college students without regular exercise training (complete sequencing list) (upregulated)	30	0.19108280254777	2.5485978989164	1.519279e-07	0.0001467623514	1.3931245830357e-06	hsa-mir-451a,hsa-mir-486-1,hsa-mir-486-2,hsa-mir-142,hsa-mir-140,hsa-mir-182,hsa-mir-10b,hsa-mir-183,hsa-mir-342,hsa-mir-375,hsa-mir-144,hsa-mir-20b,hsa-mir-4326,hsa-mir-193a,hsa-mir-7706,hsa-mir-92b,hsa-mir-18a,hsa-mir-106a,hsa-mir-184,hsa-mir-93,hsa-mir-96,hsa-mir-3200,hsa-mir-129-1,hsa-mir-129-2,hsa-mir-615,hsa-mir-3127,hsa-mir-1224,hsa-mir-3614,hsa-mir-147b,hsa-mir-188
+Sports	Before and after 30min of treadmill exercise at 80% VO2peak (microarray differential-expression list across all time points) | 60min after acute treadmill exercise vs. before exercise (qPCR validation) (upregulated)	6	0.27272727272727	3.6375442739079	0.0007586137	0.7328208342	0.0031542359105263	hsa-mir-181b-2,hsa-mir-181b-1,hsa-mir-454,hsa-mir-200b,hsa-mir-3677,hsa-mir-96
+Sports	Long-term endurance- or resistance-trained elderly vs. age-matched sedentary elderly (upregulated)	3	0.23076923076923	3.0779220779221	0.01272492	12.29227272	0.037179211493599	hsa-mir-486-1,hsa-mir-486-2,hsa-mir-106a
+Sports	Immediately after exercise following 4weeks of high-intensity resistance exercise vs. before exercise (human HI group) (upregulated)	3	0.75	10.003246753247	3.047195e-05	0.0294359037	0.00018462945516224	hsa-mir-195,hsa-mir-486-1,hsa-mir-486-2
+Sports	8h after acute resistance, high-intensity interval, or concurrent exercise vs. before exercise (upregulated)	6	0.66666666666667	8.8917748917749	3.704811e-07	0.0003578847426	3.1973452915966e-06	hsa-mir-1-1,hsa-mir-1-2,hsa-mir-133a-1,hsa-mir-133a-2,hsa-mir-486-1,hsa-mir-486-2
+Sports	Within 1h after 40min of aerobic exercise at 55% VO2max vs. before exercise (before training) | Immediately after a single aerobic exercise bout following 8weeks of training vs. before that bout | Immediately after acute maximal aerobic exercise vs. before exercise (upregulated)	2	0.22222222222222	2.963924963925	0.02480428	23.96093448	0.066080403527886	hsa-mir-486-1,hsa-mir-486-2
+Sports	After 60min of cycling at 70% VO2max vs. before exercise (downregulated)	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-486-1,hsa-mir-486-2
+Sports	After 4weeks of cycling training vs. before training (downregulated)	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-486-1,hsa-mir-486-2
+Sports	Immediately after maximal aerobic exercise vs. before exercise (downregulated)	6	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-1-1,hsa-mir-1-2,hsa-mir-133a-1,hsa-mir-133a-2,hsa-mir-486-1,hsa-mir-486-2
+Sports	Endurance athletes at rest vs. healthy controls at rest (upregulated)	5	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-1-1,hsa-mir-1-2,hsa-mir-486-1,hsa-mir-486-2,hsa-mir-494
+Sports	After 20weeks of endurance exercise training vs. before training (downregulated)	4	0.28571428571429	3.8107606679035	0.002551933	2.465167278	0.0093936745197133	hsa-mir-486-1,hsa-mir-486-2,hsa-mir-93,hsa-mir-7-1
+Sports	Long-term endurance-trained older men at rest vs. age-matched sedentary men (upregulated)	3	0.375	5.0016233766234	0.001677147	1.620124002	0.0063793702555556	hsa-mir-486-1,hsa-mir-486-2,hsa-mir-215
+Sports	12weeks of high-intensity interval training (HIIT) plus hormone therapy vs. hormone therapy alone (upregulated)	5	0.55555555555556	7.4098124098124	1.124431e-05	0.01086200346	7.5723976196721e-05	hsa-mir-145,hsa-mir-143,hsa-mir-9-1,hsa-mir-9-3,hsa-mir-9-2
+Sports	Magnitude of miRNA induction after 8weeks of endurance training: low insulin-sensitivity responders vs. responders (upregulated)	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-143,hsa-mir-145
+Sports	After one session of standardized aerobic exercise vs. before exercise (healthy child controls) (upregulated)	3	0.75	10.003246753247	3.047195e-05	0.0294359037	0.00018462945516224	hsa-mir-133a-1,hsa-mir-133a-2,hsa-mir-145
+Sports	After a single fatiguing 1500-m freestyle swimming session vs. before exercise (downregulated)	9	0.34615384615385	4.6168831168831	7.852419e-06	0.007585436754	5.3584281149502e-05	hsa-mir-891a,hsa-mir-577,hsa-mir-497,hsa-mir-187,hsa-mir-590,hsa-mir-141,hsa-mir-9-1,hsa-mir-9-3,hsa-mir-9-2
+Sports	2h after a single 60-min cycling bout vs. before exercise (union of microarray screening and qPCR results; not all findings validated) (downregulated)	7	0.21875	2.9176136363636	0.00185329	1.79027814	0.0068836485714286	hsa-mir-1-1,hsa-mir-1-2,hsa-mir-133a-1,hsa-mir-133a-2,hsa-mir-378a,hsa-mir-497,hsa-mir-192
+Sports	After the first 8-week endurance training period vs. before training (glucose-supplemented group) | After the first 8-week endurance training period vs. before training (without glucose supplementation) | After the second training period vs. before that period (pooled groups) (downregulated)	3	0.15789473684211	2.1059466848941	0.04853246	46.88235636	0.12010322028916	hsa-mir-326,hsa-mir-378a,hsa-mir-144
+Sports	12-week endurance exercise group vs. non-exercised control group (paired change analysis) (upregulated)	1	0.076923076923077	1.025974025974	0.2542448	245.6004768	0.56762915130435	hsa-mir-182
+Sports	After 4weeks of repeated-sprint training vs. before training | After 8weeks of repeated-sprint training vs. before training | After 8weeks of repeated-sprint training vs. after 4weeks (downregulated)	4	0.44444444444444	5.9278499278499	0.0002189053	0.2114625198	0.001070551157619	hsa-mir-125b-1,hsa-mir-125b-2,hsa-mir-100,hsa-mir-93
+Sports	Immediately after a single HIIT session vs. before exercise | Immediately after a single continuous aerobic training session vs. before exercise (top 20 entries shown in the figure) (upregulated)	4	0.17391304347826	2.3195934500282	0.02473467	23.89369122	0.06606633573472	hsa-mir-125b-1,hsa-mir-885,hsa-mir-192,hsa-mir-32
+Sports	After aerobic or resistance training vs. before training (pooled effect of both exercise types) (upregulated)	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-451a
+Sports	After 2weeks of HIIT vs. before training (miRNA locus transcripts) (downregulated)	4	0.13333333333333	1.778354978355	0.06874225	66.4050135	0.16456478030303	hsa-mir-326,hsa-mir-99a,hsa-mir-3170,hsa-mir-345
+Sports	Long-term endurance- or resistance-trained elderly vs. age-matched sedentary elderly (downregulated)	6	0.28571428571429	3.8107606679035	0.0005515377	0.5327854182	0.0023503287049793	hsa-let-7c,hsa-mir-6510,hsa-mir-193a,hsa-mir-497,hsa-mir-100,hsa-mir-3651
+Sports	After the first 8-week endurance training period vs. before training (glucose-supplemented group) | After the first 8-week endurance training period vs. before training (without glucose supplementation) | After the second training period vs. before that period (pooled groups) (upregulated)	6	0.23076923076923	3.0779220779221	0.002264581	2.187585246	0.0083659161402878	hsa-mir-20b,hsa-mir-144,hsa-mir-195,hsa-mir-18a,hsa-mir-93,hsa-mir-454
+Sports	After 12weeks of aerobic pulmonary rehabilitation vs. before rehabilitation (downregulated)	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-144
+Sports	After a single distance run vs. before running (8 changes of greatest magnitude among 122 altered miRNAs; partial list) (upregulated)	1	0.11111111111111	1.4819624819625	0.1420785	137.247831	0.32863653040541	hsa-mir-200b
+Sports	Immediately after maximal cardiopulmonary exercise testing (CPET) vs. before CPET at baseline | Immediately after maximal CPET vs. before CPET after a 4-month exercise intervention (upregulated)	1	0.16666666666667	2.2229437229437	0.06857629	66.24469614	0.16669313569231	hsa-mir-148b
+Sports	After chronic therapeutic exercise vs. before intervention (human prediabetes component) (downregulated)	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-192
+Sports	After 20min of moderate-intensity walking vs. before exercise (upregulated)	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-142
+Sports	Immediately and 3h after 60min of cycling at 70% VO2peak vs. before exercise (whole muscle; not significant mitochondrial findings) (upregulated)	1	0.2	2.6675324675325	0.04804596	46.41239736	0.12093921794118	hsa-mir-142
+Sports	After treadmill exercise at 100% of the anaerobic threshold vs. before exercise | After treadmill exercise at 80% of the anaerobic threshold vs. before exercise | After treadmill exercise at 80% of the anaerobic threshold with blood flow restriction vs. before exercise (upregulated)	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-142,hsa-mir-342
+Sports	After 20weeks of endurance exercise training vs. before training (upregulated)	1	0.2	2.6675324675325	0.04804596	46.41239736	0.12093921794118	hsa-mir-142
+Sports	After a 2-week dual-task cognitive-walking intervention vs. before intervention (mTBI group) (upregulated)	2	0.2	2.6675324675325	0.033521	32.381286	0.085318629491945	hsa-mir-7-1,hsa-mir-454
+Sports	After 45min of treadmill walking vs. before exercise (downregulated)	3	0.1875	2.5008116883117	0.02714878	26.22572148	0.071583561129653	hsa-mir-92b,hsa-mir-204,hsa-mir-877
+Sports	After 12weeks of progressive resistance exercise training vs. before training (breast cancer survivors) (upregulated)	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-342
+Sports	Immediately after ten 2-min bouts of cycle ergometer exercise vs. before exercise (upregulated)	1	0.076923076923077	1.025974025974	0.2542448	245.6004768	0.56762915130435	hsa-mir-140
+Sports	After 4weeks of repeated-sprint training vs. before training | After 8weeks of repeated-sprint training vs. before training | After 8weeks of repeated-sprint training vs. after 4weeks (upregulated)	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-93
+Sports	After 12weeks of aerobic training vs. before training (main effect of training in humans) (downregulated)	4	0.66666666666667	8.8917748917749	1.256725e-05	0.0121399635	8.2207425159236e-05	hsa-mir-1-1,hsa-mir-1-2,hsa-mir-133a-1,hsa-mir-133a-2
+Sports	4weeks of high-intensity resistance training with blood flow restriction during inter-set rest periods vs. the same resistance training without restriction (downregulated)	4	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-1-1,hsa-mir-1-2,hsa-mir-133a-1,hsa-mir-133a-2
+Sports	After 3-6weeks of aerobic rehabilitation vs. before rehabilitation (downregulated)	4	0.66666666666667	8.8917748917749	1.256725e-05	0.0121399635	8.2207425159236e-05	hsa-mir-1-1,hsa-mir-1-2,hsa-mir-133a-1,hsa-mir-133a-2
+Sports	After a half-marathon vs. before the race (upregulated)	4	0.8	10.67012987013	2.229655e-06	0.00215384673	1.7152477041198e-05	hsa-mir-1-1,hsa-mir-1-2,hsa-mir-133a-1,hsa-mir-133a-2
+Sports	After a maximal aerobic exercise test vs. before the test | 30min into a 4-h cycling exercise bout vs. before exercise | After a marathon vs. before the race | After eccentric resistance exercise vs. before exercise (upregulated)	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-133a-1,hsa-mir-133a-2
+Sports	After a marathon vs. before the race (elite runners) | After a marathon vs. before the race (non-elite runners) | 24h after a marathon vs. immediately after the race (elite runners) (upregulated)	4	0.8	10.67012987013	2.229655e-06	0.00215384673	1.7152477041198e-05	hsa-mir-1-1,hsa-mir-1-2,hsa-mir-133a-1,hsa-mir-133a-2
+Sports	After a marathon vs. before the race (elite runners) | After a marathon vs. before the race (non-elite runners) | 24h after a marathon vs. immediately after the race (elite runners) (downregulated)	4	0.57142857142857	7.6215213358071	4.132372e-05	0.03991871352	0.00023643153448468	hsa-mir-1-1,hsa-mir-1-2,hsa-mir-133a-1,hsa-mir-133a-2
+Sports	Leg lean mass gainers vs. losers after 6months of progressive resistance exercise training (upregulated)	2	0.25	3.3344155844156	0.0174841	16.8896406	0.0476291	hsa-mir-133a-1,hsa-mir-133a-2
+Sports	After 12weeks of HIIT vs. before training (MUSCLE HIIT PLA; NGS) | After 12weeks of HIIT vs. before training (MUSCLE HIIT CIT; NGS) | After 12weeks of HIIT vs. before training (SERUM HIIT CIT; NGS) | After 12weeks of HIIT vs. before training (all; qPCR) | After 12weeks of HIIT vs. before training (citrulline; qPCR) | After 12weeks of HIIT vs. before training (placebo; qPCR) (downregulated)	3	0.33333333333333	4.4458874458874	0.00284374	2.74705284	0.01037485250444	hsa-mir-133a-1,hsa-mir-133a-2,hsa-mir-483
+Sports	Immediately after a marathon vs. before the race (upregulated)	4	0.5	6.6688311688312	0.0001035381	0.1000178046	0.00054952779689922	hsa-mir-1-1,hsa-mir-1-2,hsa-mir-133a-1,hsa-mir-133a-2
+Sports	After a single 60-min endurance exercise bout at 65% Pmax vs. before exercise (acute response before 12weeks of training) (upregulated)	4	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-1-1,hsa-mir-1-2,hsa-mir-133a-1,hsa-mir-133a-2
+Sports	At rest after 12weeks of endurance training vs. at rest before training (downregulated)	4	0.66666666666667	8.8917748917749	1.256725e-05	0.0121399635	8.2207425159236e-05	hsa-mir-1-1,hsa-mir-1-2,hsa-mir-133a-1,hsa-mir-133a-2
+Sports	3h after a single moderate-intensity endurance cycling bout vs. before exercise (upregulated)	4	0.57142857142857	7.6215213358071	4.132372e-05	0.03991871352	0.00023643153448468	hsa-mir-1-1,hsa-mir-1-2,hsa-mir-133a-1,hsa-mir-133a-2
+Sports	After treadmill exercise of varying intensity or duration vs. before exercise (human component only) (upregulated)	4	0.8	10.67012987013	2.229655e-06	0.00215384673	1.7152477041198e-05	hsa-mir-1-1,hsa-mir-1-2,hsa-mir-133a-1,hsa-mir-133a-2
+Sports	1h after a single heavy strength training session vs. before training (upregulated)	4	0.8	10.67012987013	2.229655e-06	0.00215384673	1.7152477041198e-05	hsa-mir-1-1,hsa-mir-1-2,hsa-mir-133a-1,hsa-mir-133a-2
+Sports	2h after a single 60-min cycling bout vs. before exercise (union of microarray screening and qPCR results; not all findings validated) (upregulated)	1	0.058823529411765	0.78456837280367	0.3681928	355.6742448	0.80797864444444	hsa-mir-155
+Sports	After 12weeks of aerobic and resistance training vs. before training (sequencing screen) | After 12weeks of aerobic and resistance training vs. before training (qPCR validation) (upregulated)	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-155,hsa-mir-377
+Sports	12h after a 100-km ultra-marathon vs. before the race (without vitamin D supplementation) | 12h after a 100-km ultra-marathon vs. before the race (with vitamin D supplementation) (upregulated)	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-155
+Sports	Lifelong-trained master athletes vs. age-matched sedentary controls (downregulated)	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-7-1
+Sports	Upregulated in adipose tissue 70min after exercise; upregulated in serum EVs 90min after exercise and downregulated immediately after exercise (all vs. baseline) (upregulated)	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-1-1,hsa-mir-1-2
+Sports	Upregulated in adipose tissue 70min after exercise; upregulated in serum EVs 90min after exercise and downregulated immediately after exercise (all vs. baseline) (downregulated)	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-1-1,hsa-mir-1-2
+Sports	After 4months of aerobic exercise training vs. before training (upregulated)	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-1-1,hsa-mir-1-2
+Sports	After 24weeks of resistance training vs. before training (upregulated)	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-1-1,hsa-mir-1-2
+Sports	Leg lean mass gainers vs. losers after 6months of progressive resistance exercise training (downregulated)	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-1-1,hsa-mir-1-2
+Sports	After 10days of endurance training vs. before training (upregulated)	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-1-1,hsa-mir-1-2
+Sports	5min, 1h, and 21h after a single short-sprint training session vs. before training (upregulated)	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-1-1,hsa-mir-1-2
+Sports	After a 3-month home-and-community-based exercise program vs. before exercise (exercise group; separate non-exercise control group) (upregulated)	1	0.125	1.6672077922078	0.1160176	112.0730016	0.27110369783845	hsa-mir-877
+Sports	12-week endurance exercise group vs. non-exercised control group (paired change analysis) (downregulated)	1	0.1	1.3337662337662	0.1692179	163.4644914	0.38662243225806	hsa-mir-2114
+Sports	After 12weeks of HIIT vs. before training (MUSCLE HIIT PLA; NGS) | After 12weeks of HIIT vs. before training (MUSCLE HIIT CIT; NGS) | After 12weeks of HIIT vs. before training (SERUM HIIT CIT; NGS) | After 12weeks of HIIT vs. before training (all; qPCR) | After 12weeks of HIIT vs. before training (citrulline; qPCR) | After 12weeks of HIIT vs. before training (placebo; qPCR) (upregulated)	1	0.083333333333333	1.1114718614719	0.2255496	217.8809136	0.50798122631579	hsa-mir-675
+Sports	3h after a single moderate-intensity endurance cycling bout vs. before exercise (downregulated)	3	0.5	6.6688311688312	0.0004051889	0.3914124774	0.0019132367829885	hsa-mir-9-1,hsa-mir-9-3,hsa-mir-9-2
+Sports	After 8weeks of cycle ergometer interval training vs. before training (upregulated)	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-106a
+Transcription Factor	AP-1	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-155,hsa-mir-21
+Transcription Factor	DDX5	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-21,hsa-mir-182
+Transcription Factor	ERS1	5	0.33333333333333	4.4458874458874	0.0004574935	0.441938721	0.0019741421197479	hsa-mir-20b,hsa-mir-19a,hsa-mir-18a,hsa-mir-106a,hsa-mir-21
+Transcription Factor	GFI1	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-21
+Transcription Factor	KLF4	2	0.4	5.3350649350649	0.003695237	3.569598942	0.013246102614311	hsa-mir-200c,hsa-mir-21
+Transcription Factor	NFKB1	11	0.42307692307692	5.6428571428571	8.007724e-08	7.735461384e-05	7.7951967279621e-07	hsa-mir-9-1,hsa-mir-224,hsa-mir-125b-1,hsa-mir-365b,hsa-mir-10b,hsa-mir-125b-2,hsa-mir-21,hsa-mir-9-3,hsa-mir-9-2,hsa-mir-365a,hsa-mir-155
+Transcription Factor	PTEN	2	0.22222222222222	2.963924963925	0.02480428	23.96093448	0.066080403527886	hsa-mir-19a,hsa-mir-21
+Transcription Factor	REST	2	0.4	5.3350649350649	0.003695237	3.569598942	0.013246102614311	hsa-mir-21,hsa-mir-9-2
+Transcription Factor	STAT3	5	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-181b-1,hsa-mir-125b-2,hsa-mir-135b,hsa-mir-125b-1,hsa-mir-21
+Transcription Factor	TCF4	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-21,hsa-mir-181b-2
+Transcription Factor	EGR1	13	0.44827586206897	5.9789520824004	2.895083e-09	2.796650178e-06	3.3036113788889e-08	hsa-mir-96,hsa-mir-106a,hsa-mir-301b,hsa-mir-149,hsa-mir-130b,hsa-mir-200b,hsa-mir-191,hsa-mir-335,hsa-mir-32,hsa-mir-183,hsa-mir-455,hsa-mir-92b,hsa-mir-142
+Transcription Factor	SOX2	3	0.25	3.3344155844156	0.00934648	9.02869968	0.027662348587896	hsa-mir-183,hsa-mir-135b,hsa-mir-182
+Transcription Factor	BMP4	5	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-200b,hsa-mir-200c,hsa-mir-200a,hsa-mir-205,hsa-mir-145
+Transcription Factor	IFNBETA	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-145,hsa-mir-143
+Transcription Factor	IFNGAMMA	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-145,hsa-mir-143
+Transcription Factor	JAG1	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-145,hsa-mir-143
+Transcription Factor	KLF2	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-145,hsa-mir-143
+Transcription Factor	SMAD3	4	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-200b,hsa-mir-200a,hsa-mir-145,hsa-mir-143
+Transcription Factor	SMAD4	3	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-155,hsa-mir-145,hsa-mir-143
+Transcription Factor	SRC	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-145,hsa-mir-143
+Transcription Factor	TP53	10	0.5	6.6688311688312	2.773789e-08	2.679480174e-05	2.806582564532e-07	hsa-mir-215,hsa-mir-192,hsa-mir-200a,hsa-mir-200c,hsa-mir-125b-1,hsa-mir-145,hsa-mir-200b,hsa-mir-155,hsa-mir-125b-2,hsa-mir-143
+Transcription Factor	TP73	3	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-193a,hsa-mir-145,hsa-mir-143
+Transcription Factor	MYC	12	0.3	4.0012987012987	2.92756e-06	0.00282802296	2.1098976280702e-05	hsa-let-7c,hsa-mir-9-1,hsa-mir-106a,hsa-mir-429,hsa-mir-20b,hsa-mir-18a,hsa-mir-141,hsa-mir-9-3,hsa-mir-9-2,hsa-mir-195,hsa-mir-93,hsa-mir-19a
+Transcription Factor	SIP1	5	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-200b,hsa-mir-429,hsa-mir-200c,hsa-mir-200a,hsa-mir-141
+Transcription Factor	SP1	7	0.7	9.3363636363636	3.321378e-08	3.208451148e-05	3.3117040834951e-07	hsa-mir-365b,hsa-mir-429,hsa-mir-365a,hsa-mir-200a,hsa-mir-19a,hsa-mir-200b,hsa-mir-106a
+Transcription Factor	TGFB1	12	0.6	8.0025974025974	7.114031e-11	6.872153946e-08	9.4272384993548e-10	hsa-mir-224,hsa-mir-181b-2,hsa-mir-429,hsa-mir-205,hsa-mir-181b-1,hsa-mir-192,hsa-mir-200a,hsa-mir-200c,hsa-mir-200b,hsa-mir-155,hsa-mir-141,hsa-mir-143
+Transcription Factor	ZEB1	6	0.42857142857143	5.7161410018553	2.555484e-05	0.02468597544	0.00015762655063063	hsa-mir-429,hsa-mir-200a,hsa-mir-200c,hsa-let-7c,hsa-mir-200b,hsa-mir-141
+Transcription Factor	ZEB2	5	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-200b,hsa-mir-429,hsa-mir-200c,hsa-mir-200a,hsa-mir-141
+Transcription Factor	EP300	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-200c,hsa-mir-141
+Transcription Factor	KAT2B	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-200c,hsa-mir-141
+Transcription Factor	MYOD1	2	0.33333333333333	4.4458874458874	0.006985286	6.747786276	0.02103779683871	hsa-mir-378a,hsa-mir-378c
+Transcription Factor	CEBPA	3	0.27272727272727	3.6375442739079	0.006611761	6.386961126	0.02003032019764	hsa-mir-1-2,hsa-mir-100,hsa-mir-182
+Transcription Factor	AKT1	3	0.5	6.6688311688312	0.0004051889	0.3914124774	0.0019132367829885	hsa-mir-125b-1,hsa-mir-155,hsa-mir-125b-2
+Transcription Factor	CDX2	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-125b-2,hsa-mir-125b-1
+Transcription Factor	GATA3	3	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-200b,hsa-mir-200c,hsa-mir-200a
+Transcription Factor	SIX1	3	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-200b,hsa-mir-200c,hsa-mir-200a
+Transcription Factor	SLUG	5	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-200b,hsa-mir-1-2,hsa-mir-200c,hsa-mir-1-1,hsa-mir-200a
+Transcription Factor	TWIST1	5	0.5	6.6688311688312	2.637463e-05	0.02547789258	0.00016075219590504	hsa-mir-205,hsa-mir-200a,hsa-mir-200c,hsa-mir-200b,hsa-mir-10b
+Transcription Factor	TCF3	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-451a
+Transcription Factor	HIF1A	6	0.54545454545455	7.2750885478158	2.98334e-06	0.00288190644	2.1425805454545e-05	hsa-mir-224,hsa-mir-9-2,hsa-mir-210,hsa-mir-9-3,hsa-mir-9-1,hsa-mir-452
+Transcription Factor	HMGA1	1	0.16666666666667	2.2229437229437	0.06857629	66.24469614	0.16669313569231	hsa-mir-196a-2
+Transcription Factor	MECP2	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-184
+Transcription Factor	EIF2C2	1	0.090909090909091	1.2125147579693	0.1971303	190.4278698	0.44790446482301	hsa-let-7c
+Transcription Factor	LIN28	1	0.090909090909091	1.2125147579693	0.1971303	190.4278698	0.44790446482301	hsa-let-7c
+Transcription Factor	LIN28B	1	0.090909090909091	1.2125147579693	0.1971303	190.4278698	0.44790446482301	hsa-let-7c
+Transcription Factor	TRIM32	1	0.090909090909091	1.2125147579693	0.1971303	190.4278698	0.44790446482301	hsa-let-7c
+Transcription Factor	ELK1	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-200b
+Transcription Factor	TP63	2	0.28571428571429	3.8107606679035	0.01155649	11.16356934	0.034007206962751	hsa-mir-519a-1,hsa-mir-193a
+Transcription Factor	MYCN	4	0.4	5.3350649350649	0.000411436	0.397447176	0.0018863605892857	hsa-mir-335,hsa-mir-19a,hsa-mir-18a,hsa-mir-106a
+Transcription Factor	E2F1	10	0.38461538461538	5.1298701298701	8.573452e-07	0.0008281954632	7.0158846247012e-06	hsa-mir-106a,hsa-mir-224,hsa-mir-20b,hsa-mir-449b,hsa-mir-18a,hsa-mir-449a,hsa-mir-195,hsa-mir-93,hsa-mir-19a,hsa-mir-452
+Transcription Factor	E2F3	1	0.14285714285714	1.9053803339518	0.09138421	88.27714686	0.21750077327926	hsa-mir-195
+Transcription Factor	STAT5	3	0.42857142857143	5.7161410018553	0.0008903426	0.8600709516	0.0036870235895161	hsa-mir-195,hsa-mir-19a,hsa-mir-18a
+Transcription Factor	HNF1A	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-192
+Transcription Factor	IL6	2	0.4	5.3350649350649	0.003695237	3.569598942	0.013246102614311	hsa-mir-301b,hsa-mir-301a
+Transcription Factor	CDK	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-449b,hsa-mir-449a
+Transcription Factor	RB	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-449b,hsa-mir-449a
+Transcription Factor	SPI1	4	0.36363636363636	4.8500590318772	0.0007089292	0.6848256072	0.002977792590593	hsa-mir-342,hsa-mir-19a,hsa-mir-155,hsa-mir-18a
+Transcription Factor	CALCINEURIN	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-133a-2,hsa-mir-133a-1
+Transcription Factor	MRF4	4	0.8	10.67012987013	2.229655e-06	0.00215384673	1.7152477041198e-05	hsa-mir-1-2,hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-133a-1
+Transcription Factor	MYF5	4	0.8	10.67012987013	2.229655e-06	0.00215384673	1.7152477041198e-05	hsa-mir-1-2,hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-133a-1
+Transcription Factor	MYOD	4	0.8	10.67012987013	2.229655e-06	0.00215384673	1.7152477041198e-05	hsa-mir-1-2,hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-133a-1
+Transcription Factor	MYOG	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-133a-2,hsa-mir-133a-1
+Transcription Factor	MYOGENIN	4	0.8	10.67012987013	2.229655e-06	0.00215384673	1.7152477041198e-05	hsa-mir-1-2,hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-133a-1
+Transcription Factor	TNFSF12	5	0.625	8.336038961039	3.995092e-06	0.003859258872	2.8102462219178e-05	hsa-mir-1-1,hsa-mir-133a-2,hsa-mir-455,hsa-mir-133a-1,hsa-mir-1-2
+Transcription Factor	ETS2	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-155
+Transcription Factor	FOXP3	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-155,hsa-mir-7-1
+Transcription Factor	MYB	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-155
+Transcription Factor	SF2/ASF	1	0.2	2.6675324675325	0.04804596	46.41239736	0.12093921794118	hsa-mir-7-1
+Transcription Factor	FSH	1	0.2	2.6675324675325	0.04804596	46.41239736	0.12093921794118	hsa-mir-143
+Transcription Factor	YY1	2	0.25	3.3344155844156	0.0174841	16.8896406	0.0476291	hsa-mir-1-1,hsa-mir-1-2
+Transcription Factor	NR3B3	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-433
+Transcription Factor	SHP	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-433
+Transcription Factor	NANOG	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-18a,hsa-mir-19a
+Transcription Factor	NKX2-5	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-18a,hsa-mir-19a
+Transcription Factor	TLX1	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-18a,hsa-mir-19a
+Transcription Factor	TLX3	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-18a,hsa-mir-19a
+Transcription Factor	USF1	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-483
+Transcription Factor	IL1B	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-9-1
+Transcription Factor	TLR2	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-9-1
+Transcription Factor	TNF	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-9-1
+Transcription Factor	CREB1	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-9-2
+Cluster	hsa-mir-183 cluster	3	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-183,hsa-mir-96,hsa-mir-182
+Cluster	hsa-mir-486-2 cluster	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-486-2,hsa-mir-486-1
+Cluster	hsa-mir-143 cluster	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-143,hsa-mir-145
+Cluster	hsa-mir-200b cluster	3	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-200b,hsa-mir-200a,hsa-mir-429
+Cluster	hsa-mir-200c cluster	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-200c,hsa-mir-141
+Cluster	hsa-mir-100 cluster	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-100,hsa-mir-125b-1
+Cluster	hsa-mir-4732 cluster	2	0.5	6.6688311688312	0.00156416	1.51097856	0.0061903364932563	hsa-mir-144,hsa-mir-451a
+Cluster	hsa-mir-99a cluster	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-99a,hsa-let-7c
+Cluster	hsa-mir-10b cluster	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-10b
+Cluster	hsa-mir-196a-2 cluster	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-196a-2,hsa-mir-615
+Cluster	hsa-mir-2392 cluster	4	0.36363636363636	4.8500590318772	0.0007089292	0.6848256072	0.002977792590593	hsa-mir-493,hsa-mir-337,hsa-mir-433,hsa-mir-432
+Cluster	hsa-mir-4724 cluster	3	0.75	10.003246753247	3.047195e-05	0.0294359037	0.00018462945516224	hsa-mir-4724,hsa-mir-193a,hsa-mir-365b
+Cluster	hsa-mir-193b cluster	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-365a
+Cluster	hsa-mir-497 cluster	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-497,hsa-mir-195
+Cluster	hsa-mir-33b cluster	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-33b
+Cluster	hsa-mir-301b cluster	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-301b,hsa-mir-130b
+Cluster	hsa-mir-6749 cluster	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-192
+Cluster	hsa-mir-4736 cluster	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-142
+Cluster	hsa-mir-301a cluster	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-301a,hsa-mir-454
+Cluster	hsa-mir-181a-1 cluster	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-181b-1
+Cluster	hsa-mir-3929 cluster	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-187
+Cluster	hsa-mir-449c cluster	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-449b,hsa-mir-449a
+Cluster	hsa-mir-3677 cluster	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-3677,hsa-mir-940
+Cluster	hsa-mir-1250 cluster	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-3065
+Cluster	hsa-mir-342 cluster	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-342
+Cluster	hsa-mir-181a-2 cluster	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-181b-2
+Cluster	hsa-mir-106b cluster	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-93
+Cluster	hsa-mir-1-2 cluster	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-1-2,hsa-mir-133a-1
+Cluster	hsa-mir-191 cluster	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-191
+Cluster	hsa-mir-1-1 cluster	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-1-1,hsa-mir-133a-2
+Cluster	hsa-mir-203a cluster	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-203a,hsa-mir-203b
+Cluster	hsa-mir-379 cluster	8	0.19047619047619	2.5405071119357	0.00307597	2.97138702	0.011123314049296	hsa-mir-379,hsa-mir-299,hsa-mir-494,hsa-mir-495,hsa-mir-376c,hsa-mir-654,hsa-mir-381,hsa-mir-377
+Cluster	hsa-mir-5683 cluster	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-5683
+Cluster	hsa-mir-33a cluster	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-33a
+Cluster	hsa-mir-6845 cluster	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-937
+Cluster	hsa-mir-105-2 cluster	3	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-105-2,hsa-mir-767,hsa-mir-105-1
+Cluster	hsa-mir-452 cluster	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-452,hsa-mir-224
+Cluster	hsa-mir-3196 cluster	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-4326
+Cluster	hsa-mir-424 cluster	1	0.16666666666667	2.2229437229437	0.06857629	66.24469614	0.16669313569231	hsa-mir-503
+Cluster	hsa-mir-194-1 cluster	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-215
+Cluster	hsa-mir-891a cluster	1	0.14285714285714	1.9053803339518	0.09138421	88.27714686	0.21750077327926	hsa-mir-891a
+Cluster	hsa-mir-17 cluster	2	0.33333333333333	4.4458874458874	0.006985286	6.747786276	0.02103779683871	hsa-mir-18a,hsa-mir-19a
+Cluster	hsa-mir-532 cluster	1	0.125	1.6672077922078	0.1160176	112.0730016	0.27110369783845	hsa-mir-188
+Cluster	hsa-mir-6764 cluster	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-345
+Cluster	hsa-mir-4686 cluster	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-483
+Cluster	hsa-mir-3150a cluster	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-3150b
+Cluster	hsa-mir-9-3 cluster	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-9-3
+Cluster	hsa-mir-1295b cluster	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-1295a
+Cluster	hsa-mir-106a cluster	2	0.33333333333333	4.4458874458874	0.006985286	6.747786276	0.02103779683871	hsa-mir-106a,hsa-mir-20b
+Cluster	hsa-mir-670 cluster	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-129-2
+Cluster	hsa-mir-512-1 cluster	1	0.02	0.26675324675325	0.9002417	869.6334822	1.9201416944964	hsa-mir-519a-1
+Family	mir-486 family	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-486-1,hsa-mir-486-2
+Family	mir-8 family	5	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-141,hsa-mir-200a,hsa-mir-200b,hsa-mir-200c,hsa-mir-429
+Family	mir-378 family	1	0.2	2.6675324675325	0.04804596	46.41239736	0.12093921794118	hsa-mir-378a
+Family	mir-10 family	5	0.625	8.336038961039	3.995092e-06	0.003859258872	2.8102462219178e-05	hsa-mir-100,hsa-mir-10b,hsa-mir-125b-1,hsa-mir-125b-2,hsa-mir-99a
+Family	mir-451 family	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-451a
+Family	mir-190 family	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-190b
+Family	mir-196 family	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-196a-1,hsa-mir-196a-2
+Family	let-7 family	1	0.083333333333333	1.1114718614719	0.2255496	217.8809136	0.50798122631579	hsa-let-7c
+Family	mir-365 family	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-365a,hsa-mir-365b
+Family	mir-193 family	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-193a
+Family	mir-15 family	1	0.2	2.6675324675325	0.04804596	46.41239736	0.12093921794118	hsa-mir-195
+Family	mir-33 family	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-33a,hsa-mir-33b
+Family	mir-506 family	1	0.055555555555556	0.74098124098124	0.395789	382.332174	0.86484107021277	hsa-mir-511
+Family	mir-148 family	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-148b
+Family	mir-551 family	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-551b
+Family	mir-130 family	3	0.75	10.003246753247	3.047195e-05	0.0294359037	0.00018462945516224	hsa-mir-130b,hsa-mir-301a,hsa-mir-301b
+Family	mir-192 family	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-192,hsa-mir-215
+Family	mir-181 family	2	0.33333333333333	4.4458874458874	0.006985286	6.747786276	0.02103779683871	hsa-mir-181b-1,hsa-mir-181b-2
+Family	mir-449 family	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-449a,hsa-mir-449b
+Family	mir-204 family	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-204
+Family	mir-25 family	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-92b
+Family	mir-17 family	4	0.5	6.6688311688312	0.0001035381	0.1000178046	0.00054952779689922	hsa-mir-106a,hsa-mir-18a,hsa-mir-20b,hsa-mir-93
+Family	mir-133 family	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-133a-1,hsa-mir-133a-2
+Family	mir-203 family	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-203a,hsa-mir-203b
+Family	mir-329 family	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-495
+Family	mir-154 family	3	0.15789473684211	2.1059466848941	0.04853246	46.88235636	0.12010322028916	hsa-mir-377,hsa-mir-381,hsa-mir-494
+Family	mir-218 family	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-218-2
+Family	mir-105 family	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-105-1,hsa-mir-105-2
+Family	mir-7 family	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-7-1
+Family	mir-147 family	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-147b
+Family	mir-379 family	1	0.2	2.6675324675325	0.04804596	46.41239736	0.12093921794118	hsa-mir-379
+Family	mir-1 family	2	0.66666666666667	8.8917748917749	0.0004138939	0.3998215074	0.00186843532	hsa-mir-1-1,hsa-mir-1-2
+Family	mir-891 family	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-891a
+Family	mir-368 family	1	0.25	3.3344155844156	0.03030567	29.27527722	0.079600826317136	hsa-mir-376c
+Family	mir-19 family	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-19a
+Family	mir-188 family	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-188
+Family	mir-135 family	1	0.33333333333333	4.4458874458874	0.01593491	15.39312306	0.046099021323944	hsa-mir-135b
+Family	mir-3150 family	1	0.5	6.6688311688312	0.005587567	5.397589722	0.019064555843854	hsa-mir-3150b
+Family	mir-9 family	3	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-9-1,hsa-mir-9-2,hsa-mir-9-3
+Family	mir-129 family	2	1.0	13.337662337662	0.0	0.0	0.0	hsa-mir-129-1,hsa-mir-129-2
+Family	mir-515 family	1	0.023809523809524	0.31756338899196	0.8360632	807.6370512	1.7869654659729	hsa-mir-519a-1

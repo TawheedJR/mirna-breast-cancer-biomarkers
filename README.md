@@ -57,7 +57,16 @@ Separating tumor from normal tissue is an easy task for miRNA profiles, so these
 
 ### Functional enrichment
 
-[results/dems_for_tam.txt](results/dems_for_tam.txt) is the DEM list in the format [TAM 2.0](http://www.lirmed.com/tam2/) takes. The enrichment has to be rerun on that website with this list.
+The 154 DEMs ([results/dems_for_tam.txt](results/dems_for_tam.txt)) were run through [TAM 2.0](http://www.lirmed.com/tam2/) overrepresentation analysis against its default background of 2,054 miRNAs. Each TAM category was corrected separately with Benjamini-Hochberg.
+
+- **Functions:** 84 terms have FDR < 0.05. The strongest are inflammation (47 DEMs, FDR 3e-24), cell proliferation, cell cycle, cell death, stem-cell regulation, immune response and epithelial-to-mesenchymal transition. These are the processes miR-21, miR-155, the miR-200 family and miR-10b are known for.
+- **Diseases:** 336 terms have FDR < 0.05. Breast carcinoma is second (100 of its 348 miRNAs, FDR 3e-42), behind hepatocellular carcinoma. Most of the top terms are carcinomas, because cancer-associated miRNAs overlap heavily between tumor types.
+
+![TAM 2.0 enrichment](results/figures/tam2_enrichment.png)
+
+Full table: [results/tam2_enrichment.csv](results/tam2_enrichment.csv). TAM's own output is in [results/tam2_raw_output.tsv](results/tam2_raw_output.tsv).
+
+**About TAM's p-values.** TAM 2.0 reports P(X > k) for its hypergeometric test where it should report P(X ≥ k). Its p-values match P(X > k) to within rounding for every term. This makes every p-value too small, and gives p = 0 to any set whose members are all DEMs (for example 2 of 2), so small sets crowd the top of TAM's ranking. [R/tam_enrichment.R](R/tam_enrichment.R) recomputes P(X ≥ k) from TAM's own counts and redoes the FDR.
 
 ## Corrections to the thesis version
 
@@ -80,6 +89,12 @@ Rscript R/analysis.R
 ```
 
 The full run takes a few minutes. DESeq2 reports many outliers by Cook's distance, which is common in large TCGA cohorts. With this many samples DESeq2 replaces those counts and refits automatically.
+
+Then, for the enrichment step (it reads TAM's saved output, so it needs no web access):
+
+```r
+Rscript R/tam_enrichment.R
+```
 
 ## Credits
 
